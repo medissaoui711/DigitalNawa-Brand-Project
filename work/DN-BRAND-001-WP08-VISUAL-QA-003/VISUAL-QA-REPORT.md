@@ -70,3 +70,13 @@ Visual contact sheets were rendered and inspected during this review session; th
 - This is a decision record, not a rendering test. Font binaries are not bundled; release tags and SHA-256 provenance are not pinned; IBM Plex Sans Arabic shaping, French specimen rendering, JetBrains Mono ligature behavior and cross-platform output remain unverified.
 - The existing logo SVGs still contain live text and must not be described as final outlined production artwork.
 - Overall status remains **NEEDS MORE EVIDENCE — NOT APPROVED FOR PRODUCTION**.
+
+
+## Font asset package update — 2026-11-30
+
+- **PASS — BUNDLED:** 11 WOFF2 files covering all owner-approved weights: IBM Plex Sans Arabic 400/500/600/700; Inter 400/500/600/700; JetBrains Mono 400/500/700.
+- **PASS — LICENSE NOTICES:** upstream OFL notices bundled for all three families.
+- **PASS — SOURCE PINNING:** files were retrieved from immutable upstream commits recorded in `DigitalNawa/03-Logo-Assets/10-Fonts/FONT-ASSET-MANIFEST.json`.
+- **ADDED:** local specimen `typography-specimen.html` and local-only `typography-specimen.css`; JetBrains Mono ligatures are disabled in the specimen pending review.
+- **NOT RUN:** WOFF2 decode validation, SHA-256 calculation, browser rendering, Arabic shaping/mark placement, French glyph coverage, cross-browser/device parity and PDF/print embedding.
+- The font package is bundled, but it is not yet wired into production selectors and does not close the overall production gate.
