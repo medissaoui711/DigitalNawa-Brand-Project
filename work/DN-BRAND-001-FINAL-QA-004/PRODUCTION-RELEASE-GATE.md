@@ -5,7 +5,7 @@
 | Gate | Result | Decision evidence |
 |---|---|---|
 | Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. The asset manifest explicitly records that SHA-256 entries for canonical design-tokens.json, design-tokens.css and visual-system-foundation.md need recomputation after the typography update. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
-| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights now owner-approved on 2026-11-30. Type scale, logo, functional colors, component and collateral decisions remain open. |
+| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries/provenance/rendering remain unverified; type scale, logo, functional colors, component and collateral decisions remain open. |
 | Visual/responsive verification | BLOCKED | No permitted rendered evidence for required browser/Office surfaces in the supplied records; screenshots absent or invalid. |
 | Arabic shaping/RTL verification | NEEDS MORE EVIDENCE | Page-2 PDF glyph defect observed; candidate HTML/DOCX shaping is not visually verified. |
 | Accessibility verification | NEEDS MORE EVIDENCE | Static checks/spot contrast only; three approved palette text pairs fail AA normal text in the earlier report; focus and actual pairings unverified. |
