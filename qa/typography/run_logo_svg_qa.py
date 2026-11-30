@@ -19,14 +19,14 @@ CANDIDATES = [
 ]
 WIDTHS = (1120, 420, 320)
 FONTS = [
-    ("Inter", 400, "10-Fonts/Inter/Inter-Regular.woff2"),
-    ("Inter", 500, "10-Fonts/Inter/Inter-Medium.woff2"),
-    ("Inter", 600, "10-Fonts/Inter/Inter-SemiBold.woff2"),
-    ("Inter", 700, "10-Fonts/Inter/Inter-Bold.woff2"),
-    ("IBM Plex Sans Arabic", 400, "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Regular.woff2"),
-    ("IBM Plex Sans Arabic", 500, "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Medium.woff2"),
-    ("IBM Plex Sans Arabic", 600, "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-SemiBold.woff2"),
-    ("IBM Plex Sans Arabic", 700, "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Bold.woff2"),
+    ("Inter", 400, "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Regular.woff2"),
+    ("Inter", 500, "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Medium.woff2"),
+    ("Inter", 600, "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-SemiBold.woff2"),
+    ("Inter", 700, "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Bold.woff2"),
+    ("IBM Plex Sans Arabic", 400, "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Regular.woff2"),
+    ("IBM Plex Sans Arabic", 500, "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Medium.woff2"),
+    ("IBM Plex Sans Arabic", 600, "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-SemiBold.woff2"),
+    ("IBM Plex Sans Arabic", 700, "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Bold.woff2"),
 ]
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args): pass
