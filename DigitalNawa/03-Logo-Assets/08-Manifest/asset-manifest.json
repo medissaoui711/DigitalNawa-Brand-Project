@@ -114,14 +114,14 @@
       "type": "logo-symbol-monochrome",
       "path": "03-Variants/monochrome/dn-symbol-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "e251ed1c0d09a60bcbb3707c9ca938cafd15d2956fc330eaefb7922746db87f4"
+      "sha256": "6c66553a5c1c3c9c5cdbeae481570daac92cc1c5596b4d04c55fb433b3fc2812"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-horizontal-en-black-svg",
+      "id": "03-Variants-monochrome-digitalnawat-horizontal-en-black-svg",
       "type": "logo-horizontal-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-horizontal-en-black.svg",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-en-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "a26fcce649a22357e224fc3ddd8bde7775e25ebd8d7a57c5b5a7a328385f4277"
+      "sha256": "908ff79d371367013fe8e0a88f89766cd8ee193382489354409199fec1537f9d"
     },
     {
       "id": "03-Variants-monochrome-digitalnawa-stacked-en-black-svg",
@@ -131,11 +131,11 @@
       "sha256": "072fff4d6f0c5a7f30a83101b6b7e29cacae986c3d522b0887965270e6d30efb"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-horizontal-ar-black-svg",
+      "id": "03-Variants-monochrome-digitalnawat-horizontal-ar-black-svg",
       "type": "logo-horizontal-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-horizontal-ar-black.svg",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-ar-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "d89eca0274fb12a91a5938bdcf94c3d2126e26ea2671808c53160486abc7fae7"
+      "sha256": "1b8768b1f1ad6f8840375e4cd297fa2c93f48a15aeb890dbb42c61c6be2c5536"
     },
     {
       "id": "03-Variants-monochrome-digitalnawa-stacked-ar-black-svg",
@@ -152,11 +152,11 @@
       "sha256": "46f7625270ea669c8e2f0ed9a50df632287bd055a7625ac0aa961f8ee4a716c8"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-horizontal-en-white-svg",
+      "id": "03-Variants-monochrome-digitalnawat-horizontal-en-white-svg",
       "type": "logo-horizontal-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-horizontal-en-white.svg",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-en-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "8e1fd4c75a8d8ad87c20417b8137564bf21f2fc051e8be3f283aeccb271a05ac"
+      "sha256": "b5101a7dacc9e25b5bafd166cc6815610f06400088f5d089dab759654e12772d"
     },
     {
       "id": "03-Variants-monochrome-digitalnawa-stacked-en-white-svg",
@@ -166,11 +166,11 @@
       "sha256": "3f8726c19422f191def782732fc3c1c15068b193f47c265a5d3022835478ea29"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-horizontal-ar-white-svg",
+      "id": "03-Variants-monochrome-digitalnawat-horizontal-ar-white-svg",
       "type": "logo-horizontal-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-horizontal-ar-white.svg",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-ar-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "0c0cd624767d4622ece85d37d125428b3b8e7bc0d90597cae6e114fd5e28e828"
+      "sha256": "833b744126620652e047138d333d6ecc8705288ac5ad2b2e88d65b4b96d90ce8"
     },
     {
       "id": "03-Variants-monochrome-digitalnawa-stacked-ar-white-svg",
@@ -194,11 +194,11 @@
       "sha256": "0301edecb94299e44f2c9d3103ceba27612e577312b57e420bbc463634a1f29e"
     },
     {
-      "id": "04-Favicon-digitalnawa-icon-48-svg",
+      "id": "04-Favicon-digitalnawat-icon-48-svg",
       "type": "application-icon",
-      "path": "04-Favicon/digitalnawa-icon-48.svg",
+      "path": "04-Favicon/digitalnawat-icon-48.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "f3d0e9d0adbe25a017eef8d546fc7faa6d5ad2f9dfc814a4178838dfea65ca6e"
+      "sha256": "05419c9b990fb09079fe5c371dbc1489333f3b0a721250bb9821bd7dfe87493e"
     },
     {
       "id": "04-Favicon-digitalnawa-icon-180-svg",
