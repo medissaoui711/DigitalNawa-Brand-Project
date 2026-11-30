@@ -1,0 +1,297 @@
+{
+  "id": "DN-BRAND-CORE-002",
+  "version": "0.1.0",
+  "status": "REVIEW-READY — OWNER DECISIONS PENDING",
+  "branch": "main",
+  "baselineCommit": "752d7a31b6d09743c024fea36577c5f907e717ec",
+  "governance": {
+    "purpose": "Owner decision and visual validation workspace only.",
+    "productionChanges": false,
+    "existingFilesModified": false,
+    "approvedPaletteImmutable": true,
+    "candidatesRemainProvisional": true,
+    "ownerApprovalRequiredForFinalSelections": true
+  },
+  "approvedCore": {
+    "brandName": "DigitalNawa",
+    "arabicName": "ديجيتال نواة",
+    "tagline": "Build. Innovate. Teach.",
+    "palette": {
+      "warmIvory": "#FEF3C7",
+      "warmGray": "#78716C",
+      "mutedTeal": "#0EA5A4",
+      "darkBrown": "#1C1917",
+      "warmOrange": "#EA5808"
+    },
+    "symbolConcept": "Interlocked D/N monogram with rising pixels"
+  },
+  "sourceEvidence": {
+    "ownerDecisions": "work/DN-BRAND-001-FINAL-QA-004/OWNER-DECISIONS-REGISTER.md",
+    "productionGate": "work/DN-BRAND-001-FINAL-QA-004/PRODUCTION-RELEASE-GATE.md",
+    "logoIndex": "work/DN-BRAND-001-WP04-EXEC-001/logo-candidate-index.json",
+    "typographyTokens": "work/DN-BRAND-001-WP03-EXEC-011/typography-tokens.candidate.json",
+    "canonicalTokens": "DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.json",
+    "semanticColorCandidate": "DigitalNawa/03-Logo-Assets/06-Exports/color-semantic-tokens-v0.1.0.json",
+    "visualFoundation": "DigitalNawa/03-Logo-Assets/09-Documentation/visual-system-foundation.md",
+    "visualQa": "work/DN-BRAND-001-WP08-VISUAL-QA-002/VISUAL-EVIDENCE-REPORT.md"
+  },
+  "logoDecision": {
+    "candidateSource": "work/DN-BRAND-001-WP04-EXEC-001/logo-candidate-index.json",
+    "totalCandidates": 65,
+    "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+    "reviewCandidates": [
+      {
+        "id": "horizontal-bi-ar-primary-full-color",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-bi-ar-primary/full-color.svg",
+        "purpose": "Bilingual horizontal lockup; Arabic-primary",
+        "state": "PROVISIONAL"
+      },
+      {
+        "id": "horizontal-bi-en-primary-full-color",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-bi-en-primary/full-color.svg",
+        "purpose": "Bilingual horizontal lockup; English-primary",
+        "state": "PROVISIONAL"
+      },
+      {
+        "id": "horizontal-en-tight-full-color",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-tight/full-color.svg",
+        "purpose": "English horizontal lockup",
+        "state": "PROVISIONAL"
+      },
+      {
+        "id": "symbol-only-full-color",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/symbol-only/full-color.svg",
+        "purpose": "Compact standalone symbol",
+        "state": "PROVISIONAL"
+      }
+    ],
+    "recommendation": "Evaluate a bilingual horizontal lockup as the primary corporate candidate, with the standalone DN symbol as a compact-use candidate. This is an architectural recommendation only, not an owner decision.",
+    "decisions": [
+      {
+        "id": "LOGO-01",
+        "question": "Select the primary corporate lockup and language hierarchy.",
+        "options": [
+          "horizontal-bi-ar-primary-full-color",
+          "horizontal-bi-en-primary-full-color",
+          "horizontal-en-tight-full-color"
+        ],
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "LOGO-02",
+        "question": "Approve the symbol-only mark for compact/icon use after small-size testing.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "LOGO-03",
+        "question": "Select approved light, dark-reverse and monochrome export variants.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "LOGO-04",
+        "question": "Resolve clear-space measurement and minimum-size rules.",
+        "status": "OWNER DECISION REQUIRED"
+      }
+    ],
+    "clearSpaceConflict": {
+      "ruleA": {
+        "source": "design-tokens.json and visual-system-foundation.md",
+        "value": "0.25 × symbol height",
+        "status": "Existing token/foundation rule"
+      },
+      "ruleB": {
+        "source": "candidate workstream guidance",
+        "value": "19 SVG units",
+        "status": "Conflicting provisional guidance"
+      },
+      "resolution": "Not resolved. Define whether measurement is in source viewBox units or normalized rendered dimensions, and define scope before selecting one rule.",
+      "status": "OWNER DECISION REQUIRED"
+    },
+    "limitations": [
+      "Original reference image is not present in the inspected repository evidence; exact geometry fidelity is NOT VERIFIED.",
+      "Candidate SVGs use live text and depend on renderer-installed fonts.",
+      "Dark-background and monochrome variants are provisional."
+    ]
+  },
+  "typographyDecision": {
+    "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+    "candidates": {
+      "arabicPrimary": "IBM Plex Sans Arabic",
+      "arabicAlternative": "Cairo",
+      "english": "Inter",
+      "technical": "JetBrains Mono"
+    },
+    "sourceScale": {
+      "h2": {
+        "size": 28,
+        "unit": "px",
+        "status": "Candidate token source"
+      },
+      "h3": {
+        "size": 22,
+        "unit": "px",
+        "status": "Candidate token source"
+      }
+    },
+    "reconciliation": {
+      "h2": {
+        "reportedValues": [
+          28,
+          30
+        ],
+        "status": "CONFLICT — source documents differ"
+      },
+      "h3": {
+        "reportedValues": [
+          22,
+          24
+        ],
+        "status": "CONFLICT — source documents differ"
+      },
+      "decision": "No final scale is selected in this review package; owner decision follows rendered specimen comparison."
+    },
+    "decisions": [
+      {
+        "id": "TYPE-01",
+        "question": "Select IBM Plex Sans Arabic or Cairo as primary Arabic family.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "TYPE-02",
+        "question": "Confirm English family and technical family, including weights and fallback order.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "TYPE-03",
+        "question": "Approve the type scale after rendered AR/EN/FR comparison.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "TYPE-04",
+        "question": "Set code-font ligature policy.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "TYPE-05",
+        "question": "Verify licensing, redistribution, embedding and font-file provenance.",
+        "status": "NOT VERIFIED"
+      }
+    ],
+    "validationGaps": [
+      "No font files are bundled or installed in the candidate package.",
+      "Arabic shaping, glyph coverage, mark placement, clipping and platform fallback are not validated.",
+      "French LTR specimen coverage must be explicit.",
+      "Licensing and embedding terms have not been independently verified."
+    ]
+  },
+  "colorAccessibility": {
+    "paletteImmutable": true,
+    "contrastMethod": "WCAG 2.x relative luminance, sRGB; ratio computed as (Llighter + 0.05)/(Ldarker + 0.05).",
+    "thresholds": {
+      "normalTextAA": 4.5,
+      "largeTextAA": 3,
+      "nonTextUiAA": 3
+    },
+    "contrastPairs": [
+      {
+        "foreground": "#1C1917",
+        "background": "#FEF3C7",
+        "ratio": 15.71,
+        "normalTextAA": "PASS"
+      },
+      {
+        "foreground": "#78716C",
+        "background": "#FEF3C7",
+        "ratio": 4.31,
+        "normalTextAA": "FAIL",
+        "largeTextAA": "PASS"
+      },
+      {
+        "foreground": "#0EA5A4",
+        "background": "#FEF3C7",
+        "ratio": 2.72,
+        "normalTextAA": "FAIL",
+        "largeTextAA": "FAIL"
+      },
+      {
+        "foreground": "#EA5808",
+        "background": "#FEF3C7",
+        "ratio": 3.2,
+        "normalTextAA": "FAIL",
+        "largeTextAA": "PASS"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "background": "#0EA5A4",
+        "ratio": 3.03,
+        "normalTextAA": "FAIL",
+        "largeTextAA": "PASS"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "background": "#EA5808",
+        "ratio": 3.56,
+        "normalTextAA": "FAIL",
+        "largeTextAA": "PASS"
+      }
+    ],
+    "usageGuidance": {
+      "primaryText": "Dark Brown on Warm Ivory is the demonstrated safe normal-text pairing.",
+      "secondaryText": "Warm Gray on Warm Ivory must not be treated as AA normal text; reserve for large text or non-text decoration pending exact use review.",
+      "brandTeal": "Use as brand/accent or non-text element; do not use as normal-size text on Warm Ivory.",
+      "brandOrange": "Use as accent or large text on Warm Ivory; not normal-size text.",
+      "focus": "Focus indicators need a dedicated adjacent-color and 3:1 non-text contrast review; no final focus token is approved.",
+      "status": "Status colors are not defined by the immutable five-color palette; define and test separately rather than silently reassigning brand colors."
+    },
+    "decisions": [
+      {
+        "id": "COLOR-01",
+        "question": "Approve semantic role mappings without changing the five primitive palette values.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "COLOR-02",
+        "question": "Approve accessible text/surface/control pairings and interaction states.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "COLOR-03",
+        "question": "Define focus ring color, thickness, offset and adjacent-surface contrast.",
+        "status": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "COLOR-04",
+        "question": "Define status colors and verify them independently.",
+        "status": "OWNER DECISION REQUIRED"
+      }
+    ],
+    "note": "Ratios in this decision register are independently recalculated from the listed hex values at implementation time; validate actual UI combinations before release."
+  },
+  "languageAndVisualQa": {
+    "languageContract": {
+      "ar": "RTL",
+      "en": "LTR",
+      "fr": "LTR",
+      "status": "Existing project requirement; French coverage missing from current typography candidate contract."
+    },
+    "requiredScenarios": [
+      "Arabic-only RTL text with diacritics and mixed punctuation",
+      "English-only LTR text",
+      "French LTR text with accents",
+      "Mixed Arabic/Latin identifiers using explicit dir and bdi where appropriate",
+      "Logo at compact, navigation and presentation sizes",
+      "Light and dark surfaces using matching candidate variants",
+      "Keyboard focus and interactive-state adjacency"
+    ],
+    "captureStatus": "PERSISTED VISUAL SCREENSHOT PATH NOT VERIFIED; no rendered screenshot claim is made.",
+    "knownReleaseGate": "NEEDS MORE EVIDENCE — NOT RELEASE APPROVED"
+  },
+  "finalOwnerDecisionsRequired": [
+    "Primary logo lockup and language hierarchy",
+    "Compact symbol approval",
+    "Clear-space and minimum-size rule",
+    "Final type families, weights, scale and licensing",
+    "Semantic colors and focus treatment",
+    "Visual QA evidence and separate production authorization"
+  ]
+}
