@@ -1,6 +1,13 @@
 {
+  "$schema": "./design-tokens.schema.json",
   "name": "DigitalNawa Design Tokens",
+  "schemaVersion": "1.0.0",
   "status": "draft",
+  "governance": {
+    "sourceOfTruth": "This file is the canonical machine-readable brand token source after owner approval.",
+    "approvalNote": "Token groups retain their own approval state. A draft document does not promote candidates to approved values.",
+    "motionScope": "Motion-specific implementation parameters remain in 04-Motion-Identity/brand-tokens.json."
+  },
   "primitive": {
     "color": {
       "warmIvory": "#FEF3C7",
@@ -33,9 +40,9 @@
         "approvalStatus": "provisional"
       },
       "arabic": {
-        "candidates": [
-          "Cairo",
-          "IBM Plex Sans Arabic"
+        "candidate": "IBM Plex Sans Arabic",
+        "alternateCandidates": [
+          "Cairo"
         ],
         "approvalStatus": "provisional"
       },
