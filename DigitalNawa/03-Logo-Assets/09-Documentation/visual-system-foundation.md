@@ -12,12 +12,14 @@ Status: draft — DigitalNawat name update applied; logo geometry and typography
 | Dark Brown | #1C1917 | Primary text and dark monochrome |
 | Warm Orange | #EA5808 | DN monogram N and rising pixels |
 
-## Typography candidates (not approved)
+## Approved typography families (2026-11-30)
 
-- English: Inter.
-- Arabic: Cairo or IBM Plex Sans Arabic.
-- Technical: JetBrains Mono.
-- SVG wordmarks use live text and candidate font stacks; visual output depends on installed fonts until a final font is approved. Font files are not bundled; licensing has not been independently verified.
+- Arabic: **IBM Plex Sans Arabic**, weights 400, 500, 600, 700.
+- English and French: **Inter**, weights 400, 500, 600, 700.
+- Technical: **JetBrains Mono**, weights 400, 500, 700.
+- These family and weight selections are owner-approved. The type scale remains provisional; code-font ligature behavior remains pending QA.
+- Official upstream project pages identify the fonts as SIL Open Font License 1.1 projects. Redistribution must retain the applicable copyright and license notices; font binaries, exact release tags and SHA-256 provenance are not yet committed/pinned.
+- Font files are not bundled. SVG wordmarks still use live text; actual IBM Plex Sans Arabic shaping, font embedding, outline conversion and cross-platform rendering remain unverified.
 
 ## Construction and usage
 
