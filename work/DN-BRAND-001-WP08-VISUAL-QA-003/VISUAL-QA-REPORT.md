@@ -1,0 +1,63 @@
+# DN-BRAND-001-WP08-VISUAL-QA-003 — DigitalNawat Bilingual Logo Review
+
+- Date: 2026-11-30
+- Status: **PASS WITH RELEASE BLOCKERS**
+- Branch: `main`
+- Scope: five English-first bilingual horizontal logo candidates (full color, light background, dark reverse, monochrome dark, monochrome light).
+
+## 1. Visual review
+
+- Standard render at 1120 × 270: PASS; no visible clipping in the reviewed compositions.
+- Arabic wordmark position was shifted left to preserve a safer right margin in the 1120-unit viewBox. Candidate x-position: 840.
+- English name is first; Arabic name is second. English remains LTR and Arabic remains RTL.
+- DN symbol path geometry is consistent across the five variants; no symbol mirroring is used.
+- Full-color, dark-reverse and monochrome presentations render consistently against Warm Ivory and Dark Brown surfaces.
+- The tagline `Build. Innovate. Teach.` is intentionally treated as a supporting lockup, not inserted into the primary bilingual mark.
+- Small-size review at 320 px width: NEEDS MORE EVIDENCE. Arabic wordmark becomes too small for dependable use. Candidate guidance: use the bilingual lockup at 420 px width or above; use the standalone DN symbol below that width. This is provisional sizing guidance, not an owner-approved production rule.
+
+## 2. Technical checks
+
+| Check | Result | Evidence |
+|---|---|---|
+| SVG XML well-formedness | PASS | Five variant files parsed with lxml in the local render review. |
+| Symbol path consistency | PASS | Three path data strings match across five variants. |
+| ViewBox consistency | PASS | All five use `0 0 1120 270`. |
+| RTL/LTR and symbol direction | PASS | Arabic text uses RTL; English uses LTR; no negative horizontal symbol scale. |
+| Render variants | PASS | Full color, light, dark reverse and both monochrome variants reviewed. |
+| Manifest JSON syntax | PASS | Parsed successfully. |
+| Manifest/schema project name | PASS | Both identify `DigitalNawat`. |
+| Manifest asset paths | PASS | 42 entries; zero missing referenced paths in the inspected repository tree. |
+| SHA-256 manifest entries | PASS | Refreshed for 37 SVG assets and the updated token/foundation assets; five bilingual candidate hashes were independently rechecked. |
+| Full JSON Schema validation | NOT RUN | JSON syntax and key identity consistency were checked; no Ajv/schema validator execution is claimed in this review. |
+
+## 3. Rendering environment and typography limitation
+
+- Renderer: Inkscape 1.4 (e7c3feb100, 2024-10-09).
+- Inter is installed in the review environment.
+- IBM Plex Sans Arabic was not resolved by fontconfig; the SVG fallback resolved to Noto Sans Arabic.
+- Cairo was not resolved; Noto Sans Arabic was available and shaped the Arabic wordmark in the review render.
+- Therefore, the current screenshots do **not** prove final IBM Plex Sans Arabic rendering, font licensing, embedding rights, or cross-platform font parity.
+
+## 4. Rebranding scope
+
+- Active master SVGs, variants, favicons, social preview, design tokens and current identity documentation now use DigitalNawat.
+- The asset manifest and its schema now identify DigitalNawat.
+- The legacy repository root `DigitalNawa/` remains unchanged to preserve existing paths.
+- The pre-renaming PDF and DesignCraft identity publications remain in place as historical references and are explicitly marked as such in the manifest.
+- Workstream records and historical evidence retain their original names where changing them would falsify project history.
+
+## 5. Release blockers
+
+1. Final English and Arabic wordmark typefaces, weights, licensing and embedding policy remain unapproved/unverified.
+2. The original visual reference image is absent from the inspected repository; exact logo geometry fidelity is NOT VERIFIED.
+3. Browser and device rendering across Chrome, Safari, Firefox, Android and iOS has not been tested.
+4. Owner approval is still required for the final lockup, its variants and the proposed 420 px minimum-width rule.
+5. Full JSON Schema validator execution and final production authorization remain outstanding.
+
+## 6. Final gate
+
+**NEEDS MORE EVIDENCE — NOT APPROVED FOR PRODUCTION.**
+
+This review validates the current DigitalNawat logo package as a technically coherent visual release candidate. It does not certify final typography, source-geometry fidelity, cross-platform rendering, or production approval.
+
+Visual contact sheets were rendered and inspected during this review session; the binary screenshots were not committed to the repository.
