@@ -19,7 +19,10 @@
       "status": "OWNER-APPROVED",
       "english": "DigitalNawat",
       "arabic": "ديجيتال نواة",
-      "languageHierarchy": ["en", "ar"],
+      "languageHierarchy": [
+        "en",
+        "ar"
+      ],
       "symbolMirroring": false
     },
     "arabicName": "ديجيتال نواة",
@@ -41,7 +44,7 @@
     "canonicalTokens": "DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.json",
     "semanticColorCandidate": "DigitalNawa/03-Logo-Assets/06-Exports/color-semantic-tokens-v0.1.0.json",
     "visualFoundation": "DigitalNawa/03-Logo-Assets/09-Documentation/visual-system-foundation.md",
-    "visualQa": "work/DN-BRAND-001-WP08-VISUAL-QA-002/VISUAL-EVIDENCE-REPORT.md"
+    "visualQa": "work/DN-BRAND-001-WP08-VISUAL-QA-003/VISUAL-QA-REPORT.md"
   },
   "logoDecision": {
     "candidateSource": "work/DN-BRAND-001-WP04-EXEC-001/logo-candidate-index.json",
@@ -119,7 +122,28 @@
       "Original reference image is not present in the inspected repository evidence; exact geometry fidelity is NOT VERIFIED.",
       "Candidate SVGs use live text and depend on renderer-installed fonts.",
       "Dark-background and monochrome variants are provisional."
-    ]
+    ],
+    "releaseCandidatePackage": {
+      "primary": "DigitalNawa/03-Logo-Assets/02-Master/digitalnawat-horizontal-bi-en-master.candidate.svg",
+      "variants": [
+        "DigitalNawa/03-Logo-Assets/03-Variants/light/digitalnawat-horizontal-bi-en-light.candidate.svg",
+        "DigitalNawa/03-Logo-Assets/03-Variants/dark/digitalnawat-horizontal-bi-en-dark-reverse.candidate.svg",
+        "DigitalNawa/03-Logo-Assets/03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-dark.candidate.svg",
+        "DigitalNawa/03-Logo-Assets/03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-light.candidate.svg"
+      ],
+      "status": "RELEASE-CANDIDATE — NOT APPROVED FOR PRODUCTION",
+      "visualQaStatus": "PASS WITH RELEASE BLOCKERS",
+      "visualQa": "work/DN-BRAND-001-WP08-VISUAL-QA-003/VISUAL-QA-REPORT.md",
+      "minimumWidthPx": {
+        "value": 420,
+        "status": "PROVISIONAL — OWNER APPROVAL REQUIRED"
+      },
+      "limitations": [
+        "Final Arabic and English wordmark typefaces, licensing and embedding are not approved/verified.",
+        "Original symbol reference image is absent; exact geometry fidelity is NOT VERIFIED.",
+        "Cross-browser and device rendering has not been validated."
+      ]
+    }
   },
   "typographyDecision": {
     "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
