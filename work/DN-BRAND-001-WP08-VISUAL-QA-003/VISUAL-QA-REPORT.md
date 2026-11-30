@@ -89,3 +89,11 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **PASS — BINARY INTEGRITY:** all 11 WOFF2 SHA-256 values are recorded in the font manifest; upstream OFL notices are retained.
 - **NOT RUN:** repository-native generator execution, WOFF2 decoder validation, browser font loading, Arabic shaping/diacritic placement, French glyph coverage, visual screenshots, print embedding and cross-platform rendering.
 - Earlier notes stating that fonts were not bundled describe the pre-bundle state and are superseded by the 2026-11-30 font package and integration updates.
+
+
+## Typography runtime QA automation — 2026-11-30
+
+- Added a reproducible FontTools/Brotli + Playwright/Chromium test runner at `qa/typography/run_qa.py`.
+- Added GitHub Actions workflow `.github/workflows/typography-runtime-qa.yml` for relevant changes and manual dispatch.
+- Coverage includes 11 WOFF2 decodes, required OpenType tables, Arabic combining-mark and French accented-character cmap coverage, all 11 browser font-face loads, computed font-family and direction, and overflow/screenshots at 360/768/1280 CSS px.
+- **NOT YET RUN:** GitHub returned no workflow runs for the newly committed workflow at the time of this report. No runtime PASS is claimed. The first successful run and its screenshot artifact are still required.

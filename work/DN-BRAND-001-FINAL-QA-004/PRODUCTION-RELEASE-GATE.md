@@ -48,3 +48,11 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **PASS — BINARY SHA-256:** all 11 hashes were computed from the committed WOFF2 bytes and stored in FONT-ASSET-MANIFEST.json.
 - **NOT RUN:** repository generator execution, WOFF2 decoding, browser font loading, Arabic shaping/diacritic placement, French glyph rendering, visual specimen review, PDF embedding and cross-platform parity.
 - **Decision:** source-level integration is complete; production release remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.
+
+
+## Typography runtime QA automation — 2026-11-30
+
+- **ADDED:** isolated FontTools/Brotli + Playwright/Chromium runner at `qa/typography/run_qa.py`.
+- **ADDED:** GitHub Actions workflow `.github/workflows/typography-runtime-qa.yml` triggered by relevant font/token changes and manually dispatchable.
+- **TEST SCOPE:** decode all 11 WOFF2 assets; verify core OpenType tables and Arabic combining-mark/French accented-character cmap coverage; load all 11 family/weight faces in Chromium; verify computed family/direction; check horizontal overflow and capture screenshots at 360/768/1280 CSS px.
+- **STATUS:** workflow is committed, but no workflow run has yet been returned by GitHub. All runtime checks remain **PENDING FIRST SUCCESSFUL RUN**; this automation addition does not change the overall release verdict.
