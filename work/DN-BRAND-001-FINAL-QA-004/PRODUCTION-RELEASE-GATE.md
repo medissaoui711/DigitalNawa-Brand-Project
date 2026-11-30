@@ -96,3 +96,14 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **PRELIMINARY VISUAL OBSERVATION:** the nine screenshots were retrieved and reviewed as a contact sheet and at full-size 360/1280 samples. No obvious clipping or horizontal overflow was visible; Arabic text appears connected in the specimen. This is an AI-assisted preliminary observation, not attributable native-speaker proof of joining quality, mark placement, or mixed bidi punctuation.
 - **STILL OPEN:** native-speaker/owner visual acceptance; Android/iOS; PDF/Office font embedding; keyboard/focus and accessibility adjacency; final logo source geometry and lockup; final production acceptance.
 - **OVERALL:** `NEEDS MORE EVIDENCE — NOT RELEASE APPROVED`. This run supersedes the earlier note that the latest-head workflow was still in progress; it does not close the remaining release gates.
+
+
+## PDF font-embedding runtime evidence — 2026-11-30
+
+- **PASS — CI RUN:** GitHub Actions run `46484055118`, job `142078745939`, conclusion `SUCCESS`, tested commit `b5cd5fdaae6f39cec5eb87cbbecf8c2f991e77ae`.
+- **PASS — PDF FIXTURE:** Chromium exported a two-page A4 typography specimen PDF. The QA runner inspected PDF page font resources with pypdf and confirmed embedded font programs for all three required families: IBM Plex Sans Arabic, Inter, and JetBrains Mono. Embedded font subsets were observed through PDF FontFile2 resources.
+- **PASS — COMBINED RUNTIME:** all 11 WOFF2 assets decoded; 33/33 browser font-face checks passed across Chromium, Firefox and WebKit; 9/9 viewport overflow checks passed at 360/768/1280 CSS px; RTL/LTR computed-direction checks passed.
+- **EVIDENCE ARTIFACT:** artifact ID `15409511089`, ZIP SHA-256 `20bbf7a501d971d92c8a43ae5fc9bc8df8985e4b490076e64088586ff7fd1b7e`. It contains the PDF fixture, machine-readable JSON report and nine browser screenshots.
+- **SCOPE LIMIT:** this proves font embedding only in the controlled Chromium-generated specimen. It does not prove that the original DesignCraft identity PDF is fixed, nor validate PDF/Office export behavior in other authoring applications.
+- **REMAINING:** original DesignCraft PDF root-cause isolation and correction; native-speaker/owner visual acceptance; Android/iOS; Office export; keyboard/focus and accessibility review; final logo geometry fidelity and lockup.
+- **OVERALL:** `NEEDS MORE EVIDENCE — NOT RELEASE APPROVED`. PDF specimen font embedding is now PASS; the original PDF and remaining release gates are still open.
