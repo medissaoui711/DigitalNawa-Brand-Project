@@ -1,4 +1,10 @@
 :root {
+  --dn-font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  --dn-font-en: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --dn-font-technical: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --dn-font-ar-weight-regular: 400; --dn-font-ar-weight-medium: 500; --dn-font-ar-weight-semibold: 600; --dn-font-ar-weight-bold: 700;
+  --dn-font-en-weight-regular: 400; --dn-font-en-weight-medium: 500; --dn-font-en-weight-semibold: 600; --dn-font-en-weight-bold: 700;
+  --dn-font-technical-weight-regular: 400; --dn-font-technical-weight-medium: 500; --dn-font-technical-weight-bold: 700;
   --dn-color-warm-ivory: #FEF3C7;
   --dn-color-warm-gray: #78716C;
   --dn-color-muted-teal: #0EA5A4;
@@ -13,4 +19,7 @@
   --dn-radius-sm: 4px; --dn-radius-md: 8px; --dn-radius-lg: 16px; --dn-radius-pill: 999px;
 }
 [lang="ar"] { direction: rtl; }
-[lang="en"] { direction: ltr; }
+[lang="en"], [lang="fr"] { direction: ltr; }
+[lang="ar"] { font-family: var(--dn-font-ar); }
+[lang="en"], [lang="fr"] { font-family: var(--dn-font-en); }
+code, pre, .dn-technical { font-family: var(--dn-font-technical); }
