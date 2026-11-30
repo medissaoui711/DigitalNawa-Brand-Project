@@ -93,42 +93,42 @@
       "type": "logo-stacked-variant",
       "path": "03-Variants/dark/digitalnawat-stacked-en-dark.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "5ada6d31fa78c7bf6c1ddb36a7110f94be86d3f1b16a927b55d0c5956e7a0471"
+      "sha256": "296649ae5b0855a72a34865812e95b1b485b386beb88e03438265d0dcdeeddf9"
     },
     {
       "id": "03-Variants-dark-digitalnawat-horizontal-ar-dark-svg",
       "type": "logo-horizontal-variant",
       "path": "03-Variants/dark/digitalnawat-horizontal-ar-dark.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "f7095037dcb06c8255273767e8bce7d24f7a20cea856988de0d65cbdc61f3622"
+      "sha256": "90a11cc026b74ec7cca1c7186d79d9e3c67c1840fdea5156077d542aac7855cc"
     },
     {
       "id": "03-Variants-dark-digitalnawat-stacked-ar-dark-svg",
       "type": "logo-stacked-variant",
       "path": "03-Variants/dark/digitalnawat-stacked-ar-dark.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "3f8409b4b68735b327f09c70a965804db0f2a81dee7c3b26925cf367ec77c716"
+      "sha256": "e811d10892710cc6f08f9c2534cbbfa97dcb5272b7613ec57b7a6812c68dd25a"
     },
     {
       "id": "03-Variants-monochrome-dn-symbol-black-svg",
       "type": "logo-symbol-monochrome",
       "path": "03-Variants/monochrome/dn-symbol-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "6c66553a5c1c3c9c5cdbeae481570daac92cc1c5596b4d04c55fb433b3fc2812"
+      "sha256": "4849dd2d1491a9ebe86ea0d1052665a7833b7b0f0c171a73443c92839ef0aeda"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-horizontal-en-black-svg",
       "type": "logo-horizontal-monochrome",
       "path": "03-Variants/monochrome/digitalnawat-horizontal-en-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "908ff79d371367013fe8e0a88f89766cd8ee193382489354409199fec1537f9d"
+      "sha256": "e881f2da8f15da5f7963433057e4877afadcb65a79d751364b576f8d4897d712"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-stacked-en-black-svg",
       "type": "logo-stacked-monochrome",
       "path": "03-Variants/monochrome/digitalnawat-stacked-en-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "01ccfac720c88efcc8e273ecd986650a9b5841e2cb9ebf5f4033889a297f2364"
+      "sha256": "4b7598c23dc61479db005a4a5c8ef287747acd8c2f37fea278e46a2161f1fdd2"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-horizontal-ar-black-svg",
