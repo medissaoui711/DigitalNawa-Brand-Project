@@ -9,35 +9,35 @@
       "type": "logo-symbol-master",
       "path": "02-Master/dn-symbol-master.svg",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "52b96d8f7c706944de8199eccfda27fd624eb2ddf6dadfc23e3a1c982017353a"
+      "sha256": "d9735d7d2e5cfecbe7387f8468cf8f0e89aafe9c821d38afdc6a16da3e6227ba"
     },
     {
-      "id": "02-Master-digitalnawa-horizontal-en-master-svg",
+      "id": "02-Master-digitalnawat-horizontal-en-master-svg",
       "type": "logo-horizontal-master",
-      "path": "02-Master/digitalnawa-horizontal-en-master.svg",
+      "path": "02-Master/digitalnawat-horizontal-en-master.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "2e469bc372767870c8b7bb79895fe06da3f3a6bfa3ffb970d7eaa2fbf2bf6158"
+      "sha256": "43bc2d509fb8fe5f841e2913d7f123c050023fc660241ec8cb06ad45c881276b"
     },
     {
-      "id": "02-Master-digitalnawa-stacked-en-master-svg",
+      "id": "02-Master-digitalnawat-stacked-en-master-svg",
       "type": "logo-stacked-master",
-      "path": "02-Master/digitalnawa-stacked-en-master.svg",
+      "path": "02-Master/digitalnawat-stacked-en-master.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "42656e756784a1d091e93c949c2c17978e8df0c2c453560b36cc6892416e2a7d"
+      "sha256": "1654150f83a151656a3a5567e5b7e36e528b3e19836f88d7572511ceb399ab72"
     },
     {
-      "id": "02-Master-digitalnawa-horizontal-ar-master-svg",
+      "id": "02-Master-digitalnawat-horizontal-ar-master-svg",
       "type": "logo-horizontal-master",
-      "path": "02-Master/digitalnawa-horizontal-ar-master.svg",
+      "path": "02-Master/digitalnawat-horizontal-ar-master.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "4b5fc65318725be59277881de96dec1cb6693fe6bb65b6f22d53c1e7ba8f5261"
+      "sha256": "94d8f2385b715905a49fc1c3d658a2fb6248b6ff7f5a154d610e694d33685e38"
     },
     {
-      "id": "02-Master-digitalnawa-stacked-ar-master-svg",
+      "id": "02-Master-digitalnawat-stacked-ar-master-svg",
       "type": "logo-stacked-master",
-      "path": "02-Master/digitalnawa-stacked-ar-master.svg",
+      "path": "02-Master/digitalnawat-stacked-ar-master.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "710e15a42fd961e48150017341a6868cc0f20b094c53709284f00e15ac54ef7e"
+      "sha256": "6881bd3c8086b187ca32a362422830d7fff40c2e28a711ddd44f7211cd1d06ba"
     },
     {
       "id": "03-Variants-light-dn-symbol-light-svg",
@@ -222,11 +222,11 @@
       "sha256": "3d5f36c29d478edf09a403fddac9b6cb4d5ee976577b41ccae3c7effcb699b8f"
     },
     {
-      "id": "05-Social-digitalnawa-social-preview-svg",
+      "id": "05-Social-digitalnawat-social-preview-svg",
       "type": "social-preview",
-      "path": "05-Social/digitalnawa-social-preview.svg",
+      "path": "05-Social/digitalnawat-social-preview.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "e6c25bc1291409cbbace256480d78f84de8c8fe0bd5752e8f1f7b7f3531ba1f1"
+      "sha256": "92b0e10ee91e529de09590a3d3064f68f43595588d27ec44de7e4e4798d2bc1d"
     },
     {
       "id": "06-Exports-design-tokens-json",
