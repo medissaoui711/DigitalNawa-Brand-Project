@@ -5,12 +5,21 @@
 | Gate | Result | Decision evidence |
 |---|---|---|
 | Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
-| Design-system consistency | NEEDS MORE EVIDENCE | Palette retained; font, functional color, logo, component and collateral decisions remain provisional; four WP08 identities partial. |
+| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights now owner-approved on 2026-11-30. Type scale, logo, functional colors, component and collateral decisions remain open. |
 | Visual/responsive verification | BLOCKED | No permitted rendered evidence for required browser/Office surfaces in the supplied records; screenshots absent or invalid. |
 | Arabic shaping/RTL verification | NEEDS MORE EVIDENCE | Page-2 PDF glyph defect observed; candidate HTML/DOCX shaping is not visually verified. |
 | Accessibility verification | NEEDS MORE EVIDENCE | Static checks/spot contrast only; three approved palette text pairs fail AA normal text in the earlier report; focus and actual pairings unverified. |
 | Print/export verification | NEEDS MORE EVIDENCE | Print specifications are incomplete; WP08 slide SVG/PNG exports absent; PDF font embedding/export route unverified. |
-| Owner decisions/acceptance | NEEDS MORE EVIDENCE | Logo/clear space/type/functional colors/print/contact/export scope and final acceptance remain open. |
+| Owner decisions/acceptance | NEEDS MORE EVIDENCE | Font family/weight decision recorded; logo/clear space/scale/functional colors/print/contact/export scope and final acceptance remain open. |
+
+## Typography decision update — 2026-11-30
+
+- **OWNER-APPROVED:** IBM Plex Sans Arabic 400/500/600/700; Inter 400/500/600/700 for English and French; JetBrains Mono 400/500/700.
+- **LICENSE REVIEW:** Official upstream projects identify the typefaces under SIL OFL 1.1. The license notices must accompany redistributed font software.
+- **NOT YET VERIFIED:** font binaries are not bundled; exact release tags and SHA-256 values are not pinned; Arabic shaping with the selected binary, French specimen rendering, ligature policy and cross-platform rendering are not tested.
+- Existing H2/H3 scale conflict remains unresolved. Family approval does not approve the scale or production embedding.
+
+The typography decision closes the owner-selection item for font families/weights only. It does not close the typography implementation or production gate.
 
 ## Release decision
 
