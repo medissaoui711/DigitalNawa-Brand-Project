@@ -187,12 +187,12 @@
       {
         "id": "TYPE-01",
         "question": "Select IBM Plex Sans Arabic or Cairo as primary Arabic family.",
-        "status": "OWNER-APPROVED — 2026-11-30"
+        "status": "OWNER-APPROVED — IBM Plex Sans Arabic 400/500/600/700 — 2026-11-30"
       },
       {
         "id": "TYPE-02",
         "question": "Confirm English family and technical family, including weights and fallback order.",
-        "status": "OWNER-APPROVED — 2026-11-30"
+        "status": "OWNER-APPROVED — Inter 400/500/600/700; JetBrains Mono 400/500/700 — 2026-11-30"
       },
       {
         "id": "TYPE-03",
@@ -335,7 +335,7 @@
       "ar": "RTL",
       "en": "LTR",
       "fr": "LTR",
-      "status": "Existing project requirement; French coverage missing from current typography candidate contract."
+      "status": "AR/EN/FR language and direction contract declared; rendered specimen verification pending."
     },
     "requiredScenarios": [
       "Arabic-only RTL text with diacritics and mixed punctuation",
@@ -353,13 +353,13 @@
     "Primary logo lockup and language hierarchy",
     "Compact symbol approval",
     "Clear-space and minimum-size rule",
-    "Final type families, weights, scale and licensing",
+    "Typography scale decision and font implementation/embedding verification",
     "Semantic colors and focus treatment",
     "Visual QA evidence and separate production authorization"
   ],
   "lastOwnerDecision": {
     "date": "2026-11-30",
-    "decision": "Approved IBM Plex Sans Arabic, Inter and JetBrains Mono with the specified weights.",
-    "scope": "Font families and weights only; not type scale, logo production approval or overall brand release."
+    "decision": "Approved IBM Plex Sans Arabic 400/500/600/700, Inter 400/500/600/700 for English/French, and JetBrains Mono 400/500/700.",
+    "scope": "Font families and weights only; not type scale, bundled binaries/provenance, rendering/embedding validation, logo production approval or overall brand release."
   }
 }
