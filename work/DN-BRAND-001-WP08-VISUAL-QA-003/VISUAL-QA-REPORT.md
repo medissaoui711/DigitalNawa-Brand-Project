@@ -97,3 +97,14 @@ Visual contact sheets were rendered and inspected during this review session; th
 - Added GitHub Actions workflow `.github/workflows/typography-runtime-qa.yml` for relevant changes and manual dispatch.
 - Coverage includes 11 WOFF2 decodes, required OpenType tables, Arabic combining-mark and French accented-character cmap coverage, all 11 browser font-face loads, computed font-family and direction, and overflow/screenshots at 360/768/1280 CSS px.
 - **NOT YET RUN:** GitHub returned no workflow runs for the newly committed workflow at the time of this report. No runtime PASS is claimed. The first successful run and its screenshot artifact are still required.
+
+
+## Typography runtime QA execution — 2026-11-30
+
+- **PASS:** GitHub Actions run 46481562332, job 142069968433, conclusion SUCCESS; tested code commit 8133af99e3338acd89d0ebdb9bda3d6b879be8e2.
+- **PASS:** FontTools 4.69.1 + Brotli 1.2.1 decoded all 11 WOFF2 assets and verified required OpenType tables.
+- **PASS:** Arabic sample letters/combining marks and French accented-letter coverage found in cmap tables.
+- **PASS:** Chromium 159.0.8154.6 loaded all 11 declared family/weight faces.
+- **PASS:** computed RTL/LTR direction and no horizontal overflow at 360, 768 and 1280 CSS px.
+- **EVIDENCE:** Artifact 15407921632 includes screenshots for the three viewports plus typography-runtime-qa.json. ZIP SHA-256: 1dc341567f6b248833e187f26990d136d468e88ac0cae08933cba4cbdbb19324.
+- **NOT VERIFIED:** visual correctness of Arabic joining/diacritic placement and mixed bidi punctuation; Firefox/Safari; Android/iOS; PDF/Office embedding; final logo geometry/production approval.
