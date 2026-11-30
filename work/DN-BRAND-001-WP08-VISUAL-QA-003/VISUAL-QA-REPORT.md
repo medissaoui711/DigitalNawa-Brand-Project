@@ -48,10 +48,10 @@
 
 ## 5. Release blockers
 
-1. Final English and Arabic wordmark typefaces, weights, licensing and embedding policy remain unapproved/unverified.
+1. Font families and weights are OWNER-APPROVED (2026-11-30). Implementation remains unverified: font binaries, pinned upstream releases, file hashes, redistribution notices, embedding behavior and IBM Plex Sans Arabic shaping.
 2. The original visual reference image is absent from the inspected repository; exact logo geometry fidelity is NOT VERIFIED.
 3. Browser and device rendering across Chrome, Safari, Firefox, Android and iOS has not been tested.
-4. Owner approval is still required for the final lockup, its variants and the proposed 420 px minimum-width rule.
+4. Owner approval is still required for the final lockup and its variants; the proposed 420 px minimum-width rule remains provisional and requires evidence/owner decision.
 5. Full JSON Schema validator execution and final production authorization remain outstanding.
 
 ## 6. Final gate
