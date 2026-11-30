@@ -1,0 +1,213 @@
+{
+  "id": "DN-BRAND-CORE-001",
+  "title": "Brand Core Reconciliation & Decision Kit",
+  "version": "0.1.0",
+  "status": "REVIEW-READY — OWNER DECISIONS PENDING",
+  "branch": "main",
+  "governance": {
+    "approvedValuesMustRemainImmutable": true,
+    "candidateDoesNotBecomeApprovedByPresence": true,
+    "noProductionAssetChangesInThisTask": true,
+    "sourceOfTruth": "Existing approved decisions and canonical design token source; this matrix records review state only."
+  },
+  "approvedCore": {
+    "brandName": "DigitalNawa",
+    "arabicName": "ديجيتال نواة",
+    "tagline": "Build. Innovate. Teach.",
+    "palette": {
+      "warmIvory": "#FEF3C7",
+      "warmGray": "#78716C",
+      "mutedTeal": "#0EA5A4",
+      "darkBrown": "#1C1917",
+      "warmOrange": "#EA5808"
+    },
+    "symbolConcept": "Interlocked D/N monogram with rising pixels"
+  },
+  "sourceReferences": {
+    "logoCandidateIndex": "../DN-BRAND-001-WP04-EXEC-001/logo-candidate-index.json",
+    "logoSpecimen": "../DN-BRAND-001-WP04-EXEC-001/logo-system-specimen.html",
+    "typographyTokens": "../DN-BRAND-001-WP03-EXEC-011/typography-tokens.candidate.json",
+    "typographySpecimen": "../DN-BRAND-001-WP03-EXEC-011/typography-specimen.html",
+    "canonicalDesignTokens": "../../DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.json",
+    "designTokensCss": "../../DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.css",
+    "brandGuidelinesCandidate": "../DN-BRAND-001-WP05-EXEC-001/DigitalNawa-Brand-Guidelines.candidate.md",
+    "integrationAssessment": "../../DigitalNawa/03-Logo-Assets/09-Documentation/DN-BI-09-design-system-integration-v0.1.0.md"
+  },
+  "logoReview": {
+    "candidateCountInSource": 65,
+    "reviewSubset": [
+      {
+        "candidateId": "symbol-only-full-color",
+        "composition": "symbol-only",
+        "language": "none",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/symbol-only/full-color.svg",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+        "role": "Standalone mark candidate"
+      },
+      {
+        "candidateId": "horizontal-bi-ar-primary-full-color",
+        "composition": "bilingual-horizontal",
+        "language": "ar-primary",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-bi-ar-primary/full-color.svg",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+        "role": "Bilingual lockup candidate"
+      },
+      {
+        "candidateId": "horizontal-bi-en-primary-full-color",
+        "composition": "bilingual-horizontal",
+        "language": "en-primary",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-bi-en-primary/full-color.svg",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+        "role": "Bilingual lockup candidate"
+      },
+      {
+        "candidateId": "horizontal-en-tight-full-color",
+        "composition": "horizontal",
+        "language": "en",
+        "file": "../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-tight/full-color.svg",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+        "role": "English horizontal lockup candidate"
+      }
+    ],
+    "knownLimitations": [
+      "Original visual reference was not found in inspected repository evidence; exact geometry fidelity is NOT VERIFIED.",
+      "Candidate SVGs contain editable text and rely on fonts available to the rendering environment.",
+      "Dark-background specimen uses the same transparent full-color SVG; reverse-color variants require separate review."
+    ],
+    "openDecisions": [
+      {
+        "id": "CORE-LOGO-01",
+        "question": "Which composition should be the primary corporate lockup?",
+        "options": [
+          "horizontal-bi-ar-primary-full-color",
+          "horizontal-bi-en-primary-full-color",
+          "horizontal-en-tight-full-color"
+        ],
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "CORE-LOGO-02",
+        "question": "Should the symbol-only mark be approved as the compact/icon variant after small-size testing?",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "CORE-LOGO-03",
+        "question": "Which background-specific and monochrome variants should be included in the approved export set?",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      }
+    ]
+  },
+  "typographyReview": {
+    "families": {
+      "arabicPrimaryCandidate": {
+        "name": "IBM Plex Sans Arabic",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+      },
+      "arabicAlternativeCandidate": {
+        "name": "Cairo",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+      },
+      "englishCandidate": {
+        "name": "Inter",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+      },
+      "technicalCandidate": {
+        "name": "JetBrains Mono",
+        "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+      }
+    },
+    "validationGaps": [
+      "No font files are bundled in the candidate package.",
+      "Arabic shaping, glyph coverage, mark placement, clipping, and cross-platform fallback are not verified.",
+      "Font licensing and redistribution terms are not verified in this task.",
+      "French LTR behavior needs explicit typography and specimen coverage."
+    ],
+    "openDecisions": [
+      {
+        "id": "CORE-TYPE-01",
+        "question": "Approve IBM Plex Sans Arabic as the primary Arabic family or select Cairo?",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "CORE-TYPE-02",
+        "question": "Confirm font weights and role scale after rendered QA.",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "CORE-TYPE-03",
+        "question": "Define technical font ligature policy.",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      }
+    ]
+  },
+  "logoGeometry": {
+    "observedRules": [
+      {
+        "source": "design-tokens.json",
+        "rule": "0.25x symbol height",
+        "status": "EXISTING TOKEN VALUE — APPROVAL SCOPE TO VERIFY"
+      },
+      {
+        "source": "candidate workstream documentation",
+        "rule": "19 units",
+        "status": "CONFLICTING CANDIDATE RULE — OWNER REVIEW REQUIRED"
+      }
+    ],
+    "decision": {
+      "id": "CORE-LOGO-04",
+      "question": "Select one measurable clear-space rule and define minimum-size rules.",
+      "decisionStatus": "OWNER DECISION REQUIRED"
+    }
+  },
+  "colorReview": {
+    "immutableApprovedPalette": true,
+    "semanticMappingsStatus": "CANDIDATE / NEEDS RECONCILIATION",
+    "contrastReviewRequired": true,
+    "reportedContrastValuesAreNotRevalidatedHere": true,
+    "openDecisions": [
+      {
+        "id": "CORE-COLOR-01",
+        "question": "Approve semantic role mappings only after WCAG contrast calculations and usage review.",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      },
+      {
+        "id": "CORE-COLOR-02",
+        "question": "Define accessible text, control, focus, and status color combinations without changing core palette values.",
+        "decisionStatus": "OWNER DECISION REQUIRED"
+      }
+    ]
+  },
+  "languageSupport": {
+    "ar": {
+      "direction": "rtl",
+      "status": "EXISTING CANDIDATE SUPPORT"
+    },
+    "en": {
+      "direction": "ltr",
+      "status": "EXISTING CANDIDATE SUPPORT"
+    },
+    "fr": {
+      "direction": "ltr",
+      "status": "MISSING FROM CURRENT TYPOGRAPHY TOKEN CONTRACT"
+    },
+    "mixedContent": "Use explicit direction for known runs and bdi for unknown inserted content.",
+    "openDecision": {
+      "id": "CORE-LANG-01",
+      "question": "Confirm Arabic RTL and English/French LTR as the baseline language-direction contract.",
+      "decisionStatus": "OWNER DECISION REQUIRED"
+    }
+  },
+  "firstImplementationAcceptance": {
+    "reviewHtmlCreated": true,
+    "decisionMatrixCreated": true,
+    "readmeCreated": true,
+    "productionAssetsModified": false,
+    "existingFilesModified": false,
+    "requiredChecks": [
+      "JSON parses",
+      "HTML references resolve within repository",
+      "review HTML contains four logo options and Arabic/English/French samples",
+      "all candidate states remain explicitly provisional"
+    ]
+  }
+}
