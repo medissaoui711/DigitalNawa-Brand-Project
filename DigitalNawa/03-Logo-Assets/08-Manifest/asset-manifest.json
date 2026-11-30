@@ -307,7 +307,7 @@
     }
   ],
   "metadata": {
-    "note": "Current active brand name: DigitalNawat (owner-approved). Legacy PDF and DesignCraft identity publications remain historical references under their original filenames; they are not current logo exports. Bilingual English-first logo variants are release candidates, not production-approved. Font licensing, cross-platform Arabic shaping, source geometry fidelity, and contract compliance remain open.",
+    "note": "Current active brand name: DigitalNawat (owner-approved). Legacy PDF and DesignCraft identity publications remain historical references under their original filenames; they are not current logo exports. Bilingual English-first logo variants are release candidates, not production-approved. Font licensing, cross-platform Arabic shaping, source geometry fidelity, and contract compliance remain open. Typography families/weights were owner-approved on 2026-11-30. Manifest SHA-256 entries for canonical design-tokens.json, design-tokens.css and visual-system-foundation.md have not yet been recomputed after this update; manifest integrity remains pending and this package is not production-approved.",
     "specificationsReference": [
       "DN-BI-16",
       "DN-BI-17",
