@@ -13,7 +13,15 @@
     "ownerApprovalRequiredForFinalSelections": true
   },
   "approvedCore": {
-    "brandName": "DigitalNawa",
+    "brandName": "DigitalNawat",
+    "previousBrandName": "DigitalNawa",
+    "nameChange": {
+      "status": "OWNER-APPROVED",
+      "english": "DigitalNawat",
+      "arabic": "ديجيتال نواة",
+      "languageHierarchy": ["en", "ar"],
+      "symbolMirroring": false
+    },
     "arabicName": "ديجيتال نواة",
     "tagline": "Build. Innovate. Teach.",
     "palette": {
