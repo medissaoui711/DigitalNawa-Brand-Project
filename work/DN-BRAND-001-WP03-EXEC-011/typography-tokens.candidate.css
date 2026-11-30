@@ -1,13 +1,12 @@
 /*
- * DigitalNawa typography candidate tokens
- * PROVISIONAL — NOT APPROVED FOR PRODUCTION
+ * DigitalNawat approved font-family tokens; scale remains candidate
+ * FONT FAMILIES OWNER-APPROVED — PRODUCTION INTEGRATION PENDING
  * Corresponding candidate export. No production selectors, imports, or external font requests.
  */
 .dn-type-candidate {
   --dn-font-en: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --dn-font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
   --dn-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
-  --dn-font-ar-alternative: Cairo, Tahoma, sans-serif;
   --dn-type-display-size: 48px; --dn-type-display-line: 1.2; --dn-type-display-weight: 700;
   --dn-type-h1-size: 36px; --dn-type-h1-line: 1.25; --dn-type-h1-weight: 700;
   --dn-type-h2-size: 28px; --dn-type-h2-line: 1.35; --dn-type-h2-weight: 600;
@@ -38,5 +37,4 @@
 .dn-type-candidate .role-button { font-size: var(--dn-type-button-size); line-height: var(--dn-type-button-line); font-weight: var(--dn-type-button-weight); }
 .dn-type-candidate .role-code, .dn-type-candidate .role-technical-inline { font-family: var(--dn-font-mono); font-size: var(--dn-type-code-size); line-height: var(--dn-type-code-line); font-weight: var(--dn-type-code-weight); }
 .dn-type-candidate .role-technical-inline { font-size: var(--dn-type-technical-inline-size); line-height: var(--dn-type-technical-inline-line); font-weight: var(--dn-type-technical-inline-weight); }
-.dn-type-candidate .alternative-arabic { font-family: var(--dn-font-ar-alternative); }
 
