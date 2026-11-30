@@ -97,3 +97,41 @@ Subject to owner approval:
 ## 9. Decision required
 
 The owner must approve the authority model and select the canonical token migration approach before implementation. Until then, existing files remain unchanged and their current draft/candidate statuses remain in force.
+
+
+---
+
+## 10. Implementation update — owner-approved scope
+
+**Owner decision:** Approved canonical brand token model: `design-tokens.json` is the canonical brand token source; CSS is generated from it; motion-specific parameters remain in the motion workstream and consume shared brand values through a governed interface.
+
+### Changes committed to `main`
+
+| File | Change |
+|---|---|
+| `06-Exports/design-tokens.json` | Added schema reference, schema version, and governance metadata; retained existing approved palette, spacing, radius, and candidate typography values. |
+| `06-Exports/design-tokens.schema.json` | Added Draft 2020-12 schema for the canonical token document. |
+| `06-Exports/generate-design-tokens.mjs` | Added dependency-free Node.js generator with reference validation and `--check` mode. |
+| `06-Exports/design-tokens.css` | Regenerated from the canonical token data; current CSS output preserves the existing declarations and values. |
+| `08-Manifest/asset-manifest.json` | Updated SHA-256 values for the two manifest-tracked token exports only. |
+
+### Verification evidence
+
+- JSON parse: PASS for canonical token JSON, token schema JSON, and asset manifest JSON.
+- CSS parity: PASS — an in-memory reproduction of the generator's rendering logic produced byte-identical CSS (779 bytes). This is a parity check, not execution of the committed Node.js script.
+- Manifest integrity: PASS — independently computed SHA-256 values match the manifest entries:
+  - `design-tokens.json`: `cc7b7245851d726dc35e9f8305806617701b400959eb4af57943c8006ae2d513`
+  - `design-tokens.css`: `bba5c50c97a8426335b73d9ea971603f671973ea5636e4cb0191503c87da0c8e`
+- Repository read-back: PASS — all changed and newly created files were fetched again from `main`.
+- Node runtime execution (`node generate-design-tokens.mjs --check`): NOT RUN in this environment.
+- JSON Schema validator execution and existing asset-manifest structural validator: NOT RUN in this environment.
+
+### Governance constraints retained
+
+- Document status remains `draft`; the canonical-source architecture is approved, but typography and semantic mappings remain provisional/candidate.
+- The approved five-color palette was not changed.
+- Candidate font choices are intentionally not emitted as active CSS font declarations.
+- Motion-only values were not copied into the brand token source.
+- The asset manifest continues to track the two existing token exports; schema and generator are source/tooling files, not brand asset exports.
+
+**Implementation status:** PARTIAL — canonical source metadata, schema, deterministic generator, CSS parity, and manifest hash refresh are committed. Runtime execution and repository validators remain outstanding.
