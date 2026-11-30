@@ -43,39 +43,44 @@ def validate_browser():
  server=ThreadingHTTPServer(("127.0.0.1",0),handler)
  threading.Thread(target=server.serve_forever,daemon=True).start()
  specimen_url=f"http://127.0.0.1:{server.server_address[1]}/"+quote(str(SPECIMEN.relative_to(ROOT)).replace(os.sep,"/"))
- results={"browser":"Chromium","specimenUrl":specimen_url,"viewports":[],"fontFaces":[]}
+ results={"specimenUrl":specimen_url,"browsers":[]}
  try:
   with sync_playwright() as playwright:
-   browser=playwright.chromium.launch(); page=browser.new_page()
-   response=page.goto(specimen_url,wait_until="networkidle")
-   if response is None or not response.ok: fail(f"Specimen HTTP response failed: {None if response is None else response.status}")
-   page.evaluate("() => document.fonts.ready")
-   for family,spec in EXPECTED.items():
-    for weight in spec["weights"]:
-     loaded=page.evaluate("""async ({family, weight, sample}) => {
-       const faces = await document.fonts.load(String(weight) + ' 16px "' + family + '"', sample);
-       return { count: faces.length, check: document.fonts.check(String(weight) + ' 16px "' + family + '"', sample) };
-     }""",{"family":family,"weight":weight,"sample":spec["sample"]})
-     if not loaded["check"] or loaded["count"]<1: fail(f"Browser did not load {family} {weight}: {loaded}")
-     results["fontFaces"].append({"family":family,"weight":weight,**loaded})
-    computed=page.locator(spec["section"]).evaluate("(el) => ({ direction:getComputedStyle(el).direction, family:getComputedStyle(el).fontFamily })")
-    if computed["direction"]!=spec["direction"]: fail(f"{family}: wrong computed direction: {computed}")
-    if family not in computed["family"]: fail(f"{family}: wrong computed font-family: {computed}")
-   for width in (360,768,1280):
-    page.set_viewport_size({"width":width,"height":1000}); page.wait_for_timeout(150)
-    layout=page.evaluate("""() => ({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,bodyScrollWidth:document.body.scrollWidth,sections:[...document.querySelectorAll('.sample')].map(el=>({className:el.className,width:Math.round(el.getBoundingClientRect().width),scrollWidth:el.scrollWidth}))})""")
-    if layout["scrollWidth"]>width+1 or layout["bodyScrollWidth"]>width+1: fail(f"Horizontal overflow at {width}px: {layout}")
-    screenshot=OUTPUT/f"typography-{width}.png"; page.screenshot(path=str(screenshot),full_page=True)
-    results["viewports"].append({"width":width,"height":1000,"horizontalOverflow":False,"screenshot":str(screenshot.relative_to(ROOT)),"layout":layout})
-   browser.close()
+   for browser_name in ("chromium","firefox","webkit"):
+    engine=getattr(playwright,browser_name)
+    browser=engine.launch()
+    browser_result={"name":browser_name,"version":browser.version,"viewports":[],"fontFaces":[]}
+    page=browser.new_page()
+    response=page.goto(specimen_url,wait_until="networkidle")
+    if response is None or not response.ok: fail(f"{browser_name}: specimen HTTP response failed: {None if response is None else response.status}")
+    page.evaluate("() => document.fonts.ready")
+    for family,spec in EXPECTED.items():
+     for weight in spec["weights"]:
+      loaded=page.evaluate("""async ({family, weight, sample}) => {
+        const faces = await document.fonts.load(String(weight) + ' 16px "' + family + '"', sample);
+        return { count: faces.length, check: document.fonts.check(String(weight) + ' 16px "' + family + '"', sample) };
+      }""",{"family":family,"weight":weight,"sample":spec["sample"]})
+      if not loaded["check"] or loaded["count"]<1: fail(f"{browser_name}: font did not load {family} {weight}: {loaded}")
+      browser_result["fontFaces"].append({"family":family,"weight":weight,**loaded})
+     computed=page.locator(spec["section"]).evaluate("(el) => ({ direction:getComputedStyle(el).direction, family:getComputedStyle(el).fontFamily })")
+     if computed["direction"]!=spec["direction"]: fail(f"{browser_name}: {family} wrong computed direction: {computed}")
+     if family not in computed["family"]: fail(f"{browser_name}: {family} wrong computed font-family: {computed}")
+    for width in (360,768,1280):
+     page.set_viewport_size({"width":width,"height":1000}); page.wait_for_timeout(150)
+     layout=page.evaluate("""() => ({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,bodyScrollWidth:document.body.scrollWidth,sections:[...document.querySelectorAll('.sample')].map(el=>({className:el.className,width:Math.round(el.getBoundingClientRect().width),scrollWidth:el.scrollWidth}))})""")
+     if layout["scrollWidth"]>width+1 or layout["bodyScrollWidth"]>width+1: fail(f"{browser_name}: horizontal overflow at {width}px: {layout}")
+     screenshot=OUTPUT/f"typography-{browser_name}-{width}.png"; page.screenshot(path=str(screenshot),full_page=True)
+     browser_result["viewports"].append({"width":width,"height":1000,"horizontalOverflow":False,"screenshot":str(screenshot.relative_to(ROOT)),"layout":layout})
+    browser.close()
+    results["browsers"].append(browser_result)
  finally: server.shutdown(); server.server_close()
  return results
 def main():
  binary=validate_woff2(); browser=validate_browser()
- report={"project":"DigitalNawat","qa":"PASS","checks":{"woff2Decode":"PASS","glyphCoverage":"PASS","browserFontLoading":"PASS","languageDirection":"PASS","responsiveOverflow":"PASS"},"woff2":binary,"browser":browser}
+ report={"project":"DigitalNawat","qa":"PASS","checks":{"woff2Decode":"PASS","glyphCoverage":"PASS","browserFontLoading":"PASS","languageDirection":"PASS","responsiveOverflow":"PASS","browserEngines":"PASS"},"woff2":binary,"browser":browser}
  OUTPUT.mkdir(parents=True,exist_ok=True); report_path=OUTPUT/"typography-runtime-qa.json"
  report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- print(json.dumps({"status":"PASS","report":str(report_path.relative_to(ROOT)),"woff2Files":len(binary),"browserFontFaces":len(browser["fontFaces"]),"viewports":[x["width"] for x in browser["viewports"]]},ensure_ascii=False))
+ print(json.dumps({"status":"PASS","report":str(report_path.relative_to(ROOT)),"woff2Files":len(binary),"browserEngines":[x["name"] for x in browser["browsers"]],"browserFontFaces":sum(len(x["fontFaces"]) for x in browser["browsers"]),"viewportCount":sum(len(x["viewports"]) for x in browser["browsers"])},ensure_ascii=False))
 if __name__=="__main__":
  try: main()
  except Exception as error:

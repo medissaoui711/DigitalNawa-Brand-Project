@@ -29,8 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Install QA dependencies
         run: python -m pip install --disable-pip-version-check fonttools brotli playwright
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
+      - name: Install Chromium, Firefox and WebKit
+        run: python -m playwright install --with-deps chromium firefox webkit
       - name: Run WOFF2 and browser QA
         run: python qa/typography/run_qa.py
       - name: Upload screenshots and machine-readable evidence

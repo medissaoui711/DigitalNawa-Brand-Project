@@ -108,3 +108,10 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **PASS:** computed RTL/LTR direction and no horizontal overflow at 360, 768 and 1280 CSS px.
 - **EVIDENCE:** Artifact 15407921632 includes screenshots for the three viewports plus typography-runtime-qa.json. ZIP SHA-256: 1dc341567f6b248833e187f26990d136d468e88ac0cae08933cba4cbdbb19324.
 - **NOT VERIFIED:** visual correctness of Arabic joining/diacritic placement and mixed bidi punctuation; Firefox/Safari; Android/iOS; PDF/Office embedding; final logo geometry/production approval.
+
+
+## Cross-engine QA expansion — 2026-11-30
+
+- Expanded automated browser runtime coverage from Chromium-only to Chromium, Firefox and WebKit.
+- Each engine must load all 11 font faces, preserve computed RTL/LTR rules, and pass no-horizontal-overflow checks at 360/768/1280 CSS px; browser-specific screenshots are captured.
+- **PENDING:** multi-engine workflow result. Previous Chromium-only PASS remains valid and is not represented as Firefox/WebKit evidence.

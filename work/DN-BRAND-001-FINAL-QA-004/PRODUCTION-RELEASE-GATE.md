@@ -67,3 +67,9 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **EVIDENCE:** GitHub Actions run 46481562332 (job 142069968433), conclusion SUCCESS. Artifact 15407921632 contains three viewport screenshots and typography-runtime-qa.json; ZIP SHA-256 digest: 1dc341567f6b248833e187f26990d136d468e88ac0cae08933cba4cbdbb19324.
 - **LIMITATION:** automated glyph coverage and browser font loading do not replace human review of Arabic joining, mark placement, bidi punctuation, visual hierarchy and clipping. Firefox/Safari, Android/iOS, Office/PDF embedding and final logo approval remain open.
 - **OVERALL:** NEEDS MORE EVIDENCE — NOT RELEASE APPROVED.
+
+
+## Cross-engine typography QA expansion — 2026-11-30
+
+- **ADDED:** the same automated specimen checks now run on Chromium, Firefox and WebKit, each at 360/768/1280 CSS px, with browser-specific screenshot evidence.
+- **PENDING:** this extension requires a fresh successful CI run before Firefox/WebKit can be marked PASS. Android/iOS, PDF/Office, and human visual inspection remain separate acceptance items.
