@@ -127,7 +127,14 @@ def validate_pdf_export():
  required={"IBM Plex Sans Arabic","Inter","JetBrains Mono"}
  missing=sorted(required-embedded_families)
  if missing: fail(f"PDF font embedding missing for families: {missing}; observed={font_records}")
- return {"status":"PASS","file":str(pdf_path.relative_to(ROOT)),"pages":len(reader.pages),"embeddedFamilies":sorted(embedded_families),"fonts":font_records}
+ extracted="\\n".join(page.extract_text() or "" for page in reader.pages)
+ arabic_chars=sum(1 for char in extracted if "ARABIC" in unicodedata.name(char,""))
+ replacement_count=extracted.count("\\ufffd")
+ nul_count=extracted.count("\\x00")
+ if arabic_chars < 5: fail(f"PDF text extraction did not recover sufficient Arabic characters: {arabic_chars}")
+ if replacement_count: fail(f"PDF text extraction contains replacement characters: {replacement_count}")
+ extraction={"arabicCharactersRecovered":arabic_chars,"replacementCharacters":replacement_count,"nulCharacters":nul_count,"status":"PASS" if nul_count==0 else "PASS_WITH_EXTRACTION_ADVISORY"}
+ return {"status":"PASS","file":str(pdf_path.relative_to(ROOT)),"pages":len(reader.pages),"embeddedFamilies":sorted(embedded_families),"fonts":font_records,"textExtraction":extraction}
 
 def main():
  binary=validate_woff2(); browser=validate_browser(); pdf=validate_pdf_export()
