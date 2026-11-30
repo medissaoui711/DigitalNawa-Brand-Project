@@ -1,4 +1,4 @@
-# DigitalNawatt visual system foundation
+# DigitalNawat visual system foundation
 
 Status: draft — DigitalNawat name update applied; logo geometry and typography remain provisional. The logo symbol concept and palette are approved in the supplied project instructions. No reference image is present; the SVG is a geometric reconstruction from the written concept, not an exact trace. Wordmark typography remains provisional.
 
@@ -37,4 +37,12 @@ Text-sized combinations checked: Dark Brown on Warm Ivory = 15.71:1 (AA pass); W
 
 ## Actual document font use
 
-The 12-page DesignCraft publication uses the app's bundled Source Serif 4 for editorial text. DesignCraft `font.list` reported `source=bundled`, `fsType=0`, and `restrictedLicence=false`. This is document typesetting only; it does not approve Source Serif 4 as a DigitalNawatt brand typeface. The SVG wordmark candidate stacks remain provisional, and their font licensing has not been independently checked. The DigitalNawatt package does not bundle font files.
+The 12-page DesignCraft publication uses the app's bundled Source Serif 4 for editorial text. DesignCraft `font.list` reported `source=bundled`, `fsType=0`, and `restrictedLicence=false`. This is document typesetting only; it does not approve Source Serif 4 as a DigitalNawat brand typeface. The SVG wordmark candidate stacks remain provisional, and their font licensing has not been independently checked. The DigitalNawat package does not bundle font files.
+
+## Bilingual primary lockup candidate
+
+The current primary logo release candidate uses an English-first bilingual horizontal composition: “DigitalNawat” first, followed by “ديجيتال نواة”. The DN symbol remains unchanged and is never mirrored for RTL. The approved tagline “Build. Innovate. Teach.” is kept as a separate supporting lockup rather than forced into the primary bilingual mark.
+
+- Candidate minimum width: 420 px. Below this width, use the standalone DN symbol rather than shrinking the bilingual wordmark further.
+- Preserve at least 0.25 × symbol height as clear space. The revised Arabic wordmark position leaves a right-side safety margin in the 1120 × 270 candidate viewBox.
+- These sizing/layout values are implementation candidates pending owner review and target-platform rendering tests; they do not approve the font family or logo geometry for production.
