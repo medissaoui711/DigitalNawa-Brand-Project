@@ -135,3 +135,14 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **PRELIMINARY VISUAL OBSERVATION:** all nine screenshots were retrieved for visual inspection. At the inspected 360px and 1280px samples, no obvious clipping or horizontal overflow was visible; Arabic glyphs appear connected. The 360px specimen wraps content vertically as expected. This does not establish native-speaker acceptance of Arabic joining, diacritic placement, or mixed-direction punctuation.
 - **REMAINING:** native-speaker/owner visual review; Android/iOS; PDF/Office embedding; keyboard/focus; final logo geometry fidelity and production acceptance.
 - **STATUS:** **PASS WITH RELEASE BLOCKERS**; overall production release remains **NOT APPROVED**.
+
+
+## PDF font embedding and screenshot review — 2026-11-30
+
+- **PASS — CURRENT QA RUN:** GitHub Actions run `46484055118`, job `142078745939`, SUCCESS on commit `b5cd5fdaae6f39cec5eb87cbbecf8c2f991e77ae`.
+- **PASS — PDF EMBEDDING:** Chromium generated a two-page A4 typography specimen PDF. The machine-readable report and direct PDF resource inspection confirm embedded font programs for IBM Plex Sans Arabic, Inter and JetBrains Mono (FontFile2 subsets).
+- **EVIDENCE ARTIFACT:** artifact `15409511089`, SHA-256 `20bbf7a501d971d92c8a43ae5fc9bc8df8985e4b490076e64088586ff7fd1b7e`; contains `typography-specimen.pdf`, `typography-runtime-qa.json` and nine browser screenshots.
+- **VISUAL OBSERVATION:** the nine screenshots were assembled and inspected as a contact sheet. No obvious horizontal overflow or clipping was observed at 360, 768 or 1280 CSS px; Arabic sample text appears connected at the inspected scale. This is a preliminary AI-assisted visual observation, not native-speaker sign-off for joining, diacritic placement, bidi punctuation or typographic quality.
+- **LIMITATION:** PDF embedding PASS applies only to this Chromium-generated specimen. The original DesignCraft identity PDF has not been repaired or revalidated.
+- **REMAINING:** native-speaker/owner visual review; original PDF root-cause correction; Android/iOS; Office export; keyboard/focus/accessibility; final logo geometry and production approval.
+- **STATUS:** **PASS WITH RELEASE BLOCKERS**; production release remains **NOT APPROVED**.
