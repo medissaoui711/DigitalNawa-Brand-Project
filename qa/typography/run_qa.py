@@ -6,6 +6,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import quote
 from fontTools.ttLib import TTFont
+from pypdf import PdfReader
 from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 FONT_ROOT = ROOT / "DigitalNawa/03-Logo-Assets/10-Fonts"
@@ -75,9 +76,59 @@ def validate_browser():
     results["browsers"].append(browser_result)
  finally: server.shutdown(); server.server_close()
  return results
+def validate_pdf_export():
+ """Export the specimen through Chromium's print pipeline and verify embedded font resources."""
+ if not SPECIMEN.is_file(): fail(f"Missing specimen: {SPECIMEN}")
+ OUTPUT.mkdir(parents=True,exist_ok=True)
+ handler=lambda *args,**kwargs: QuietHandler(*args,directory=str(ROOT),**kwargs)
+ server=ThreadingHTTPServer(("127.0.0.1",0),handler)
+ threading.Thread(target=server.serve_forever,daemon=True).start()
+ specimen_url=f"http://127.0.0.1:{server.server_address[1]}/"+quote(str(SPECIMEN.relative_to(ROOT)).replace(os.sep,"/"))
+ pdf_path=OUTPUT/"typography-specimen.pdf"
+ try:
+  with sync_playwright() as playwright:
+   browser=playwright.chromium.launch()
+   page=browser.new_page()
+   response=page.goto(specimen_url,wait_until="networkidle")
+   if response is None or not response.ok: fail(f"PDF specimen HTTP response failed: {None if response is None else response.status}")
+   page.evaluate("() => document.fonts.ready")
+   page.pdf(path=str(pdf_path),format="A4",print_background=True,prefer_css_page_size=False,margin={"top":"12mm","right":"12mm","bottom":"12mm","left":"12mm"})
+   browser.close()
+ finally:
+  server.shutdown(); server.server_close()
+ reader=PdfReader(str(pdf_path))
+ if not reader.pages: fail("Chromium PDF export produced no pages")
+ embedded_families=set(); font_records=[]
+ for page_index,page in enumerate(reader.pages,1):
+  resources=page.get("/Resources")
+  if resources is None: continue
+  fonts=resources.get("/Font")
+  if fonts is None: continue
+  for ref in fonts.values():
+   font=ref.get_object()
+   names=[str(font.get("/BaseFont",""))]
+   descendants=font.get("/DescendantFonts")
+   font_objects=[font]
+   if descendants:
+    for descendant_ref in descendants:
+     descendant=descendant_ref.get_object()
+     font_objects.append(descendant)
+     names.append(str(descendant.get("/BaseFont","")))
+   normalized=" ".join(names).lower().replace(" ","").replace("-","").replace("_","")
+   family=next((candidate for token,candidate in (("ibmplexsansarabic","IBM Plex Sans Arabic"),("jetbrainsmono","JetBrains Mono"),("inter","Inter")) if token in normalized),None)
+   if family is None: continue
+   descriptors=[obj.get("/FontDescriptor") for obj in font_objects if obj.get("/FontDescriptor") is not None]
+   embedded=any(any(key in descriptor.get_object() for key in ("/FontFile","/FontFile2","/FontFile3")) for descriptor in descriptors)
+   font_records.append({"page":page_index,"family":family,"baseFont":names[0],"embedded":embedded})
+   if embedded: embedded_families.add(family)
+ required={"IBM Plex Sans Arabic","Inter","JetBrains Mono"}
+ missing=sorted(required-embedded_families)
+ if missing: fail(f"PDF font embedding missing for families: {missing}; observed={font_records}")
+ return {"status":"PASS","file":str(pdf_path.relative_to(ROOT)),"pages":len(reader.pages),"embeddedFamilies":sorted(embedded_families),"fonts":font_records}
+
 def main():
- binary=validate_woff2(); browser=validate_browser()
- report={"project":"DigitalNawat","qa":"PASS","checks":{"woff2Decode":"PASS","glyphCoverage":"PASS","browserFontLoading":"PASS","languageDirection":"PASS","responsiveOverflow":"PASS","browserEngines":"PASS"},"woff2":binary,"browser":browser}
+ binary=validate_woff2(); browser=validate_browser(); pdf=validate_pdf_export()
+ report={"project":"DigitalNawat","qa":"PASS","checks":{"woff2Decode":"PASS","glyphCoverage":"PASS","browserFontLoading":"PASS","languageDirection":"PASS","responsiveOverflow":"PASS","browserEngines":"PASS","pdfFontEmbedding":"PASS"},"woff2":binary,"browser":browser,"pdf":pdf}
  OUTPUT.mkdir(parents=True,exist_ok=True); report_path=OUTPUT/"typography-runtime-qa.json"
  report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps({"status":"PASS","report":str(report_path.relative_to(ROOT)),"woff2Files":len(binary),"browserEngines":[x["name"] for x in browser["browsers"]],"browserFontFaces":sum(len(x["fontFaces"]) for x in browser["browsers"]),"viewportCount":sum(len(x["viewports"]) for x in browser["browsers"])},ensure_ascii=False))
