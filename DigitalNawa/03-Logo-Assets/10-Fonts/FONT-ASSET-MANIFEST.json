@@ -1,0 +1,166 @@
+{
+  "name": "DigitalNawat Font Assets",
+  "version": "1.0.0",
+  "status": "BUNDLED — IMPLEMENTATION QA PENDING",
+  "pinnedSources": {
+    "IBM Plex Sans Arabic": {
+      "upstream": "IBM/plex",
+      "release": "@ibm/plex-sans-arabic@1.1.0",
+      "commit": "1da12f02587b630c07e92692d21492d722f53614",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "license": "IBM-Plex-Sans-Arabic/OFL.txt"
+    },
+    "Inter": {
+      "upstream": "rsms/inter",
+      "release": "v4.1",
+      "commit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "license": "Inter/OFL.txt"
+    },
+    "JetBrains Mono": {
+      "upstream": "JetBrains/JetBrainsMono",
+      "release": "v2.304",
+      "commit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "license": "JetBrains-Mono/OFL.txt",
+      "ligatures": "Disabled in specimen pending visual review"
+    }
+  },
+  "files": [
+    {
+      "family": "IBM Plex Sans Arabic",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Regular.woff2",
+      "weight": 400,
+      "upstreamRepository": "IBM/plex",
+      "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Regular.woff2",
+      "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
+      "upstreamGitBlobSha": "695d303cc25104463a86fa0b42bad47b27d187bf",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Medium.woff2",
+      "weight": 500,
+      "upstreamRepository": "IBM/plex",
+      "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Medium.woff2",
+      "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
+      "upstreamGitBlobSha": "ced3646c77cdd8a054e0647ff46dc533e5419fa9",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-SemiBold.woff2",
+      "weight": 600,
+      "upstreamRepository": "IBM/plex",
+      "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-SemiBold.woff2",
+      "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
+      "upstreamGitBlobSha": "eda08d3bb808cc95a73244992a8cee8ad7fbcb59",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Bold.woff2",
+      "weight": 700,
+      "upstreamRepository": "IBM/plex",
+      "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Bold.woff2",
+      "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
+      "upstreamGitBlobSha": "08e2028e2971a41251f29046cdc15ccd229487a6",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "Inter",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Regular.woff2",
+      "weight": 400,
+      "upstreamRepository": "rsms/inter",
+      "upstreamPath": "docs/font-files/Inter-Regular.woff2",
+      "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+      "upstreamGitBlobSha": "2bcd222ecfae996d035ff72bf70672305cc29261",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "Inter",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Medium.woff2",
+      "weight": 500,
+      "upstreamRepository": "rsms/inter",
+      "upstreamPath": "docs/font-files/Inter-Medium.woff2",
+      "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+      "upstreamGitBlobSha": "fdfdcc699fc1e19eb1943c2896e8d66e17b538ff",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "Inter",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-SemiBold.woff2",
+      "weight": 600,
+      "upstreamRepository": "rsms/inter",
+      "upstreamPath": "docs/font-files/Inter-SemiBold.woff2",
+      "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+      "upstreamGitBlobSha": "fbae113d2855e22c06376495bd2dfe5f02411272",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "Inter",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/Inter/Inter-Bold.woff2",
+      "weight": 700,
+      "upstreamRepository": "rsms/inter",
+      "upstreamPath": "docs/font-files/Inter-Bold.woff2",
+      "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+      "upstreamGitBlobSha": "b9e3cb3b1fde34010b001d0a069b6a5ce2a08d0f",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "JetBrains Mono",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/JetBrains-Mono/JetBrainsMono-Regular.woff2",
+      "weight": 400,
+      "upstreamRepository": "JetBrains/JetBrainsMono",
+      "upstreamPath": "fonts/webfonts/JetBrainsMono-Regular.woff2",
+      "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
+      "upstreamGitBlobSha": "40da427651937ac3b65ea6842f9448a810f719c6",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "JetBrains Mono",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/JetBrains-Mono/JetBrainsMono-Medium.woff2",
+      "weight": 500,
+      "upstreamRepository": "JetBrains/JetBrainsMono",
+      "upstreamPath": "fonts/webfonts/JetBrainsMono-Medium.woff2",
+      "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
+      "upstreamGitBlobSha": "669d04cdf2d841e79bbf13d46d90e280ecbfe82d",
+      "sha256": "PENDING — compute from committed binary bytes"
+    },
+    {
+      "family": "JetBrains Mono",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/JetBrains-Mono/JetBrainsMono-Bold.woff2",
+      "weight": 700,
+      "upstreamRepository": "JetBrains/JetBrainsMono",
+      "upstreamPath": "fonts/webfonts/JetBrainsMono-Bold.woff2",
+      "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
+      "upstreamGitBlobSha": "4917f43410757b48e4ad1eca81b868dfe405d25b",
+      "sha256": "PENDING — compute from committed binary bytes"
+    }
+  ],
+  "qa": {
+    "fontBinaryPresence": "PASS — 11 WOFF2 files bundled",
+    "licensePresence": "PASS — 3 upstream OFL notices bundled",
+    "woff2Decoding": "NOT RUN",
+    "sha256": "PENDING",
+    "browserRendering": "NOT RUN",
+    "arabicShaping": "NOT RUN",
+    "frenchGlyphCoverage": "NOT RUN",
+    "crossPlatform": "NOT RUN"
+  },
+  "note": "Git blob IDs identify exact Git objects and are not SHA-256 hashes. Font assets are pinned to immutable upstream commits."
+}
