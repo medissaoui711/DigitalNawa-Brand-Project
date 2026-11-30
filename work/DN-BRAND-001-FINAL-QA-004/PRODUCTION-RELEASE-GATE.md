@@ -84,3 +84,15 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **EVIDENCE:** GitHub Actions run 46482412819, job 142072967378, conclusion SUCCESS. Artifact 15407418075 includes nine screenshots and JSON report; ZIP SHA-256 digest: 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0.
 - **REMAINING:** human visual inspection of the nine screenshots; Android/iOS; PDF/Office embedding; keyboard/focus; final logo geometry and owner release acceptance.
 - **OVERALL:** NEEDS MORE EVIDENCE — NOT RELEASE APPROVED.
+
+
+## Latest typography runtime evidence — 2026-11-30 (supersedes earlier pending-run notes)
+
+- **PASS — CURRENT HEAD RUN:** GitHub Actions run `46482798910`, job `142074321743`, conclusion `SUCCESS`, tested commit `45df6a589ec9cd5621d77de9e45d3fc6ace23321`.
+- **PASS — WOFF2 / GLYPH SAMPLE:** all 11 WOFF2 files decoded; required OpenType tables and the selected Arabic/French/technical sample cmap checks passed with zero missing codepoints.
+- **PASS — THREE DESKTOP ENGINES:** Chromium, Firefox and WebKit each loaded all 11 family/weight faces (33 successful font-face checks).
+- **PASS — DIRECTION / RESPONSIVE:** Arabic RTL and French LTR computed-direction checks passed; no horizontal overflow at 360, 768 or 1280 CSS px in any engine (9 viewport checks).
+- **EVIDENCE ARTIFACT:** `digitalnawat-typography-runtime-qa`, artifact ID `15408198143`; ZIP SHA-256 `48e77722abcf56025991cdc8fdf57993ea24713cdaa63815d2fa7b119ebc105d`. Contains nine engine/viewport screenshots and `typography-runtime-qa.json`.
+- **PRELIMINARY VISUAL OBSERVATION:** the nine screenshots were retrieved and reviewed as a contact sheet and at full-size 360/1280 samples. No obvious clipping or horizontal overflow was visible; Arabic text appears connected in the specimen. This is an AI-assisted preliminary observation, not attributable native-speaker proof of joining quality, mark placement, or mixed bidi punctuation.
+- **STILL OPEN:** native-speaker/owner visual acceptance; Android/iOS; PDF/Office font embedding; keyboard/focus and accessibility adjacency; final logo source geometry and lockup; final production acceptance.
+- **OVERALL:** `NEEDS MORE EVIDENCE — NOT RELEASE APPROVED`. This run supersedes the earlier note that the latest-head workflow was still in progress; it does not close the remaining release gates.
