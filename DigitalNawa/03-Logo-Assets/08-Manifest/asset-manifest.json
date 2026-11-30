@@ -233,7 +233,7 @@
       "type": "design-tokens-json",
       "path": "06-Exports/design-tokens.json",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "cc7b7245851d726dc35e9f8305806617701b400959eb4af57943c8006ae2d513"
+      "sha256": "d71beeb4c14dcee62a57d836a869c2003ec15c8787e964baf3d91a8f6e5364fd"
     },
     {
       "id": "06-Exports-design-tokens-css",
@@ -247,7 +247,7 @@
       "type": "design-system-documentation",
       "path": "09-Documentation/visual-system-foundation.md",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "d86c992ad60c0e5df28839378db263d53fc3d0285c294a33560a87fb7738c4d1"
+      "sha256": "484700b67f74e9d071beaca152acfa12cc512cef238c9126dae30678018ddd9d"
     },
     {
       "id": "digitalnawa-brand-identity-native-document",
