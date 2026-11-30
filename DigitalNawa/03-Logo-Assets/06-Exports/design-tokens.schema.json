@@ -172,6 +172,28 @@
             "provisional",
             "approved"
           ]
+        },
+        "weights": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "enum": [
+              400,
+              500,
+              600,
+              700
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "ligatures": {
+          "type": "string",
+          "enum": [
+            "pending-qa",
+            "enabled",
+            "disabled"
+          ]
         }
       },
       "additionalProperties": false
