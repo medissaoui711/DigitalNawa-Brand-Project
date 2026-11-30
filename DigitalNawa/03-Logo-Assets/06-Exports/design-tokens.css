@@ -92,6 +92,6 @@
   --dn-space-1: 4px; --dn-space-2: 8px; --dn-space-3: 12px; --dn-space-4: 16px; --dn-space-5: 24px; --dn-space-6: 32px; --dn-space-7: 48px; --dn-space-8: 64px;
   --dn-radius-sm: 4px; --dn-radius-md: 8px; --dn-radius-lg: 16px; --dn-radius-pill: 999px;
 }
-[lang="ar"] { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }
-[lang="en"], [lang="fr"] { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }
-code, pre, .dn-technical { font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+:lang(ar) { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }
+:lang(en), :lang(fr) { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }
+code, pre, .dn-technical { direction: ltr; unicode-bidi: isolate; font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }

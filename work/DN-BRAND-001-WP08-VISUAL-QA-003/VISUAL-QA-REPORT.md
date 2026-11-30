@@ -80,3 +80,12 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **ADDED:** local specimen `typography-specimen.html` and local-only `typography-specimen.css`; JetBrains Mono ligatures are disabled in the specimen pending review.
 - **NOT RUN:** WOFF2 decode validation, SHA-256 calculation, browser rendering, Arabic shaping/mark placement, French glyph coverage, cross-browser/device parity and PDF/print embedding.
 - The font package is bundled, but it is not yet wired into production selectors and does not close the overall production gate.
+
+
+## Typography integration follow-up — 2026-11-30
+
+- **PASS — SOURCE INTEGRATION:** canonical token JSON and schema map all 11 local font files; the generator emits the 11 matching WOFF2 faces; the generated CSS is read back from the repository.
+- **PASS — LANGUAGE/BIDI SOURCE RULES:** `:lang(ar)` selects IBM Plex Sans Arabic and RTL; `:lang(en)` and `:lang(fr)` select Inter and LTR; technical code runs are isolated LTR and use JetBrains Mono.
+- **PASS — BINARY INTEGRITY:** all 11 WOFF2 SHA-256 values are recorded in the font manifest; upstream OFL notices are retained.
+- **NOT RUN:** repository-native generator execution, WOFF2 decoder validation, browser font loading, Arabic shaping/diacritic placement, French glyph coverage, visual screenshots, print embedding and cross-platform rendering.
+- Earlier notes stating that fonts were not bundled describe the pre-bundle state and are superseded by the 2026-11-30 font package and integration updates.

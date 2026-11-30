@@ -105,9 +105,9 @@ function render(tokens) {
   const radii = Object.entries(tokens.primitive.radius).filter(([key]) => key !== 'none');
   lines.push('  ' + radii.map(([key, value]) => '--dn-radius-' + kebab(key) + ': ' + value + 'px;').join(' '));
   lines.push('}');
-  lines.push('[lang="ar"] { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }');
-  lines.push('[lang="en"], [lang="fr"] { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }');
-  lines.push('code, pre, .dn-technical { font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }');
+  lines.push(':lang(ar) { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }');
+  lines.push(':lang(en), :lang(fr) { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }');
+  lines.push('code, pre, .dn-technical { direction: ltr; unicode-bidi: isolate; font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }');
   return lines.join('\n') + '\n';
 }
 
