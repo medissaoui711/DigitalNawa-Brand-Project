@@ -44,35 +44,35 @@
       "type": "logo-symbol-variant",
       "path": "03-Variants/light/dn-symbol-light.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "2a04ad5cd7ee6a14ec5c12934c567bd78096e0108431f551220f7b147e36652c"
+      "sha256": "1248663168eeee068a0e0198a022df3fe6ea40d0e417bd7f7f2eb97808850bc8"
     },
     {
-      "id": "03-Variants-light-digitalnawa-horizontal-en-light-svg",
+      "id": "03-Variants-light-digitalnawat-horizontal-en-light-svg",
       "type": "logo-horizontal-variant",
-      "path": "03-Variants/light/digitalnawa-horizontal-en-light.svg",
+      "path": "03-Variants/light/digitalnawat-horizontal-en-light.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "75a792cc07a166f764e9b5c0d7ef104386723d7f4b6f377cffea4b91baf65512"
+      "sha256": "6c829e947df31ed04657df338a600b39c99a3706487f8e057f203826c9b4b019"
     },
     {
-      "id": "03-Variants-light-digitalnawa-stacked-en-light-svg",
+      "id": "03-Variants-light-digitalnawat-stacked-en-light-svg",
       "type": "logo-stacked-variant",
-      "path": "03-Variants/light/digitalnawa-stacked-en-light.svg",
+      "path": "03-Variants/light/digitalnawat-stacked-en-light.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "9c90fc87e8999373a263118ed6b9701dc72080d6b75b7debec1c82785fd87400"
+      "sha256": "1e979e58825e637f7db86904c01e1113ada10537289f0fd2e8e22cd71375d633"
     },
     {
-      "id": "03-Variants-light-digitalnawa-horizontal-ar-light-svg",
+      "id": "03-Variants-light-digitalnawat-horizontal-ar-light-svg",
       "type": "logo-horizontal-variant",
-      "path": "03-Variants/light/digitalnawa-horizontal-ar-light.svg",
+      "path": "03-Variants/light/digitalnawat-horizontal-ar-light.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "f90a13d3d0e2079293ffb44db5af169794537fc0d616158b89ccf371dd62cf9c"
+      "sha256": "0f085a549fca0c3d9ada1aa762b763da62e0984ae352262c110a1a548db04328"
     },
     {
-      "id": "03-Variants-light-digitalnawa-stacked-ar-light-svg",
+      "id": "03-Variants-light-digitalnawat-stacked-ar-light-svg",
       "type": "logo-stacked-variant",
-      "path": "03-Variants/light/digitalnawa-stacked-ar-light.svg",
+      "path": "03-Variants/light/digitalnawat-stacked-ar-light.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "ae0ef3680c2fc2df27672b961437ddc0909067dec39ed0d658c48e6071d62321"
+      "sha256": "a3e956737056fc06da9b2c7a8d01275eacaba7ce0a5bf956b380db7c1f95b522"
     },
     {
       "id": "03-Variants-dark-dn-symbol-dark-svg",
@@ -180,11 +180,11 @@
       "sha256": "26f8aed6a77a3090bb9d57013740b01e7f3262e8eca4e725d8c4ce0070cd00e0"
     },
     {
-      "id": "04-Favicon-digitalnawa-icon-16-svg",
+      "id": "04-Favicon-digitalnawat-icon-16-svg",
       "type": "application-icon",
-      "path": "04-Favicon/digitalnawa-icon-16.svg",
+      "path": "04-Favicon/digitalnawat-icon-16.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "74809a3e517e7a55e212334d9ebe0b3ef626d36648c4fa97023e41f536e359ff"
+      "sha256": "f9e30e7ec41a3acc44c354ccf2e24394da6bee0d0478d0ee1e805103db383d5d"
     },
     {
       "id": "04-Favicon-digitalnawa-icon-32-svg",
