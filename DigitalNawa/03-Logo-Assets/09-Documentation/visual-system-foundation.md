@@ -47,4 +47,4 @@ The current primary logo release candidate uses an English-first bilingual horiz
 
 - Candidate minimum width: 420 px. Below this width, use the standalone DN symbol rather than shrinking the bilingual wordmark further.
 - Preserve at least 0.25 × symbol height as clear space. The revised Arabic wordmark position leaves a right-side safety margin in the 1120 × 270 candidate viewBox.
-- These sizing/layout values are implementation candidates pending owner review and target-platform rendering tests; they do not approve the font family or logo geometry for production.
+- These sizing/layout values are implementation candidates pending owner review and target-platform rendering tests; they do not approve logo geometry or production rendering.

@@ -79,7 +79,7 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **PASS — SOURCE PINNING:** files were retrieved from immutable upstream commits recorded in `DigitalNawa/03-Logo-Assets/10-Fonts/FONT-ASSET-MANIFEST.json`.
 - **ADDED:** local specimen `typography-specimen.html` and local-only `typography-specimen.css`; JetBrains Mono ligatures are disabled in the specimen pending review.
 - **NOT RUN:** WOFF2 decode validation, SHA-256 calculation, browser rendering, Arabic shaping/mark placement, French glyph coverage, cross-browser/device parity and PDF/print embedding.
-- The font package is bundled, but it is not yet wired into production selectors and does not close the overall production gate.
+- At this checkpoint the font package was bundled but not yet wired into production selectors; this state is superseded by the typography integration follow-up below.
 
 
 ## Typography integration follow-up — 2026-11-30

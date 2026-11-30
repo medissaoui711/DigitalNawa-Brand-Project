@@ -9,7 +9,7 @@
     "fontsDownloadedOrInstalled": true,
     "visualRenderingValidated": false,
     "arabicShapingValidated": false,
-    "licenseReview": "UPSTREAM OFL 1.1 NOTICES BUNDLED FOR ALL THREE FAMILIES; FONT FILES PINNED TO IMMUTABLE UPSTREAM COMMITS; SHA-256 COMPUTATION AND BROWSER/SHAPING QA PENDING",
+    "licenseReview": "UPSTREAM OFL 1.1 NOTICES BUNDLED FOR ALL THREE FAMILIES; FONT FILES PINNED TO IMMUTABLE UPSTREAM COMMITS; SHA-256 VERIFIED; BROWSER/SHAPING QA PENDING",
     "fontAssetsBundled": true,
     "fontReleasePins": {
       "IBM Plex Sans Arabic": "@ibm/plex-sans-arabic@1.1.0 / IBM/plex@1da12f02587b630c07e92692d21492d722f53614",
@@ -184,7 +184,7 @@
   "fallbackBehavior": "If a candidate family is unavailable, the next listed system fallback is used; actual fallback varies by platform.",
   "limitations": [
     "Font binaries are bundled and declared by canonical generated CSS; runtime loading and visual rendering remain unverified.",
-    "Upstream source commits are pinned in FONT-ASSET-MANIFEST.json; SHA-256 file hashes are pending.",
+    "Upstream source commits and SHA-256 file hashes are pinned/verified; WOFF2 decoding and browser/shaping QA remain pending.",
     "Browser rendering, glyph coverage, Arabic shaping, mark placement, clipping and print output are not validated.",
     "French LTR is declared in the language contract but requires rendered specimen verification.",
     "JetBrains Mono ligature policy remains pending QA."

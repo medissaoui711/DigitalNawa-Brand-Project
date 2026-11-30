@@ -4,7 +4,7 @@
 
 | Gate | Result | Decision evidence |
 |---|---|---|
-| Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. The asset manifest explicitly records that SHA-256 entries for canonical design-tokens.json, design-tokens.css and visual-system-foundation.md need recomputation after the typography update. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
+| Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. The asset manifest now records refreshed SHA-256 values for canonical design-tokens.json, generated design-tokens.css, visual-system-foundation.md and the font manifest, plus SHA-256 values for all 11 WOFF2 files and three OFL notices. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
 | Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries, upstream pins and SHA-256 provenance are verified; canonical CSS source integration is complete, while WOFF2 decoding/rendering remain unverified. Type scale, logo, functional colors, component and collateral decisions remain open. |
 | Visual/responsive verification | BLOCKED | No permitted rendered evidence for required browser/Office surfaces in the supplied records; screenshots absent or invalid. |
 | Arabic shaping/RTL verification | NEEDS MORE EVIDENCE | Page-2 PDF glyph defect observed; candidate HTML/DOCX shaping is not visually verified. |
@@ -16,10 +16,10 @@
 
 - **OWNER-APPROVED:** IBM Plex Sans Arabic 400/500/600/700; Inter 400/500/600/700 for English and French; JetBrains Mono 400/500/700.
 - **LICENSE REVIEW:** Official upstream projects identify the typefaces under SIL OFL 1.1. The license notices must accompany redistributed font software.
-- **NOT YET VERIFIED:** 11 WOFF2 binaries and three OFL notices are bundled; upstream commits and SHA-256 values are pinned/verified; canonical generated CSS declares all 11 local font faces. WOFF2 decoding, Arabic shaping with the selected binary, French specimen rendering, ligature policy and cross-platform rendering are not tested.
+- **SOURCE INTEGRATION COMPLETE; RUNTIME QA PENDING:** 11 WOFF2 binaries and three OFL notices are bundled; upstream commits and SHA-256 values are pinned/verified; canonical generated CSS declares all 11 local font faces. WOFF2 decoding, Arabic shaping with the selected binary, French specimen rendering, ligature policy and cross-platform rendering are not tested.
 - Existing H2/H3 scale conflict remains unresolved. Family approval does not approve the scale or production embedding.
 
-The typography decision closes the owner-selection item for font families/weights only. It does not close the typography implementation or production gate.
+The typography decision closes owner selection, and the subsequent source-integration update closes canonical font-face generation. It does not close runtime font loading, shaping, visual QA or the overall production gate.
 
 ## Release decision
 
@@ -37,7 +37,7 @@ Do not approve the brand package for production release from this audit. Source-
 
 ## Font asset package update — 2026-11-30
 
-The approved font package is now bundled at `DigitalNawa/03-Logo-Assets/10-Fonts/` with 11 WOFF2 files, three upstream OFL notices, immutable upstream commit references, and a local AR/EN/FR/technical specimen. This closes the missing-binary and missing-license-notice inventory items. It does **not** close SHA-256 verification, WOFF2 decoding, font integration, shaping, browser/device rendering, print embedding or final logo acceptance. Overall gate remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.
+The initial package-bundling checkpoint closed the missing-binary and missing-license-notice inventory items. At that checkpoint SHA-256 and canonical integration remained pending; these were subsequently completed at source level in the integration update below. WOFF2 decoding, shaping, browser/device rendering, print embedding and final logo acceptance remain pending. Overall gate remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.
 
 
 ## Canonical typography integration update — 2026-11-30
