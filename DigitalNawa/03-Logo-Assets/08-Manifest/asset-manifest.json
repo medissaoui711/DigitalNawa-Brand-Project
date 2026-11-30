@@ -124,11 +124,11 @@
       "sha256": "908ff79d371367013fe8e0a88f89766cd8ee193382489354409199fec1537f9d"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-stacked-en-black-svg",
+      "id": "03-Variants-monochrome-digitalnawat-stacked-en-black-svg",
       "type": "logo-stacked-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-stacked-en-black.svg",
+      "path": "03-Variants/monochrome/digitalnawat-stacked-en-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "072fff4d6f0c5a7f30a83101b6b7e29cacae986c3d522b0887965270e6d30efb"
+      "sha256": "01ccfac720c88efcc8e273ecd986650a9b5841e2cb9ebf5f4033889a297f2364"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-horizontal-ar-black-svg",
@@ -138,18 +138,18 @@
       "sha256": "1b8768b1f1ad6f8840375e4cd297fa2c93f48a15aeb890dbb42c61c6be2c5536"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-stacked-ar-black-svg",
+      "id": "03-Variants-monochrome-digitalnawat-stacked-ar-black-svg",
       "type": "logo-stacked-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-stacked-ar-black.svg",
+      "path": "03-Variants/monochrome/digitalnawat-stacked-ar-black.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "fc16398a8ffdf2e586d7d8ba8de2c3c122901e99355467aa7b563a8308381051"
+      "sha256": "205cd3ea521576139aa5b8cb56b404ec95bc75f9aba043c05fe5cbc474af13c7"
     },
     {
       "id": "03-Variants-monochrome-dn-symbol-white-svg",
       "type": "logo-symbol-monochrome",
       "path": "03-Variants/monochrome/dn-symbol-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "46f7625270ea669c8e2f0ed9a50df632287bd055a7625ac0aa961f8ee4a716c8"
+      "sha256": "4bcccd666baea108551ba326459be8a613584cc12770a79090f468366fed4431"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-horizontal-en-white-svg",
@@ -159,11 +159,11 @@
       "sha256": "b5101a7dacc9e25b5bafd166cc6815610f06400088f5d089dab759654e12772d"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-stacked-en-white-svg",
+      "id": "03-Variants-monochrome-digitalnawat-stacked-en-white-svg",
       "type": "logo-stacked-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-stacked-en-white.svg",
+      "path": "03-Variants/monochrome/digitalnawat-stacked-en-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "3f8726c19422f191def782732fc3c1c15068b193f47c265a5d3022835478ea29"
+      "sha256": "601515cbb51856db6fd049fa89c10bc6e8a4ff1594d386198ceee29ba2f6a8ea"
     },
     {
       "id": "03-Variants-monochrome-digitalnawat-horizontal-ar-white-svg",
@@ -173,11 +173,11 @@
       "sha256": "833b744126620652e047138d333d6ecc8705288ac5ad2b2e88d65b4b96d90ce8"
     },
     {
-      "id": "03-Variants-monochrome-digitalnawa-stacked-ar-white-svg",
+      "id": "03-Variants-monochrome-digitalnawat-stacked-ar-white-svg",
       "type": "logo-stacked-monochrome",
-      "path": "03-Variants/monochrome/digitalnawa-stacked-ar-white.svg",
+      "path": "03-Variants/monochrome/digitalnawat-stacked-ar-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "26f8aed6a77a3090bb9d57013740b01e7f3262e8eca4e725d8c4ce0070cd00e0"
+      "sha256": "0b78942bdd680054d2a0d7f7211644763201afa068ada20459f13f1eb17484a6"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-16-svg",
@@ -201,11 +201,11 @@
       "sha256": "05419c9b990fb09079fe5c371dbc1489333f3b0a721250bb9821bd7dfe87493e"
     },
     {
-      "id": "04-Favicon-digitalnawa-icon-180-svg",
+      "id": "04-Favicon-digitalnawat-icon-180-svg",
       "type": "application-icon",
-      "path": "04-Favicon/digitalnawa-icon-180.svg",
+      "path": "04-Favicon/digitalnawat-icon-180.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "7e4a5ceba16703fd9ad34dbef1498589a92ff0228168108ef63e7a3d0d1fa4ab"
+      "sha256": "545244e1aba36bbaaace532ad3b25946af0ef9d0b5a42345d93c0eeae3f460a4"
     },
     {
       "id": "04-Favicon-digitalnawa-icon-192-svg",
