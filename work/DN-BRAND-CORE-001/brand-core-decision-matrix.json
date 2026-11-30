@@ -72,7 +72,7 @@
     "knownLimitations": [
       "Original visual reference was not found in inspected repository evidence; exact geometry fidelity is NOT VERIFIED.",
       "Candidate SVGs contain editable text and rely on fonts available to the rendering environment.",
-      "Dark-background specimen uses the same transparent full-color SVG; reverse-color variants require separate review."
+      "All dark-background previews use the corresponding dark-background-reverse SVG variants; these variants remain provisional and require contrast and visual review."
     ],
     "openDecisions": [
       {
