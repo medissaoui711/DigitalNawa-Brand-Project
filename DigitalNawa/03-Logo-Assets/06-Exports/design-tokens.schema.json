@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://digitalnawa.com/schemas/design-tokens.schema.json",
+  "title": "DigitalNawa Canonical Brand Design Tokens",
+  "type": "object",
+  "required": [
+    "name",
+    "schemaVersion",
+    "status",
+    "governance",
+    "primitive",
+    "semantic",
+    "component"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "const": "DigitalNawa Design Tokens"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "deprecated"
+      ]
+    },
+    "governance": {
+      "type": "object",
+      "required": [
+        "sourceOfTruth",
+        "approvalNote",
+        "motionScope"
+      ],
+      "properties": {
+        "sourceOfTruth": {
+          "type": "string"
+        },
+        "approvalNote": {
+          "type": "string"
+        },
+        "motionScope": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "primitive": {
+      "type": "object",
+      "required": [
+        "color",
+        "spacing",
+        "radius",
+        "typography"
+      ],
+      "properties": {
+        "color": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        },
+        "spacing": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "radius": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "typography": {
+          "type": "object",
+          "required": [
+            "english",
+            "arabic",
+            "technical"
+          ],
+          "properties": {
+            "english": {
+              "$ref": "#/$defs/fontCandidate"
+            },
+            "arabic": {
+              "$ref": "#/$defs/fontCandidate"
+            },
+            "technical": {
+              "$ref": "#/$defs/fontCandidate"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "semantic": {
+      "type": "object",
+      "required": [
+        "color",
+        "direction"
+      ],
+      "properties": {
+        "color": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^\\{primitive\\.(color|spacing|radius)\\.[A-Za-z0-9_-]+\\}$"
+          }
+        },
+        "direction": {
+          "type": "object",
+          "required": [
+            "arabic",
+            "english"
+          ],
+          "properties": {
+            "arabic": {
+              "const": "rtl"
+            },
+            "english": {
+              "const": "ltr"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fontCandidate": {
+      "type": "object",
+      "required": [
+        "candidate",
+        "approvalStatus"
+      ],
+      "properties": {
+        "candidate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternateCandidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approvalStatus": {
+          "enum": [
+            "provisional",
+            "approved"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
