@@ -114,3 +114,14 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **OBSERVED — RENDER:** the two-page CI specimen PDF was independently rasterized with Poppler `pdftoppm`; page 1 was visually inspected at 150 DPI. Arabic headline/body and all four weight samples appeared connected and legible; diacritics in the vocalized sample were visible. No obvious clipping was observed in the Arabic block. This is a preliminary visual check of the specimen only.
 - **OBSERVED — TEXT EXTRACTION:** pypdf recovered Arabic text and returned zero U+FFFD replacement characters, but the extracted vocalized sample contained two U+0000 NUL characters in diacritic sequences. This is recorded as a PDF text-mapping/extraction advisory; it does not by itself prove a visible rendering defect. The controlled PDF therefore passes font embedding while extraction fidelity remains qualified.
 - **NOT VERIFIED:** native-reader parity, copy/paste fidelity in Adobe Acrobat/Preview, actual DesignCraft PDF behavior, and Arabic text extraction in Office/other export pipelines.
+
+
+## Latest typography runtime QA confirmation — 2026-11-30
+
+- **PASS — LATEST MAIN HEAD:** GitHub Actions run `46485203352`, job conclusion `SUCCESS`, tested commit `451740ec4f2e1cd0e20b60bfd6b13863e8c0f5d3`; the inspected `main` ref points to the same commit.
+- **PASS — ARTIFACT INTEGRITY:** artifact `15408188653`; downloaded ZIP SHA-256 independently recomputed as `a8c7b77168c229522fda3fc34cb9a61a52f2e6516d345bc3763f187caa05d05b`, matching the GitHub artifact digest.
+- **PASS — RUNTIME:** all 11 WOFF2 files decoded; Arabic/French/technical sample cmap coverage passed; 33/33 font-face loads passed across Chromium, Firefox and WebKit; computed RTL/LTR and 9/9 viewport overflow checks passed at 360/768/1280 CSS px.
+- **PASS — PDF SPECIMEN EMBEDDING:** Chromium-generated two-page A4 specimen contains embedded font programs for IBM Plex Sans Arabic, Inter and JetBrains Mono.
+- **EXTRACTION ADVISORY:** machine-readable JSON reports 194 recovered Arabic characters, 0 U+FFFD replacement characters and 2 U+0000 NUL characters; extraction status is `PASS_WITH_EXTRACTION_ADVISORY`. This is not evidence by itself of a visible rendering defect.
+- **SCOPE LIMIT:** this is controlled specimen evidence only. It does not repair or validate the original DesignCraft PDF, establish Acrobat/Preview copy-paste fidelity, prove Android/iOS or Office parity, or replace native-speaker visual review.
+- **OVERALL GATE:** remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**. Logo source-geometry fidelity, native-speaker/owner acceptance, accessibility/focus, mobile rendering, original PDF remediation and final owner release acceptance remain open.
