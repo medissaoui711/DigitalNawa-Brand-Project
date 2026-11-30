@@ -139,18 +139,19 @@
         "status": "PROVISIONAL — OWNER APPROVAL REQUIRED"
       },
       "limitations": [
-        "Final Arabic and English wordmark typefaces, licensing and embedding are not approved/verified.",
+        "Font families and weights are owner-approved, but font binaries are not bundled and exact release provenance is not pinned.",
         "Original symbol reference image is absent; exact geometry fidelity is NOT VERIFIED.",
-        "Cross-browser and device rendering has not been validated."
+        "Cross-browser and device rendering has not been validated.",
+        "Logo lockup, variants, clear-space and minimum-size decisions remain open."
       ]
     }
   },
   "typographyDecision": {
-    "status": "PROVISIONAL — NOT APPROVED FOR PRODUCTION",
+    "status": "FONT FAMILIES AND WEIGHTS OWNER-APPROVED — PRODUCTION QA PENDING",
     "candidates": {
       "arabicPrimary": "IBM Plex Sans Arabic",
-      "arabicAlternative": "Cairo",
       "english": "Inter",
+      "french": "Inter",
       "technical": "JetBrains Mono"
     },
     "sourceScale": {
@@ -180,41 +181,71 @@
         ],
         "status": "CONFLICT — source documents differ"
       },
-      "decision": "No final scale is selected in this review package; owner decision follows rendered specimen comparison."
+      "decision": "Owner approved font families and weights on 2026-11-30. Existing type-scale values remain provisional; H2/H3 conflicts are not resolved."
     },
     "decisions": [
       {
         "id": "TYPE-01",
         "question": "Select IBM Plex Sans Arabic or Cairo as primary Arabic family.",
-        "status": "OWNER DECISION REQUIRED"
+        "status": "OWNER-APPROVED — 2026-11-30"
       },
       {
         "id": "TYPE-02",
         "question": "Confirm English family and technical family, including weights and fallback order.",
-        "status": "OWNER DECISION REQUIRED"
+        "status": "OWNER-APPROVED — 2026-11-30"
       },
       {
         "id": "TYPE-03",
         "question": "Approve the type scale after rendered AR/EN/FR comparison.",
-        "status": "OWNER DECISION REQUIRED"
+        "status": "OWNER DECISION / RENDERED SPECIMEN REQUIRED — SCALE ONLY"
       },
       {
         "id": "TYPE-04",
         "question": "Set code-font ligature policy.",
-        "status": "OWNER DECISION REQUIRED"
+        "status": "QA REQUIRED — LIGATURE POLICY PENDING"
       },
       {
         "id": "TYPE-05",
         "question": "Verify licensing, redistribution, embedding and font-file provenance.",
-        "status": "NOT VERIFIED"
+        "status": "PARTIAL — OFFICIAL OFL 1.1 TERMS REVIEWED; BINARY PROVENANCE AND HASHES PENDING"
       }
     ],
     "validationGaps": [
-      "No font files are bundled or installed in the candidate package.",
-      "Arabic shaping, glyph coverage, mark placement, clipping and platform fallback are not validated.",
-      "French LTR specimen coverage must be explicit.",
-      "Licensing and embedding terms have not been independently verified."
-    ]
+      "Font binaries are not bundled; exact release tags and SHA-256 provenance are not pinned.",
+      "Arabic shaping, glyph coverage, mark placement, clipping and platform fallback are not validated with IBM Plex Sans Arabic binaries.",
+      "French LTR specimen coverage is declared but not visually verified.",
+      "JetBrains Mono ligature policy remains pending QA.",
+      "H2/H3 type-scale conflicts remain unresolved."
+    ],
+    "approvedWeights": {
+      "IBM Plex Sans Arabic": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "Inter": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "JetBrains Mono": [
+        400,
+        500,
+        700
+      ]
+    },
+    "licenseReview": {
+      "status": "OFFICIAL UPSTREAM SIL OFL 1.1 DECLARATIONS VERIFIED",
+      "checkedOn": "2026-11-30",
+      "sources": {
+        "arabic": "https://github.com/IBM/plex",
+        "english": "https://github.com/rsms/inter",
+        "technical": "https://github.com/JetBrains/JetBrainsMono"
+      },
+      "binaryProvenance": "NOT VERIFIED — font binaries not bundled; exact release tags and SHA-256 pending"
+    }
   },
   "colorAccessibility": {
     "paletteImmutable": true,
@@ -325,5 +356,10 @@
     "Final type families, weights, scale and licensing",
     "Semantic colors and focus treatment",
     "Visual QA evidence and separate production authorization"
-  ]
+  ],
+  "lastOwnerDecision": {
+    "date": "2026-11-30",
+    "decision": "Approved IBM Plex Sans Arabic, Inter and JetBrains Mono with the specified weights.",
+    "scope": "Font families and weights only; not type scale, logo production approval or overall brand release."
+  }
 }
