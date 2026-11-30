@@ -233,21 +233,21 @@
       "type": "design-tokens-json",
       "path": "06-Exports/design-tokens.json",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "9c56a79a2e4201656d905f902aa78882718a4d9e2f1093e30469f0a8616afddf"
+      "sha256": "c3ab7ffbc7b9279a1be3703276be92101dde820045b1f47751760d0187d26435"
     },
     {
       "id": "06-Exports-design-tokens-css",
       "type": "design-tokens-css",
       "path": "06-Exports/design-tokens.css",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "28cf44a89866e49c61fda7884865fb9d9ecec601cee8ba9bd5e22776b008bb62"
+      "sha256": "4a41b163c3956e9c84b6222f635607bd3adad1b127f37fbe78a6f0be8d2c5b2a"
     },
     {
       "id": "09-Documentation-visual-system-foundation-md",
       "type": "design-system-documentation",
       "path": "09-Documentation/visual-system-foundation.md",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "9c10886b0a2558b6d5db32e47898b76206672c88c624410b2bf94e500d46e60e"
+      "sha256": "1bb87dc7f26b23ffb64cea53a50f1d963bdfc9a2dc919fdd0e622fef89e82894"
     },
     {
       "id": "digitalnawa-brand-identity-native-document",
@@ -393,7 +393,7 @@
       "id": "font-asset-manifest",
       "type": "font-asset-manifest",
       "path": "10-Fonts/FONT-ASSET-MANIFEST.json",
-      "sha256": "47bd5c40a5e3bf5ff50170b25f470c1250ba2f3dcb18f5bbdbd5fa264d9f821d"
+      "sha256": "7f9e3fc7906e42dad399ad7b265eb543a78eba0b3d8e662e1a2b2985f126939f"
     }
   ],
   "metadata": {

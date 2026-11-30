@@ -62,7 +62,8 @@ function validate(tokens) {
     const weights = asset.weights ?? {};
     if (JSON.stringify(Object.keys(weights).sort()) !== JSON.stringify([...spec.weights].sort())) throw new Error('Font weight map mismatch: ' + key);
     for (const file of Object.values(weights)) {
-      if (!/^[A-Za-z0-9-]+\\/[A-Za-z0-9-]+\\.woff2$/.test(file)) throw new Error('Unsafe font asset path: ' + file);
+      const parts = file.split('/');
+      if (parts.length !== 2 || !/^[A-Za-z0-9-]+$/.test(parts[0]) || !/^[A-Za-z0-9-]+\.woff2$/.test(parts[1])) throw new Error('Unsafe font asset path: ' + file);
     }
   }
 }
@@ -107,7 +108,7 @@ function render(tokens) {
   lines.push('[lang="ar"] { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }');
   lines.push('[lang="en"], [lang="fr"] { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }');
   lines.push('code, pre, .dn-technical { font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }');
-  return lines.join('\\n') + '\\n';
+  return lines.join('\n') + '\n';
 }
 
 try {
