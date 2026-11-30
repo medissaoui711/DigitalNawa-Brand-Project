@@ -6,7 +6,8 @@
   "governance": {
     "sourceOfTruth": "This file is the canonical machine-readable brand token source after owner approval.",
     "approvalNote": "Token groups retain their own approval state. A draft document does not promote candidates to approved values.",
-    "motionScope": "Motion-specific implementation parameters remain in 04-Motion-Identity/brand-tokens.json."
+    "motionScope": "Motion-specific implementation parameters remain in 04-Motion-Identity/brand-tokens.json.",
+    "typographyApproval": "Font families and weights owner-approved 2026-11-30; bundled font binaries, renderer validation and production integration remain pending."
   },
   "primitive": {
     "color": {
@@ -37,18 +38,33 @@
     "typography": {
       "english": {
         "candidate": "Inter",
-        "approvalStatus": "provisional"
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "approvalStatus": "owner-approved"
       },
       "arabic": {
         "candidate": "IBM Plex Sans Arabic",
-        "alternateCandidates": [
-          "Cairo"
+        "weights": [
+          400,
+          500,
+          600,
+          700
         ],
-        "approvalStatus": "provisional"
+        "approvalStatus": "owner-approved"
       },
       "technical": {
         "candidate": "JetBrains Mono",
-        "approvalStatus": "provisional"
+        "weights": [
+          400,
+          500,
+          700
+        ],
+        "approvalStatus": "owner-approved",
+        "ligatures": "pending-qa"
       }
     }
   },
