@@ -61,3 +61,12 @@
 This review validates the current DigitalNawat logo package as a technically coherent visual release candidate. It does not certify final typography, source-geometry fidelity, cross-platform rendering, or production approval.
 
 Visual contact sheets were rendered and inspected during this review session; the binary screenshots were not committed to the repository.
+
+
+## Typography owner decision update — 2026-11-30
+
+- Owner-approved families and weights: IBM Plex Sans Arabic 400/500/600/700; Inter 400/500/600/700 (English and French); JetBrains Mono 400/500/700.
+- Official upstream project pages and SIL OFL 1.1 declarations were reviewed. Redistribution requires retaining applicable copyright and license notices.
+- This is a decision record, not a rendering test. Font binaries are not bundled; release tags and SHA-256 provenance are not pinned; IBM Plex Sans Arabic shaping, French specimen rendering, JetBrains Mono ligature behavior and cross-platform output remain unverified.
+- The existing logo SVGs still contain live text and must not be described as final outlined production artwork.
+- Overall status remains **NEEDS MORE EVIDENCE — NOT APPROVED FOR PRODUCTION**.
