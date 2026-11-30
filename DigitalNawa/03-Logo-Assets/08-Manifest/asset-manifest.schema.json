@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://digitalnawa.com/schemas/asset-manifest.schema.json",
-  "title": "DigitalNawa Brand Asset Manifest Schema",
-  "description": "JSON Schema Draft 2020-12 for DigitalNawa logo asset manifest (Extensible production foundation)",
+  "title": "DigitalNawat Brand Asset Manifest Schema",
+  "description": "JSON Schema Draft 2020-12 for DigitalNawat brand assets.",
   "type": "object",
   "required": [
     "manifestVersion",
@@ -18,7 +18,7 @@
     },
     "projectName": {
       "type": "string",
-      "const": "DigitalNawa-Brand-Project"
+      "const": "DigitalNawat"
     },
     "generatedAt": {
       "type": "string",

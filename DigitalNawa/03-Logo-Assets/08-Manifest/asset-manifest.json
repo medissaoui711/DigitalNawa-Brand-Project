@@ -1,7 +1,7 @@
 {
   "manifestVersion": "0.1.0",
-  "projectName": "DigitalNawa-Brand-Project",
-  "generatedAt": "2026-11-12T08:44:10Z",
+  "projectName": "DigitalNawat",
+  "generatedAt": "2026-11-30T00:00:00Z",
   "status": "draft",
   "assets": [
     {
@@ -262,10 +262,50 @@
       "path": "06-Exports/digitalnawa-brand-identity.pdf",
       "parentRef": "draft-brand-system",
       "sha256": "33c2135aebb7176d1266ee84f35249ac9d21c0eabc955d3e0a36c8132d70e19b"
+    },
+    {
+      "id": "digitalnawat-horizontal-bi-en-master-candidate-svg",
+      "type": "logo-bilingual-primary-candidate",
+      "path": "02-Master/digitalnawat-horizontal-bi-en-master.candidate.svg",
+      "parentRef": "02-Master/dn-symbol-master.svg",
+      "sha256": "ef99bb446d2a1f3e84a81a93b33a2bfdba836fe18636cbecb669bc5690e909b1",
+      "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+    },
+    {
+      "id": "digitalnawat-horizontal-bi-en-light-candidate-svg",
+      "type": "logo-bilingual-primary-candidate",
+      "path": "03-Variants/light/digitalnawat-horizontal-bi-en-light.candidate.svg",
+      "parentRef": "02-Master/dn-symbol-master.svg",
+      "sha256": "df0e93f254a00955226a6da67b3029f3fdcde819af53bdf3af59f2e8dfe009c1",
+      "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+    },
+    {
+      "id": "digitalnawat-horizontal-bi-en-dark-reverse-candidate-svg",
+      "type": "logo-bilingual-primary-candidate",
+      "path": "03-Variants/dark/digitalnawat-horizontal-bi-en-dark-reverse.candidate.svg",
+      "parentRef": "02-Master/dn-symbol-master.svg",
+      "sha256": "60175858066201212d27b90ac2efb79513504431f0d7c39b94960d96d2da3f5c",
+      "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+    },
+    {
+      "id": "digitalnawat-horizontal-bi-en-monochrome-dark-candidate-svg",
+      "type": "logo-bilingual-primary-candidate",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-dark.candidate.svg",
+      "parentRef": "02-Master/dn-symbol-master.svg",
+      "sha256": "4921b1aaea6a13f8514e1852ef90f6bbe75856f329b677036166c3a74f38acb8",
+      "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+    },
+    {
+      "id": "digitalnawat-horizontal-bi-en-monochrome-light-candidate-svg",
+      "type": "logo-bilingual-primary-candidate",
+      "path": "03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-light.candidate.svg",
+      "parentRef": "02-Master/dn-symbol-master.svg",
+      "sha256": "5849b9aaff9daf1ef604911c75fdad153204913429fe1a9429fa80ba533699b2",
+      "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     }
   ],
   "metadata": {
-    "note": "Draft assets include a geometric reconstruction from the supplied approved written concept; the original reference image is absent. Wordmark typography remains provisional. Contract-specific DN-BI-16 through DN-BI-21 compliance is NOT VERIFIED. Test fixtures are excluded.",
+    "note": "DigitalNawat is the owner-approved current brand name. The bilingual English-first lockup and its light, dark-reverse and monochrome variants are release candidates, not production-approved. Wordmark font selection/licensing, Arabic shaping across target platforms, source geometry fidelity, and full contract compliance remain subject to validation.",
     "specificationsReference": [
       "DN-BI-16",
       "DN-BI-17",
