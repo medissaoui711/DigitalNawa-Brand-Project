@@ -6,10 +6,16 @@
   "governance": {
     "fontApproval": "OWNER-APPROVED",
     "productionIntegration": false,
-    "fontsDownloadedOrInstalled": false,
+    "fontsDownloadedOrInstalled": true,
     "visualRenderingValidated": false,
     "arabicShapingValidated": false,
-    "licenseReview": "OFFICIAL UPSTREAM SIL OPEN FONT LICENSE 1.1 SOURCES VERIFIED; BUNDLED FILE PROVENANCE/HASHES PENDING"
+    "licenseReview": "UPSTREAM OFL 1.1 NOTICES BUNDLED FOR ALL THREE FAMILIES; FONT FILES PINNED TO IMMUTABLE UPSTREAM COMMITS; SHA-256 COMPUTATION AND BROWSER/SHAPING QA PENDING",
+    "fontAssetsBundled": true,
+    "fontReleasePins": {
+      "IBM Plex Sans Arabic": "@ibm/plex-sans-arabic@1.1.0 / IBM/plex@1da12f02587b630c07e92692d21492d722f53614",
+      "Inter": "rsms/inter@e3a3d4c57d5ecc01453a575621882a384c1995a3 (v4.1)",
+      "JetBrains Mono": "JetBrains/JetBrainsMono@cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9 (v2.304)"
+    }
   },
   "families": {
     "englishUi": {
@@ -177,7 +183,7 @@
   "fallbackBehavior": "If a candidate family is unavailable, the next listed system fallback is used; actual fallback varies by platform.",
   "limitations": [
     "Font families and specified weights are owner-approved; production font binaries are not yet bundled.",
-    "Exact upstream release tags and font-file SHA-256 provenance are not pinned.",
+    "Upstream source commits are pinned in FONT-ASSET-MANIFEST.json; SHA-256 file hashes are pending.",
     "Browser rendering, glyph coverage, Arabic shaping, mark placement, clipping and print output are not validated.",
     "French LTR is declared in the language contract but requires rendered specimen verification.",
     "JetBrains Mono ligature policy remains pending QA."
@@ -191,7 +197,8 @@
     },
     "review": "Official upstream project pages and license statements inspected on 2026-11-30.",
     "redistribution": "OFL requires copyright and license notice to accompany redistributed font software; do not sell font files by themselves.",
-    "exactFontReleaseTags": "NOT PINNED",
-    "fontFileSha256": "NOT AVAILABLE — font binaries are not yet committed"
+    "exactFontReleaseTags": "PINNED — see FONT-ASSET-MANIFEST.json",
+    "fontFileSha256": "PENDING — compute SHA-256 for the 11 committed WOFF2 files",
+    "fontPackage": "DigitalNawa/03-Logo-Assets/10-Fonts/"
   }
 }
