@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width={{WIDTH}},height={{HEIGHT}},initial-scale=1">
-  <title>DigitalNawa Motion — {{FORMAT}}</title>
+  <title>DigitalNawat Motion — {{FORMAT}}</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
