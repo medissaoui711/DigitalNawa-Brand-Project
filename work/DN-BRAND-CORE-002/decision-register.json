@@ -211,7 +211,7 @@
       }
     ],
     "validationGaps": [
-      "Font binaries are not bundled; exact release tags and SHA-256 provenance are not pinned.",
+      "SHA-256 hashes for the 11 bundled WOFF2 files are pending.",
       "Arabic shaping, glyph coverage, mark placement, clipping and platform fallback are not validated with IBM Plex Sans Arabic binaries.",
       "French LTR specimen coverage is declared but not visually verified.",
       "JetBrains Mono ligature policy remains pending QA.",
@@ -245,6 +245,16 @@
         "technical": "https://github.com/JetBrains/JetBrainsMono"
       },
       "binaryProvenance": "NOT VERIFIED — font binaries not bundled; exact release tags and SHA-256 pending"
+    },
+    "fontAssets": {
+      "status": "BUNDLED — QA PENDING",
+      "path": "DigitalNawa/03-Logo-Assets/10-Fonts/",
+      "files": 11,
+      "licenseNotices": 3,
+      "manifest": "FONT-ASSET-MANIFEST.json",
+      "specimen": "typography-specimen.html",
+      "sha256": "PENDING",
+      "rendering": "NOT RUN"
     }
   },
   "colorAccessibility": {
