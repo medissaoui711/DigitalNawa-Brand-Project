@@ -153,3 +153,14 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **OBSERVED:** the CI-generated two-page specimen PDF was rasterized using Poppler `pdftoppm` at 150 DPI. Page 1 visual inspection showed connected, legible Arabic headline/body and weight samples; the vocalized Arabic sample displayed its diacritics. No obvious clipping was seen in the Arabic block.
 - **TEXT EXTRACTION ADVISORY:** pypdf recovered Arabic characters with zero U+FFFD replacement characters, but reported two U+0000 NUL characters inside the vocalized diacritic sequence. This is an extraction/ToUnicode-mapping caveat, not proof of a visual glyph defect. The PDF font-embedding result remains PASS; extraction fidelity is qualified.
 - **NOT VERIFIED:** copy/paste behavior in Adobe Acrobat/Preview, other PDF readers, DesignCraft-origin PDF output, and Office export.
+
+
+## Latest typography runtime and PDF specimen confirmation — 2026-11-30
+
+- **PASS — CURRENT MAIN HEAD:** GitHub Actions run `46485203352` completed `SUCCESS` on commit `451740ec4f2e1cd0e20b60bfd6b13863e8c0f5d3`; inspected `main` points to this exact commit.
+- **PASS — ARTIFACT:** `15408188653`; downloaded ZIP SHA-256 `a8c7b77168c229522fda3fc34cb9a61a52f2e6516d345bc3763f187caa05d05b` independently matches the artifact digest.
+- **PASS — AUTOMATED RUNTIME:** 11/11 WOFF2 decoded; 33/33 font-face checks across Chromium, Firefox and WebKit; RTL/LTR checks passed; 9/9 viewport overflow checks passed at 360/768/1280 CSS px.
+- **PASS — PDF SPECIMEN:** all three approved font families are embedded in the controlled two-page Chromium PDF fixture.
+- **EXTRACTION ADVISORY:** report records 194 recovered Arabic characters, 0 replacement characters (U+FFFD), and 2 NUL characters (U+0000). Extraction is marked `PASS_WITH_EXTRACTION_ADVISORY`; visual rendering and text extraction remain separate quality dimensions.
+- **LIMITATION:** these results do not validate the original DesignCraft PDF or Office export, do not prove Android/iOS rendering, and do not constitute native-speaker/owner sign-off for Arabic shaping, mark placement or bidi punctuation.
+- **STATUS:** typography runtime automation and controlled PDF embedding are PASS; this visual workstream remains **PASS WITH RELEASE BLOCKERS**, and the overall production gate remains **NEEDS MORE EVIDENCE — NOT APPROVED**.
