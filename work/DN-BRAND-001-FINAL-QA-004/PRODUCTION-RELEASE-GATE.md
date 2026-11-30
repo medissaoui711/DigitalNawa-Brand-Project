@@ -33,3 +33,8 @@ Do not release or integrate production assets from this audit. The brand PDF pag
 4. Resolve WP08 partial assets and agree whether SVG/PNG slide exports remain required; produce them only with a verified renderer.
 5. Complete actual foreground/background and focus adjacency/accessibility review; fill print requirements where print use is intended.
 6. Recompute release-baseline hashes, review candidate integrity, then obtain explicit owner acceptance and separate production integration authorization.
+
+
+## Font asset package update — 2026-11-30
+
+The approved font package is now bundled at `DigitalNawa/03-Logo-Assets/10-Fonts/` with 11 WOFF2 files, three upstream OFL notices, immutable upstream commit references, and a local AR/EN/FR/technical specimen. This closes the missing-binary and missing-license-notice inventory items. It does **not** close SHA-256 verification, WOFF2 decoding, font integration, shaping, browser/device rendering, print embedding or final logo acceptance. Overall gate remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.
