@@ -251,17 +251,19 @@
     },
     {
       "id": "digitalnawa-brand-identity-native-document",
-      "type": "brand-identity-document",
+      "type": "historical-brand-identity-reference",
       "path": "09-Documentation/digitalnawa-brand-identity.designcraft",
       "parentRef": "draft-brand-system",
-      "sha256": "918b8ac57e80e882aca599113d88e7c34891ca1d68399135ed64f4cd0206154f"
+      "sha256": "918b8ac57e80e882aca599113d88e7c34891ca1d68399135ed64f4cd0206154f",
+      "status": "HISTORICAL — PRE-RENAMING SOURCE; NOT A CURRENT LOGO EXPORT"
     },
     {
       "id": "digitalnawa-brand-identity-pdf",
-      "type": "brand-identity-pdf",
+      "type": "historical-brand-identity-reference",
       "path": "06-Exports/digitalnawa-brand-identity.pdf",
       "parentRef": "draft-brand-system",
-      "sha256": "33c2135aebb7176d1266ee84f35249ac9d21c0eabc955d3e0a36c8132d70e19b"
+      "sha256": "33c2135aebb7176d1266ee84f35249ac9d21c0eabc955d3e0a36c8132d70e19b",
+      "status": "HISTORICAL — PRE-RENAMING SOURCE; NOT A CURRENT LOGO EXPORT"
     },
     {
       "id": "digitalnawat-horizontal-bi-en-master-candidate-svg",
@@ -305,7 +307,7 @@
     }
   ],
   "metadata": {
-    "note": "DigitalNawat is the owner-approved current brand name. The bilingual English-first lockup and its light, dark-reverse and monochrome variants are release candidates, not production-approved. Wordmark font selection/licensing, Arabic shaping across target platforms, source geometry fidelity, and full contract compliance remain subject to validation.",
+    "note": "Current active brand name: DigitalNawat (owner-approved). Legacy PDF and DesignCraft identity publications remain historical references under their original filenames; they are not current logo exports. Bilingual English-first logo variants are release candidates, not production-approved. Font licensing, cross-platform Arabic shaping, source geometry fidelity, and contract compliance remain open.",
     "specificationsReference": [
       "DN-BI-16",
       "DN-BI-17",

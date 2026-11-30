@@ -5,7 +5,7 @@
 **Source:** Project typography review, 2026-11-30
 
 ## 1. Purpose
-Define a restrained bilingual Arabic/English and technical typography system for DigitalNawa across digital interfaces, presentations, documents, and social assets. This specification is a proposal and does not override approved decisions or existing assets.
+Define a restrained bilingual Arabic/English and technical typography system for DigitalNawat across digital interfaces, presentations, documents, and social assets. This specification is a proposal and does not override approved decisions or existing assets.
 
 ## 2. Proposed font families
 | Role | Candidate | Status |

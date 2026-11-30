@@ -25,7 +25,7 @@ function resolveReference(root, reference) {
 }
 
 function validate(tokens) {
-  if (!tokens || tokens.name !== 'DigitalNawa Design Tokens') throw new Error('Unexpected token document name.');
+  if (!tokens || tokens.name !== 'DigitalNawat Design Tokens') throw new Error('Unexpected token document name.');
   for (const key of ['color', 'spacing', 'radius']) {
     const group = tokens.primitive?.[key];
     if (!group || typeof group !== 'object' || Array.isArray(group) || !Object.keys(group).length) {

@@ -8,8 +8,8 @@
 ## 1. Repository inspection findings
 
 The following values were observed in the existing files:
-- `DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.json`
-- `DigitalNawa/03-Logo-Assets/06-Exports/design-tokens.css`
+- `DigitalNawat/03-Logo-Assets/06-Exports/design-tokens.json`
+- `DigitalNawat/03-Logo-Assets/06-Exports/design-tokens.css`
 
 ### Existing spacing scale (px)
 | Token | Value |

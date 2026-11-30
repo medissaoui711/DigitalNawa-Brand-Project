@@ -1,7 +1,7 @@
 # DN-BI-07 — Design Tokens & Color System v0.1.0
 
 **Status:** Draft — palette values already approved; semantic mappings and usage rules are proposals  
-**Source:** Approved DigitalNawa palette and existing contrast documentation
+**Source:** Approved DigitalNawat palette and existing contrast documentation
 
 ## 1. Purpose
 Document the existing approved palette and propose semantic roles, safe usage guidance, and a token structure. This document does not change the five approved color values.
