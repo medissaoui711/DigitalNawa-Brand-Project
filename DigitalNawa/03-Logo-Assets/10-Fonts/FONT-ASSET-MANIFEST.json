@@ -155,13 +155,13 @@
   "qa": {
     "fontBinaryPresence": "PASS — 11 WOFF2 files bundled",
     "licensePresence": "PASS — 3 upstream OFL notices bundled",
-    "woff2Decoding": "NOT RUN",
+    "woff2Decoding": "AUTOMATED CI TEST ADDED — PENDING FIRST SUCCESSFUL RUN",
     "sha256": "PASS — SHA-256 computed from committed WOFF2 binary bytes",
-    "browserRendering": "NOT RUN",
-    "arabicShaping": "NOT RUN",
-    "frenchGlyphCoverage": "NOT RUN",
-    "crossPlatform": "NOT RUN",
+    "browserRendering": "AUTOMATED CHROMIUM TEST ADDED — PENDING FIRST SUCCESSFUL RUN",
+    "arabicShaping": "CHROMIUM FONT LOADING + ARABIC GLYPH/COMBINING-MARK COVERAGE TEST ADDED — PENDING FIRST SUCCESSFUL RUN; visual shaping review still required",
+    "frenchGlyphCoverage": "AUTOMATED FONT CMAP + CHROMIUM FONT LOADING TEST ADDED — PENDING FIRST SUCCESSFUL RUN",
+    "crossPlatform": "NOT RUN — Chromium CI does not establish Firefox/Safari or Android/iOS parity",
     "fontIntegration": "SOURCE-INTEGRATED — canonical generated design-tokens.css declares all 11 local WOFF2 faces; runtime rendering remains unverified"
   },
-  "note": "All 11 WOFF2 assets are bundled, pinned to immutable upstream commits, and have SHA-256 values computed from committed binary bytes. Canonical CSS emits local @font-face declarations. WOFF2 decoding, browser rendering, Arabic shaping, French glyph coverage, print embedding and cross-platform QA remain pending."
+  "note": "All 11 WOFF2 assets are bundled, pinned to immutable upstream commits, and have SHA-256 values computed from committed binary bytes. Canonical CSS emits local @font-face declarations. Automated FontTools/Brotli decoding, glyph-coverage and Chromium runtime tests are now wired into GitHub Actions; their first successful run is pending. Cross-browser, cross-platform, print embedding and visual logo approval remain pending."
 }
