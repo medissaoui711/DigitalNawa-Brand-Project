@@ -208,18 +208,18 @@
       "sha256": "545244e1aba36bbaaace532ad3b25946af0ef9d0b5a42345d93c0eeae3f460a4"
     },
     {
-      "id": "04-Favicon-digitalnawa-icon-192-svg",
+      "id": "04-Favicon-digitalnawat-icon-192-svg",
       "type": "application-icon",
-      "path": "04-Favicon/digitalnawa-icon-192.svg",
+      "path": "04-Favicon/digitalnawat-icon-192.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "985aba8869969b1d708228c3788ab788a66a9ea00ab5f2a77506334f62520950"
+      "sha256": "c972d45f74eabda358348750b5deac2c158a89c50cfc2263cf8e3a3784ddf526"
     },
     {
-      "id": "04-Favicon-digitalnawa-icon-512-svg",
+      "id": "04-Favicon-digitalnawat-icon-512-svg",
       "type": "application-icon",
-      "path": "04-Favicon/digitalnawa-icon-512.svg",
+      "path": "04-Favicon/digitalnawat-icon-512.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "3d5f36c29d478edf09a403fddac9b6cb4d5ee976577b41ccae3c7effcb699b8f"
+      "sha256": "a9fbb202be34c73098bc1f5cb7af5b5fa40130be3b256a3f21a405041580633d"
     },
     {
       "id": "05-Social-digitalnawat-social-preview-svg",
