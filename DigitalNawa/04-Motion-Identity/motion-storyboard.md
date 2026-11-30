@@ -1,4 +1,4 @@
-# DigitalNawa Logo Motion — 9-Second Storyboard
+# DigitalNawat Logo Motion — 9-Second Storyboard
 
 **Status:** Candidate storyboard based on the owner-provided sequence.  
 **Frame target:** 60 fps.  

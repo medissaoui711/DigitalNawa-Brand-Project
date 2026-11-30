@@ -1,4 +1,4 @@
-# DigitalNawa Motion Principles
+# DigitalNawat Motion Principles
 
 **Status:** Candidate motion direction — not production-approved.
 
