@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1.0",
+  "documentId": "DN-BI-07",
+  "status": "draft",
+  "approvalStatus": "pending-owner-review",
+  "sourceDocument": "09-Documentation/DN-BI-07-design-tokens-color-system-v0.1.0.md",
+  "primitive": {
+    "color": {
+      "warmIvory": { "value": "#FEF3C7", "status": "approved" },
+      "warmGray": { "value": "#78716C", "status": "approved" },
+      "mutedTeal": { "value": "#0EA5A4", "status": "approved" },
+      "darkBrown": { "value": "#1C1917", "status": "approved" },
+      "warmOrange": { "value": "#EA5808", "status": "approved" }
+    }
+  },
+  "semantic": {
+    "color": {
+      "textPrimary": { "value": "{primitive.color.darkBrown}", "status": "candidate" },
+      "textSecondary": { "value": "{primitive.color.warmGray}", "status": "candidate", "contrastWarning": "Below WCAG AA 4.5:1 for normal text on Warm Ivory according to existing repository notes." },
+      "surfacePrimary": { "value": "{primitive.color.warmIvory}", "status": "candidate" },
+      "surfaceInverse": { "value": "{primitive.color.darkBrown}", "status": "candidate" },
+      "onSurfacePrimary": { "value": "{primitive.color.darkBrown}", "status": "candidate" },
+      "onSurfaceInverse": { "value": "{primitive.color.warmIvory}", "status": "candidate" },
+      "brandPrimary": { "value": "{primitive.color.mutedTeal}", "status": "candidate", "usageWarning": "Not suitable for normal-size text on Warm Ivory without a contrast-safe pairing." },
+      "brandAccent": { "value": "{primitive.color.warmOrange}", "status": "candidate", "usageWarning": "Not suitable for normal-size text on Warm Ivory without a contrast-safe pairing." }
+    }
+  },
+  "contrastNotesFromExistingDocumentation": {
+    "darkBrownOnWarmIvory": "15.71:1 — AA pass",
+    "warmGrayOnWarmIvory": "4.31:1 — normal-text AA fail",
+    "mutedTealOnWarmIvory": "2.7:1 — normal-text AA fail",
+    "warmOrangeOnWarmIvory": "3.20:1 — normal-text AA fail",
+    "verificationStatus": "Existing documented calculations; not independently revalidated in this task."
+  },
+  "notes": [
+    "Primitive palette values are already approved and are not altered.",
+    "Semantic mappings remain proposed pending review.",
+    "Validate all actual interface color pairings before production."
+  ]
+}
