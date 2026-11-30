@@ -1,0 +1,44 @@
+name: DigitalNawat Bilingual Logo SVG Runtime QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - "DigitalNawa/03-Logo-Assets/02-Master/*.candidate.svg"
+      - "DigitalNawa/03-Logo-Assets/03-Variants/**/*.candidate.svg"
+      - "DigitalNawa/03-Logo-Assets/10-Fonts/**"
+      - "qa/typography/run_logo_svg_qa.py"
+      - ".github/workflows/logo-svg-runtime-qa.yml"
+  pull_request:
+    paths:
+      - "DigitalNawa/03-Logo-Assets/02-Master/*.candidate.svg"
+      - "DigitalNawa/03-Logo-Assets/03-Variants/**/*.candidate.svg"
+      - "DigitalNawa/03-Logo-Assets/10-Fonts/**"
+      - "qa/typography/run_logo_svg_qa.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  logo-svg-runtime-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser automation
+        run: python -m pip install --disable-pip-version-check playwright
+      - name: Install Chromium, Firefox and WebKit
+        run: python -m playwright install --with-deps chromium firefox webkit
+      - name: Render exact-font SVG candidates
+        run: python qa/typography/run_logo_svg_qa.py
+      - name: Upload rendered previews and machine-readable evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digitalnawat-logo-svg-runtime-qa
+          path: artifacts/logo-svg-runtime/
+          if-no-files-found: warn
+          retention-days: 30
