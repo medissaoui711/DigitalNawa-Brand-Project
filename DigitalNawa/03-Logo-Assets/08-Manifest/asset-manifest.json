@@ -79,14 +79,14 @@
       "type": "logo-symbol-variant",
       "path": "03-Variants/dark/dn-symbol-dark.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "7f1a6b9ad53b3ff7df1f811df3fe03f7147fc815e33fa243323748dae926d1f5"
+      "sha256": "5ea05feeabdb19964aac036a3b77a3ab1b932af147278d8d6f5e5559c45996f1"
     },
     {
       "id": "03-Variants-dark-digitalnawat-horizontal-en-dark-svg",
       "type": "logo-horizontal-variant",
       "path": "03-Variants/dark/digitalnawat-horizontal-en-dark.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "b115ab6e82e98b58f8dca167bab68315e6bf630161b8a3041afaa46943cac751"
+      "sha256": "41cc0cc60677171a8814666c2c16483da77760ff9fc91dca1a0adb0282995dbe"
     },
     {
       "id": "03-Variants-dark-digitalnawat-stacked-en-dark-svg",
