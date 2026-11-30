@@ -21,11 +21,12 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import child_process from 'child_process';
+import { fileURLToPath } from 'url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 
-const rootDir = 'DigitalNawa-Brand-Project/03-Logo-Assets';
-const assetRoot = path.resolve(rootDir);
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const assetRoot = rootDir;
 
 // Recognized OS error codes exclusively for symlink creation environment limitation
 const RECOGNIZED_SYMLINK_ENV_ERRORS = ['EPERM', 'ENOTSUP', 'EACCES', 'EOPNOTSUPP', 'ENOSYS'];
