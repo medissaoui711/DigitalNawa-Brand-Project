@@ -125,3 +125,13 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **PASS:** computed Arabic RTL and French LTR directions and no-overflow checks at 360/768/1280 CSS px in all three engines (9 viewport checks).
 - **EVIDENCE:** artifact 15407418075 contains nine screenshots and typography-runtime-qa.json; ZIP SHA-256: 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0.
 - **NOT VERIFIED:** human visual quality of Arabic joins/diacritics and bidi punctuation; Android/iOS; PDF/Office embedding; final logo geometry/production approval.
+
+
+## Latest-head runtime evidence and preliminary screenshot review — 2026-11-30
+
+- **PASS — CURRENT HEAD:** GitHub Actions run `46482798910`, job `142074321743`, SUCCESS on commit `45df6a589ec9cd5621d77de9e45d3fc6ace23321`.
+- **PASS — RUNTIME:** 11 WOFF2 files decoded; 33/33 font-face loads across Chromium, Firefox and WebKit; Arabic RTL/French LTR checks passed; 9/9 viewport overflow checks passed at 360/768/1280 CSS px.
+- **EVIDENCE:** artifact `15408198143` contains nine screenshots plus `typography-runtime-qa.json`; ZIP SHA-256 `48e77722abcf56025991cdc8fdf57993ea24713cdaa63815d2fa7b119ebc105d`.
+- **PRELIMINARY VISUAL OBSERVATION:** all nine screenshots were retrieved for visual inspection. At the inspected 360px and 1280px samples, no obvious clipping or horizontal overflow was visible; Arabic glyphs appear connected. The 360px specimen wraps content vertically as expected. This does not establish native-speaker acceptance of Arabic joining, diacritic placement, or mixed-direction punctuation.
+- **REMAINING:** native-speaker/owner visual review; Android/iOS; PDF/Office embedding; keyboard/focus; final logo geometry fidelity and production acceptance.
+- **STATUS:** **PASS WITH RELEASE BLOCKERS**; overall production release remains **NOT APPROVED**.
