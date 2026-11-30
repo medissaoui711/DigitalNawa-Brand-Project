@@ -177,7 +177,7 @@
       "type": "logo-stacked-monochrome",
       "path": "03-Variants/monochrome/digitalnawat-stacked-ar-white.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "0b78942bdd680054d2a0d7f7211644763201afa068ada20459f13f1eb17484a6"
+      "sha256": "c5e3ef09bb604573a1a271def8802968681cdc19119069ccb0d1f5e2fd890312"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-16-svg",
@@ -191,28 +191,28 @@
       "type": "application-icon",
       "path": "04-Favicon/digitalnawat-icon-32.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "0301edecb94299e44f2c9d3103ceba27612e577312b57e420bbc463634a1f29e"
+      "sha256": "1a2e478865a8e7759c29cd1993cc29a3143c934e7453f20dbf2d514f4ef0af02"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-48-svg",
       "type": "application-icon",
       "path": "04-Favicon/digitalnawat-icon-48.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "05419c9b990fb09079fe5c371dbc1489333f3b0a721250bb9821bd7dfe87493e"
+      "sha256": "71bfd5d23bb525cf2b96a1ec10c4dd6b7933f127bd2cb7b9d094678ed005d2a0"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-180-svg",
       "type": "application-icon",
       "path": "04-Favicon/digitalnawat-icon-180.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "545244e1aba36bbaaace532ad3b25946af0ef9d0b5a42345d93c0eeae3f460a4"
+      "sha256": "0ec29ad724b82d7ace5eb513036f08d15b625ab8965ddd61ea162acd08e97317"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-192-svg",
       "type": "application-icon",
       "path": "04-Favicon/digitalnawat-icon-192.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "c972d45f74eabda358348750b5deac2c158a89c50cfc2263cf8e3a3784ddf526"
+      "sha256": "85b975d3fb7639c5b9640dee12bafaba98d72b74a6118e281212f57b45293ae8"
     },
     {
       "id": "04-Favicon-digitalnawat-icon-512-svg",
