@@ -107,3 +107,10 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 - **SCOPE LIMIT:** this proves font embedding only in the controlled Chromium-generated specimen. It does not prove that the original DesignCraft identity PDF is fixed, nor validate PDF/Office export behavior in other authoring applications.
 - **REMAINING:** original DesignCraft PDF root-cause isolation and correction; native-speaker/owner visual acceptance; Android/iOS; Office export; keyboard/focus and accessibility review; final logo geometry fidelity and lockup.
 - **OVERALL:** `NEEDS MORE EVIDENCE — NOT RELEASE APPROVED`. PDF specimen font embedding is now PASS; the original PDF and remaining release gates are still open.
+
+
+## Additional PDF render and text-extraction inspection — 2026-11-30
+
+- **OBSERVED — RENDER:** the two-page CI specimen PDF was independently rasterized with Poppler `pdftoppm`; page 1 was visually inspected at 150 DPI. Arabic headline/body and all four weight samples appeared connected and legible; diacritics in the vocalized sample were visible. No obvious clipping was observed in the Arabic block. This is a preliminary visual check of the specimen only.
+- **OBSERVED — TEXT EXTRACTION:** pypdf recovered Arabic text and returned zero U+FFFD replacement characters, but the extracted vocalized sample contained two U+0000 NUL characters in diacritic sequences. This is recorded as a PDF text-mapping/extraction advisory; it does not by itself prove a visible rendering defect. The controlled PDF therefore passes font embedding while extraction fidelity remains qualified.
+- **NOT VERIFIED:** native-reader parity, copy/paste fidelity in Adobe Acrobat/Preview, actual DesignCraft PDF behavior, and Arabic text extraction in Office/other export pipelines.
