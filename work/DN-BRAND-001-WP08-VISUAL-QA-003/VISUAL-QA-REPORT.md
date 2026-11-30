@@ -164,3 +164,15 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **EXTRACTION ADVISORY:** report records 194 recovered Arabic characters, 0 replacement characters (U+FFFD), and 2 NUL characters (U+0000). Extraction is marked `PASS_WITH_EXTRACTION_ADVISORY`; visual rendering and text extraction remain separate quality dimensions.
 - **LIMITATION:** these results do not validate the original DesignCraft PDF or Office export, do not prove Android/iOS rendering, and do not constitute native-speaker/owner sign-off for Arabic shaping, mark placement or bidi punctuation.
 - **STATUS:** typography runtime automation and controlled PDF embedding are PASS; this visual workstream remains **PASS WITH RELEASE BLOCKERS**, and the overall production gate remains **NEEDS MORE EVIDENCE — NOT APPROVED**.
+
+
+## Candidate SVG source inspection — 2026-11-30
+
+- **SCOPE:** read-only inspection of the five current bilingual horizontal candidate SVGs in `main`; no logo source files were modified.
+- **PASS — SOURCE STRUCTURE:** all five files use the shared `0 0 1120 270` viewBox, the same three symbol path elements (`d-monogram`, `n-monogram`, `rising-pixels`), and the same English-first/Arabic-second live-text structure.
+- **PASS — DIRECTION DECLARATIONS:** English wordmark declares `lang=en`; Arabic wordmark declares `lang=ar`, `direction=rtl`, `unicode-bidi=plaintext`, and `text-anchor=end`. No symbol mirroring transform was found.
+- **OBSERVED — EDITABLE TEXT:** all five candidates still use live SVG text, not outlined paths. The English text references Inter with system fallback; Arabic references IBM Plex Sans Arabic with Noto Sans Arabic/Tahoma fallbacks. The SVG files do not embed font binaries.
+- **NOT VERIFIED — FINAL FONT RENDER:** this source inspection does not prove the five logo candidates render with the approved local WOFF2 files. The typography specimen's browser QA is not a substitute for loading these SVG files with the exact approved font assets in the actual logo-render pipeline.
+- **OBSERVED — COLOR CONTRAST (CALCULATED):** Dark Brown `#1C1917` against Warm Ivory `#FEF3C7` = 15.71:1; Muted Teal `#0EA5A4` against Warm Ivory = 2.72:1; Warm Orange `#EA5808` against Warm Ivory = 3.20:1. These are logo-graphic color observations, not a text WCAG conformance claim; the approved brand palette was not changed.
+- **RELEASE BLOCKER:** final visual acceptance remains pending until the exact five SVG candidates are rendered with the approved IBM Plex Sans Arabic and Inter files, reviewed at standard and small sizes, and the resulting evidence is retained. The 420px bilingual-lockup guidance remains provisional.
+- **DECISION:** retain all five files as candidates; do not outline text, alter symbol geometry, or promote any candidate to master-final in this inspection step.
