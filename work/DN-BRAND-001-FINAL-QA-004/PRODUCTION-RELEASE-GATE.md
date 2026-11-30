@@ -5,8 +5,8 @@
 | Gate | Result | Decision evidence |
 |---|---|---|
 | Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. The asset manifest now records refreshed SHA-256 values for canonical design-tokens.json, generated design-tokens.css, visual-system-foundation.md and the font manifest, plus SHA-256 values for all 11 WOFF2 files and three OFL notices. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
-| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries, upstream pins and SHA-256 provenance are verified; FontTools/Brotli decoded all 11 WOFF2 files; Chromium loaded all 11 faces and responsive overflow checks passed. Human visual shaping review and cross-platform rendering remain pending. Type scale, logo, functional colors, component and collateral decisions remain open. |
-| Visual/responsive verification | NEEDS MORE EVIDENCE | Chromium screenshots captured at 360/768/1280 CSS px; automated horizontal-overflow checks PASS. Manual visual inspection, Firefox/Safari, Android/iOS, Office and keyboard/focus evidence remain pending. |
+| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries, upstream pins and SHA-256 provenance are verified; FontTools/Brotli decoded all 11 WOFF2 files; Chromium, Firefox and WebKit each loaded all 11 faces and responsive overflow checks passed. Human visual shaping review and Android/iOS rendering remain pending. Type scale, logo, functional colors, component and collateral decisions remain open. |
+| Visual/responsive verification | NEEDS MORE EVIDENCE | Chromium, Firefox and WebKit screenshots captured at 360/768/1280 CSS px; automated horizontal-overflow checks PASS in all three engines. Manual visual inspection, Android/iOS, Office and keyboard/focus evidence remain pending. |
 | Arabic shaping/RTL verification | NEEDS MORE EVIDENCE | Page-2 PDF glyph defect observed; candidate HTML/DOCX shaping is not visually verified. |
 | Accessibility verification | NEEDS MORE EVIDENCE | Static checks/spot contrast only; three approved palette text pairs fail AA normal text in the earlier report; focus and actual pairings unverified. |
 | Print/export verification | NEEDS MORE EVIDENCE | Print specifications are incomplete; WP08 slide SVG/PNG exports absent; PDF font embedding/export route unverified. |
@@ -62,9 +62,9 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 
 - **PASS — WOFF2 DECODING:** FontTools 4.69.1 + Brotli 1.2.1 decoded all 11 files and verified required OpenType tables.
 - **PASS — SAMPLE GLYPH COVERAGE:** Arabic sample letters/combining marks, French accented letters and technical sample characters were present in the selected font cmaps.
-- **PASS — CHROMIUM FONT LOADING:** Chromium 159.0.8154.6 loaded all 11 family/weight faces through the specimen CSS.
-- **PASS — DIRECTION/RESPONSIVE AUTOMATION:** computed Arabic RTL and French LTR passed; no horizontal overflow at 360, 768 or 1280 CSS px.
-- **EVIDENCE:** GitHub Actions run 46481562332 (job 142069968433), conclusion SUCCESS. Artifact 15407921632 contains three viewport screenshots and typography-runtime-qa.json; ZIP SHA-256 digest: 1dc341567f6b248833e187f26990d136d468e88ac0cae08933cba4cbdbb19324.
+- **PASS — CHROMIUM FONT LOADING:** Chromium, Firefox and WebKit each loaded all 11 family/weight faces through the specimen CSS.
+- **PASS — DIRECTION/RESPONSIVE AUTOMATION:** computed Arabic RTL and French LTR passed; no horizontal overflow at 360, 768 or 1280 CSS px in all three desktop engines.
+- **EVIDENCE:** GitHub Actions run 46481562332 (job 142069968433), conclusion SUCCESS. Initial Chromium artifact 15407921632 was superseded by multi-engine artifact 15407418075, containing nine screenshots (three engines × three viewports) and typography-runtime-qa.json; ZIP SHA-256 digest: 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0.
 - **LIMITATION:** automated glyph coverage and browser font loading do not replace human review of Arabic joining, mark placement, bidi punctuation, visual hierarchy and clipping. Firefox/Safari, Android/iOS, Office/PDF embedding and final logo approval remain open.
 - **OVERALL:** NEEDS MORE EVIDENCE — NOT RELEASE APPROVED.
 
@@ -73,3 +73,14 @@ The initial package-bundling checkpoint closed the missing-binary and missing-li
 
 - **ADDED:** the same automated specimen checks now run on Chromium, Firefox and WebKit, each at 360/768/1280 CSS px, with browser-specific screenshot evidence.
 - **PENDING:** this extension requires a fresh successful CI run before Firefox/WebKit can be marked PASS. Android/iOS, PDF/Office, and human visual inspection remain separate acceptance items.
+
+
+## Multi-engine typography QA result — 2026-11-30
+
+- **PASS — ALL THREE DESKTOP ENGINES:** Chromium, Firefox and WebKit each loaded all 11 approved family/weight faces (33 successful face-load checks total).
+- **PASS — RESPONSIVE:** no horizontal overflow at 360, 768 or 1280 CSS px in each engine (9 viewport checks).
+- **PASS — DIRECTION:** computed Arabic RTL and French LTR rules passed in each engine.
+- **PASS — FONT FILES:** all 11 WOFF2 files decoded; required OpenType tables and sample Arabic combining-mark/French accented-character cmap coverage passed.
+- **EVIDENCE:** GitHub Actions run 46482412819, job 142072967378, conclusion SUCCESS. Artifact 15407418075 includes nine screenshots and JSON report; ZIP SHA-256 digest: 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0.
+- **REMAINING:** human visual inspection of the nine screenshots; Android/iOS; PDF/Office embedding; keyboard/focus; final logo geometry and owner release acceptance.
+- **OVERALL:** NEEDS MORE EVIDENCE — NOT RELEASE APPROVED.

@@ -157,14 +157,14 @@
     "licensePresence": "PASS — 3 upstream OFL notices bundled",
     "woff2Decoding": "PASS — FontTools 4.69.1 + Brotli 1.2.1 decoded all 11 WOFF2 files; required OpenType tables verified",
     "sha256": "PASS — SHA-256 computed from committed WOFF2 binary bytes",
-    "browserRendering": "Chromium PASS — first runtime run complete; Firefox/WebKit extension added and awaiting CI run",
+    "browserRendering": "PASS — Chromium, Firefox and WebKit each loaded all 11 family/weight faces; screenshots captured at 360/768/1280 CSS px in each engine; horizontal overflow checks passed",
     "arabicShaping": "PARTIAL PASS — Arabic cmap coverage including combining marks and Chromium font loading passed; human visual review of joins, mark placement and mixed-direction punctuation remains pending",
     "frenchGlyphCoverage": "PASS — required French accented-letter cmap coverage and Chromium Inter face loading passed",
-    "crossPlatform": "PENDING SECOND CI RUN — Firefox and WebKit desktop engines added; Android/iOS device parity remains NOT RUN",
+    "crossPlatform": "DESKTOP CROSS-ENGINE PASS — Chromium/Firefox/WebKit; Android/iOS device parity remains NOT RUN",
     "fontIntegration": "SOURCE-INTEGRATED — canonical generated design-tokens.css declares all 11 local WOFF2 faces; runtime rendering remains unverified",
-    "visualReview": "PENDING — automated screenshots captured; manual inspection of glyph shaping, mark placement, line breaks, clipping and visual quality remains outstanding",
-    "runtimeTestRun": "PASS — GitHub Actions run 46481562332; tested commit 8133af99e3338acd89d0ebdb9bda3d6b879be8e2",
-    "screenshotArtifact": "Artifact 15407921632; SHA-256 zip digest 1dc341567f6b248833e187f26990d136d468e88ac0cae08933cba4cbdbb19324"
+    "visualReview": "PENDING — nine automated screenshots captured; manual inspection of Arabic joining, mark placement, mixed bidi punctuation, line breaks and visual quality remains outstanding",
+    "runtimeTestRun": "PASS — GitHub Actions run 46482412819; job 142072967378; tested commit 3ccaec521a0d1bdc9023791f20d931d871c87f3e; 11 WOFF2 decoded, 33 browser font-face loads, 9 viewport checks",
+    "screenshotArtifact": "Artifact 15407418075; 9 browser/viewport screenshots plus JSON report; ZIP SHA-256 digest 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0"
   },
-  "note": "All 11 WOFF2 assets are bundled, pinned to immutable upstream commits, and have SHA-256 values computed from committed binary bytes. FontTools/Brotli decoded all 11 files and verified required OpenType tables and sample glyph coverage. Chromium loaded all 11 family/weight faces; RTL/LTR computed direction and responsive no-overflow checks passed at 360/768/1280 CSS px. Screenshots and JSON evidence are retained in GitHub Actions artifact 15407921632. Manual visual shaping review, other browsers/devices, print embedding and final logo approval remain pending. A follow-up CI expansion now covers Chromium, Firefox and WebKit at 360/768/1280 CSS px; the first multi-engine run is pending. Mobile operating-system and manual visual review remain open."
+  "note": "All 11 WOFF2 assets are bundled, pinned to immutable upstream commits, and have SHA-256 values computed from committed binary bytes. FontTools/Brotli decoded all 11 files and verified required OpenType tables and sample glyph coverage. Chromium, Firefox and WebKit each loaded all 11 family/weight faces; computed RTL/LTR direction and responsive no-overflow checks passed at 360/768/1280 CSS px in all three engines. Nine screenshots and JSON evidence are retained in GitHub Actions artifact 15407418075. Manual visual shaping review, Android/iOS device rendering, print embedding and final logo approval remain pending."
 }

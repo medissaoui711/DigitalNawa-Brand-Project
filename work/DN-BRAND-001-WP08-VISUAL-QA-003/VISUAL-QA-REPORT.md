@@ -115,3 +115,13 @@ Visual contact sheets were rendered and inspected during this review session; th
 - Expanded automated browser runtime coverage from Chromium-only to Chromium, Firefox and WebKit.
 - Each engine must load all 11 font faces, preserve computed RTL/LTR rules, and pass no-horizontal-overflow checks at 360/768/1280 CSS px; browser-specific screenshots are captured.
 - **PENDING:** multi-engine workflow result. Previous Chromium-only PASS remains valid and is not represented as Firefox/WebKit evidence.
+
+
+## Multi-engine typography QA execution — 2026-11-30
+
+- **PASS:** GitHub Actions run 46482412819, job 142072967378, conclusion SUCCESS; tested commit 3ccaec521a0d1bdc9023791f20d931d871c87f3e.
+- **PASS:** FontTools/Brotli decoded all 11 WOFF2 assets and verified required OpenType tables and sample Arabic/French glyph coverage.
+- **PASS:** Chromium, Firefox and WebKit each loaded all 11 family/weight faces (33 checks total).
+- **PASS:** computed Arabic RTL and French LTR directions and no-overflow checks at 360/768/1280 CSS px in all three engines (9 viewport checks).
+- **EVIDENCE:** artifact 15407418075 contains nine screenshots and typography-runtime-qa.json; ZIP SHA-256: 2d6c57696d767928efca02e2e6860b27f28e3f4ecb9ad2b7e89429f4fe9943e0.
+- **NOT VERIFIED:** human visual quality of Arabic joins/diacritics and bidi punctuation; Android/iOS; PDF/Office embedding; final logo geometry/production approval.
