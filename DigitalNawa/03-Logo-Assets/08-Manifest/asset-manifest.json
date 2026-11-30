@@ -1,7 +1,7 @@
 {
   "manifestVersion": "0.1.0",
   "projectName": "DigitalNawat",
-  "generatedAt": "2026-11-30T00:00:00Z",
+  "generatedAt": "2026-11-30T20:00:00Z",
   "status": "draft",
   "assets": [
     {
@@ -233,21 +233,21 @@
       "type": "design-tokens-json",
       "path": "06-Exports/design-tokens.json",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "d71beeb4c14dcee62a57d836a869c2003ec15c8787e964baf3d91a8f6e5364fd"
+      "sha256": "9c56a79a2e4201656d905f902aa78882718a4d9e2f1093e30469f0a8616afddf"
     },
     {
       "id": "06-Exports-design-tokens-css",
       "type": "design-tokens-css",
       "path": "06-Exports/design-tokens.css",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "bba5c50c97a8426335b73d9ea971603f671973ea5636e4cb0191503c87da0c8e"
+      "sha256": "28cf44a89866e49c61fda7884865fb9d9ecec601cee8ba9bd5e22776b008bb62"
     },
     {
       "id": "09-Documentation-visual-system-foundation-md",
       "type": "design-system-documentation",
       "path": "09-Documentation/visual-system-foundation.md",
       "parentRef": "geometric-reconstruction-from-approved-concept",
-      "sha256": "de612656ce9cdeacdd0adc389c68e6124bc135bc27c94cb7740c811b66715d3e"
+      "sha256": "9c10886b0a2558b6d5db32e47898b76206672c88c624410b2bf94e500d46e60e"
     },
     {
       "id": "digitalnawa-brand-identity-native-document",
@@ -304,10 +304,100 @@
       "parentRef": "02-Master/dn-symbol-master.svg",
       "sha256": "8cb1b0e3c5d9cdd04ec3f49e757de7c05b6053835bd3d3f9c08e49df4a598675",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
+    },
+    {
+      "id": "font-ibm-plex-sans-arabic-ibmplexsansarabic-regular",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Regular.woff2",
+      "sha256": "74112e1b7bf2e2c547989a4e947a60cba6cd1f9156e0065670134636e717199d"
+    },
+    {
+      "id": "font-ibm-plex-sans-arabic-ibmplexsansarabic-medium",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Medium.woff2",
+      "sha256": "c72f6986f50ded745d06e71e508096209c52a55a6b3a81029954e33c52ba1dd2"
+    },
+    {
+      "id": "font-ibm-plex-sans-arabic-ibmplexsansarabic-semibold",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-SemiBold.woff2",
+      "sha256": "869b2acd0a9660607a2025f0fe1c640110bf23d33417509328f07722922b8063"
+    },
+    {
+      "id": "font-ibm-plex-sans-arabic-ibmplexsansarabic-bold",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Bold.woff2",
+      "sha256": "db6650a05969c144ab5ab9bb6c3beca6ca4dbb3537bb5f2311c878dd293875b4"
+    },
+    {
+      "id": "font-inter-inter-regular",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/Inter/Inter-Regular.woff2",
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085"
+    },
+    {
+      "id": "font-inter-inter-medium",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/Inter/Inter-Medium.woff2",
+      "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48"
+    },
+    {
+      "id": "font-inter-inter-semibold",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/Inter/Inter-SemiBold.woff2",
+      "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301"
+    },
+    {
+      "id": "font-inter-inter-bold",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/Inter/Inter-Bold.woff2",
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea"
+    },
+    {
+      "id": "font-jetbrains-mono-jetbrainsmono-regular",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/JetBrains-Mono/JetBrainsMono-Regular.woff2",
+      "sha256": "a9cb1cd82332b23a47e3a1239d25d13c86d16c4220695e34b243effa999f45f2"
+    },
+    {
+      "id": "font-jetbrains-mono-jetbrainsmono-medium",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/JetBrains-Mono/JetBrainsMono-Medium.woff2",
+      "sha256": "086c48dfbea9ddaff1320f7e09399b8e2924e88ce67453721255db3bdbb5a353"
+    },
+    {
+      "id": "font-jetbrains-mono-jetbrainsmono-bold",
+      "type": "web-font-woff2",
+      "path": "10-Fonts/JetBrains-Mono/JetBrainsMono-Bold.woff2",
+      "sha256": "c503cc5ec5f8b2c7666b7ecda1adf44bd45f2e6579b2eba0fc292150416588a2"
+    },
+    {
+      "id": "font-license-ibm-plex-sans-arabic-ofl",
+      "type": "font-license-notice",
+      "path": "10-Fonts/IBM-Plex-Sans-Arabic/OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "id": "font-license-inter-ofl",
+      "type": "font-license-notice",
+      "path": "10-Fonts/Inter/OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "id": "font-license-jetbrains-mono-ofl",
+      "type": "font-license-notice",
+      "path": "10-Fonts/JetBrains-Mono/OFL.txt",
+      "sha256": "30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad"
+    },
+    {
+      "id": "font-asset-manifest",
+      "type": "font-asset-manifest",
+      "path": "10-Fonts/FONT-ASSET-MANIFEST.json",
+      "sha256": "47bd5c40a5e3bf5ff50170b25f470c1250ba2f3dcb18f5bbdbd5fa264d9f821d"
     }
   ],
   "metadata": {
-    "note": "Current active brand name: DigitalNawat (owner-approved). Legacy PDF and DesignCraft identity publications remain historical references under their original filenames; they are not current logo exports. Bilingual English-first logo variants are release candidates, not production-approved. Font licensing, cross-platform Arabic shaping, source geometry fidelity, and contract compliance remain open. Typography families/weights were owner-approved on 2026-11-30. Manifest SHA-256 entries for canonical design-tokens.json, design-tokens.css and visual-system-foundation.md have not yet been recomputed after this update; manifest integrity remains pending and this package is not production-approved.",
+    "note": "Current active brand name: DigitalNawat (owner-approved). Legacy PDF and DesignCraft identity publications remain historical references under their original filenames; they are not current logo exports. Bilingual English-first logo variants remain candidates, not production-approved. Font families/weights are owner-approved; 11 WOFF2 assets, three OFL notices, immutable upstream commits and SHA-256 hashes are recorded. Canonical design-token source/generator/CSS now integrate local font faces. Logo geometry fidelity, Arabic shaping, browser/device rendering, print embedding and final contract/owner acceptance remain open.",
     "specificationsReference": [
       "DN-BI-16",
       "DN-BI-17",

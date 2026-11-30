@@ -1,6 +1,6 @@
 # DigitalNawat visual system foundation
 
-Status: draft — DigitalNawat name update applied; logo geometry and typography remain provisional. The logo symbol concept and palette are approved in the supplied project instructions. No reference image is present; the SVG is a geometric reconstruction from the written concept, not an exact trace. Wordmark typography remains provisional.
+Status: draft — DigitalNawat name update applied; font families/weights are owner-approved and bundled; logo geometry and type scale remain provisional. The logo symbol concept and palette are approved in the supplied project instructions. No reference image is present; the SVG is a geometric reconstruction from the written concept, not an exact trace. Wordmark typography remains provisional.
 
 ## Approved palette
 
@@ -18,8 +18,8 @@ Status: draft — DigitalNawat name update applied; logo geometry and typography
 - English and French: **Inter**, weights 400, 500, 600, 700.
 - Technical: **JetBrains Mono**, weights 400, 500, 700.
 - These family and weight selections are owner-approved. The type scale remains provisional; code-font ligature behavior remains pending QA.
-- Official upstream project pages identify the fonts as SIL Open Font License 1.1 projects. Redistribution must retain the applicable copyright and license notices; font binaries, exact release tags and SHA-256 provenance are not yet committed/pinned.
-- Font files are not bundled. SVG wordmarks still use live text; actual IBM Plex Sans Arabic shaping, font embedding, outline conversion and cross-platform rendering remain unverified.
+- Official upstream project pages identify the fonts as SIL Open Font License 1.1 projects. Redistribution must retain the applicable copyright and license notices. All 11 WOFF2 files, three OFL notices and immutable upstream commit references are bundled; SHA-256 values are recorded in FONT-ASSET-MANIFEST.json.
+- Canonical generated design-tokens.css now declares all 11 local WOFF2 faces with font-display: swap. This is source-level integration only: WOFF2 decoding, actual browser loading, IBM Plex Sans Arabic shaping, font embedding, outline conversion and cross-platform rendering remain unverified. SVG wordmarks still use live text.
 
 ## Construction and usage
 
@@ -39,7 +39,7 @@ Text-sized combinations checked: Dark Brown on Warm Ivory = 15.71:1 (AA pass); W
 
 ## Actual document font use
 
-The 12-page DesignCraft publication uses the app's bundled Source Serif 4 for editorial text. DesignCraft `font.list` reported `source=bundled`, `fsType=0`, and `restrictedLicence=false`. This is document typesetting only; it does not approve Source Serif 4 as a DigitalNawat brand typeface. The SVG wordmark candidate stacks remain provisional, and their font licensing has not been independently checked. The DigitalNawat package does not bundle font files.
+The 12-page DesignCraft publication uses the app's bundled Source Serif 4 for editorial text. DesignCraft `font.list` reported `source=bundled`, `fsType=0`, and `restrictedLicence=false`. This is document typesetting only; it does not approve Source Serif 4 as a DigitalNawat brand typeface. The SVG wordmark candidate stacks remain provisional, and their font licensing has not been independently checked. The DigitalNawat brand package now bundles IBM Plex Sans Arabic, Inter and JetBrains Mono WOFF2 assets with OFL notices; this does not imply validated font embedding in exported documents.
 
 ## Bilingual primary lockup candidate
 

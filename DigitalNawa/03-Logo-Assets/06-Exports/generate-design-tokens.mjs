@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * DN-BI-09 — Deterministic CSS export from canonical brand tokens.
- * Uses Node.js built-ins only. Candidate font choices are intentionally not emitted.
+ * Uses Node.js built-ins only. Owner-approved, bundled font assets are emitted from the canonical token source.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -47,6 +47,24 @@ function validate(tokens) {
   if (tokens.semantic?.direction?.arabic !== 'rtl' || tokens.semantic?.direction?.english !== 'ltr') {
     throw new Error('Expected Arabic RTL and English LTR direction tokens.');
   }
+  const fontAssets = tokens.fontAssets;
+  if (fontAssets?.basePath !== '../10-Fonts' || !fontAssets.families) throw new Error('Missing canonical local font asset map.');
+  const expected = {
+    arabic: { family: 'IBM Plex Sans Arabic', weights: ['400', '500', '600', '700'] },
+    english: { family: 'Inter', weights: ['400', '500', '600', '700'] },
+    technical: { family: 'JetBrains Mono', weights: ['400', '500', '700'] }
+  };
+  for (const [key, spec] of Object.entries(expected)) {
+    const approved = tokens.primitive.typography?.[key];
+    const asset = fontAssets.families[key];
+    if (approved?.candidate !== spec.family || approved?.approvalStatus !== 'approved') throw new Error('Font family is not owner-approved: ' + key);
+    if (asset?.family !== spec.family) throw new Error('Font asset family mismatch: ' + key);
+    const weights = asset.weights ?? {};
+    if (JSON.stringify(Object.keys(weights).sort()) !== JSON.stringify([...spec.weights].sort())) throw new Error('Font weight map mismatch: ' + key);
+    for (const file of Object.values(weights)) {
+      if (!/^[A-Za-z0-9-]+\\/[A-Za-z0-9-]+\\.woff2$/.test(file)) throw new Error('Unsafe font asset path: ' + file);
+    }
+  }
 }
 
 function kebab(value) {
@@ -54,22 +72,30 @@ function kebab(value) {
 }
 
 function render(tokens) {
-  const lines = [':root {'];
-  for (const [name, value] of Object.entries(tokens.primitive.color)) {
-    lines.push('  --dn-color-' + kebab(name) + ': ' + value + ';');
+  const lines = [];
+  for (const key of ['arabic', 'english', 'technical']) {
+    const family = tokens.fontAssets.families[key];
+    for (const [weight, file] of Object.entries(family.weights).sort(([a], [b]) => Number(a) - Number(b))) {
+      lines.push('@font-face {');
+      lines.push('  font-family: "' + family.family + '";');
+      lines.push('  src: url("' + tokens.fontAssets.basePath + '/' + file + '") format("woff2");');
+      lines.push('  font-style: normal;');
+      lines.push('  font-weight: ' + weight + ';');
+      lines.push('  font-display: swap;');
+      lines.push('}');
+    }
   }
-  const aliases = {
-    textPrimary: 'text-primary',
-    textSecondary: 'text-secondary',
-    backgroundPrimary: 'background-primary',
-    brandPrimary: 'brand-primary',
-    brandAccent: 'brand-accent'
-  };
+  lines.push(':root {');
+  lines.push('  --dn-font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;');
+  lines.push('  --dn-font-en: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;');
+  lines.push('  --dn-font-technical: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;');
+  for (const [name, value] of Object.entries(tokens.primitive.color)) lines.push('  --dn-color-' + kebab(name) + ': ' + value + ';');
+  const aliases = { textPrimary: 'text-primary', textSecondary: 'text-secondary', backgroundPrimary: 'background-primary', brandPrimary: 'brand-primary', brandAccent: 'brand-accent' };
   for (const [name, cssName] of Object.entries(aliases)) {
     const reference = tokens.semantic.color[name];
     if (reference) {
       const resolved = resolveReference(tokens, reference);
-      const primitiveName = /^\{primitive\.color\.([A-Za-z0-9_-]+)\}$/.exec(reference)?.[1];
+      const primitiveName = reference.startsWith('{primitive.color.') ? reference.slice(17, -1) : null;
       lines.push('  --dn-color-' + cssName + ': ' + (primitiveName ? 'var(--dn-color-' + kebab(primitiveName) + ')' : resolved) + ';');
     }
   }
@@ -78,9 +104,10 @@ function render(tokens) {
   const radii = Object.entries(tokens.primitive.radius).filter(([key]) => key !== 'none');
   lines.push('  ' + radii.map(([key, value]) => '--dn-radius-' + kebab(key) + ': ' + value + 'px;').join(' '));
   lines.push('}');
-  lines.push('[lang="ar"] { direction: ' + tokens.semantic.direction.arabic + '; }');
-  lines.push('[lang="en"] { direction: ' + tokens.semantic.direction.english + '; }');
-  return lines.join('\n') + '\n';
+  lines.push('[lang="ar"] { direction: rtl; font-family: var(--dn-font-ar); font-synthesis: none; }');
+  lines.push('[lang="en"], [lang="fr"] { direction: ltr; font-family: var(--dn-font-en); font-synthesis: none; }');
+  lines.push('code, pre, .dn-technical { font-family: var(--dn-font-technical); font-synthesis: none; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }');
+  return lines.join('\\n') + '\\n';
 }
 
 try {

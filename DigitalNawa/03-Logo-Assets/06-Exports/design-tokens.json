@@ -7,7 +7,7 @@
     "sourceOfTruth": "This file is the canonical machine-readable brand token source after owner approval.",
     "approvalNote": "Token groups retain their own approval state. A draft document does not promote candidates to approved values.",
     "motionScope": "Motion-specific implementation parameters remain in 04-Motion-Identity/brand-tokens.json.",
-    "typographyApproval": "Font families and weights owner-approved 2026-11-30; bundled font binaries, renderer validation and production integration remain pending."
+    "typographyApproval": "Font families and weights are owner-approved (2026-11-30); 11 WOFF2 assets and OFL notices are bundled and pinned; canonical CSS integration is source-generated; visual, shaping and browser QA remain pending."
   },
   "primitive": {
     "color": {
@@ -44,7 +44,7 @@
           600,
           700
         ],
-        "approvalStatus": "owner-approved"
+        "approvalStatus": "approved"
       },
       "arabic": {
         "candidate": "IBM Plex Sans Arabic",
@@ -54,7 +54,7 @@
           600,
           700
         ],
-        "approvalStatus": "owner-approved"
+        "approvalStatus": "approved"
       },
       "technical": {
         "candidate": "JetBrains Mono",
@@ -63,7 +63,7 @@
           500,
           700
         ],
-        "approvalStatus": "owner-approved",
+        "approvalStatus": "approved",
         "ligatures": "pending-qa"
       }
     }
@@ -93,6 +93,37 @@
     },
     "icon": {
       "clearSpace": "0.25x symbol height"
+    }
+  },
+  "fontAssets": {
+    "basePath": "../10-Fonts",
+    "families": {
+      "arabic": {
+        "family": "IBM Plex Sans Arabic",
+        "weights": {
+          "400": "IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Regular.woff2",
+          "500": "IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Medium.woff2",
+          "600": "IBM-Plex-Sans-Arabic/IBMPlexSansArabic-SemiBold.woff2",
+          "700": "IBM-Plex-Sans-Arabic/IBMPlexSansArabic-Bold.woff2"
+        }
+      },
+      "english": {
+        "family": "Inter",
+        "weights": {
+          "400": "Inter/Inter-Regular.woff2",
+          "500": "Inter/Inter-Medium.woff2",
+          "600": "Inter/Inter-SemiBold.woff2",
+          "700": "Inter/Inter-Bold.woff2"
+        }
+      },
+      "technical": {
+        "family": "JetBrains Mono",
+        "weights": {
+          "400": "JetBrains-Mono/JetBrainsMono-Regular.woff2",
+          "500": "JetBrains-Mono/JetBrainsMono-Medium.woff2",
+          "700": "JetBrains-Mono/JetBrainsMono-Bold.woff2"
+        }
+      }
     }
   }
 }

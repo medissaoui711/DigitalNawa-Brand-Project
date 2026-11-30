@@ -49,7 +49,7 @@
       "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Regular.woff2",
       "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
       "upstreamGitBlobSha": "695d303cc25104463a86fa0b42bad47b27d187bf",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "74112e1b7bf2e2c547989a4e947a60cba6cd1f9156e0065670134636e717199d"
     },
     {
       "family": "IBM Plex Sans Arabic",
@@ -59,7 +59,7 @@
       "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Medium.woff2",
       "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
       "upstreamGitBlobSha": "ced3646c77cdd8a054e0647ff46dc533e5419fa9",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "c72f6986f50ded745d06e71e508096209c52a55a6b3a81029954e33c52ba1dd2"
     },
     {
       "family": "IBM Plex Sans Arabic",
@@ -69,7 +69,7 @@
       "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-SemiBold.woff2",
       "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
       "upstreamGitBlobSha": "eda08d3bb808cc95a73244992a8cee8ad7fbcb59",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "869b2acd0a9660607a2025f0fe1c640110bf23d33417509328f07722922b8063"
     },
     {
       "family": "IBM Plex Sans Arabic",
@@ -79,7 +79,7 @@
       "upstreamPath": "packages/plex-sans-arabic/fonts/complete/woff2/IBMPlexSansArabic-Bold.woff2",
       "upstreamCommit": "1da12f02587b630c07e92692d21492d722f53614",
       "upstreamGitBlobSha": "08e2028e2971a41251f29046cdc15ccd229487a6",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "db6650a05969c144ab5ab9bb6c3beca6ca4dbb3537bb5f2311c878dd293875b4"
     },
     {
       "family": "Inter",
@@ -89,7 +89,7 @@
       "upstreamPath": "docs/font-files/Inter-Regular.woff2",
       "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
       "upstreamGitBlobSha": "2bcd222ecfae996d035ff72bf70672305cc29261",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085"
     },
     {
       "family": "Inter",
@@ -99,7 +99,7 @@
       "upstreamPath": "docs/font-files/Inter-Medium.woff2",
       "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
       "upstreamGitBlobSha": "fdfdcc699fc1e19eb1943c2896e8d66e17b538ff",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48"
     },
     {
       "family": "Inter",
@@ -109,7 +109,7 @@
       "upstreamPath": "docs/font-files/Inter-SemiBold.woff2",
       "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
       "upstreamGitBlobSha": "fbae113d2855e22c06376495bd2dfe5f02411272",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301"
     },
     {
       "family": "Inter",
@@ -119,7 +119,7 @@
       "upstreamPath": "docs/font-files/Inter-Bold.woff2",
       "upstreamCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
       "upstreamGitBlobSha": "b9e3cb3b1fde34010b001d0a069b6a5ce2a08d0f",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea"
     },
     {
       "family": "JetBrains Mono",
@@ -129,7 +129,7 @@
       "upstreamPath": "fonts/webfonts/JetBrainsMono-Regular.woff2",
       "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
       "upstreamGitBlobSha": "40da427651937ac3b65ea6842f9448a810f719c6",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "a9cb1cd82332b23a47e3a1239d25d13c86d16c4220695e34b243effa999f45f2"
     },
     {
       "family": "JetBrains Mono",
@@ -139,7 +139,7 @@
       "upstreamPath": "fonts/webfonts/JetBrainsMono-Medium.woff2",
       "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
       "upstreamGitBlobSha": "669d04cdf2d841e79bbf13d46d90e280ecbfe82d",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "086c48dfbea9ddaff1320f7e09399b8e2924e88ce67453721255db3bdbb5a353"
     },
     {
       "family": "JetBrains Mono",
@@ -149,18 +149,19 @@
       "upstreamPath": "fonts/webfonts/JetBrainsMono-Bold.woff2",
       "upstreamCommit": "cd5227bd1f61dff3bbd6c814ceaf7ffd95e947d9",
       "upstreamGitBlobSha": "4917f43410757b48e4ad1eca81b868dfe405d25b",
-      "sha256": "PENDING — compute from committed binary bytes"
+      "sha256": "c503cc5ec5f8b2c7666b7ecda1adf44bd45f2e6579b2eba0fc292150416588a2"
     }
   ],
   "qa": {
     "fontBinaryPresence": "PASS — 11 WOFF2 files bundled",
     "licensePresence": "PASS — 3 upstream OFL notices bundled",
     "woff2Decoding": "NOT RUN",
-    "sha256": "PENDING",
+    "sha256": "PASS — SHA-256 computed from committed WOFF2 binary bytes",
     "browserRendering": "NOT RUN",
     "arabicShaping": "NOT RUN",
     "frenchGlyphCoverage": "NOT RUN",
-    "crossPlatform": "NOT RUN"
+    "crossPlatform": "NOT RUN",
+    "fontIntegration": "SOURCE-INTEGRATED — canonical generated design-tokens.css declares all 11 local WOFF2 faces; runtime rendering remains unverified"
   },
-  "note": "Git blob IDs identify exact Git objects and are not SHA-256 hashes. Font assets are pinned to immutable upstream commits."
+  "note": "All 11 WOFF2 assets are bundled, pinned to immutable upstream commits, and have SHA-256 values computed from committed binary bytes. Canonical CSS emits local @font-face declarations. WOFF2 decoding, browser rendering, Arabic shaping, French glyph coverage, print embedding and cross-platform QA remain pending."
 }

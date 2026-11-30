@@ -5,7 +5,7 @@
 | Gate | Result | Decision evidence |
 |---|---|---|
 | Candidate integrity | NEEDS MORE EVIDENCE | Current WP07/WP08 active manifests and available inventories reconcile. The asset manifest explicitly records that SHA-256 entries for canonical design-tokens.json, design-tokens.css and visual-system-foundation.md need recomputation after the typography update. WP02 has no historical checksum inventory; other packages are candidate-only and should be checked at the intended release baseline. |
-| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries/provenance/rendering remain unverified; type scale, logo, functional colors, component and collateral decisions remain open. |
+| Design-system consistency | NEEDS MORE EVIDENCE | Five-color palette retained; font families/weights owner-approved on 2026-11-30. Font binaries, upstream pins and SHA-256 provenance are verified; canonical CSS source integration is complete, while WOFF2 decoding/rendering remain unverified. Type scale, logo, functional colors, component and collateral decisions remain open. |
 | Visual/responsive verification | BLOCKED | No permitted rendered evidence for required browser/Office surfaces in the supplied records; screenshots absent or invalid. |
 | Arabic shaping/RTL verification | NEEDS MORE EVIDENCE | Page-2 PDF glyph defect observed; candidate HTML/DOCX shaping is not visually verified. |
 | Accessibility verification | NEEDS MORE EVIDENCE | Static checks/spot contrast only; three approved palette text pairs fail AA normal text in the earlier report; focus and actual pairings unverified. |
@@ -16,18 +16,18 @@
 
 - **OWNER-APPROVED:** IBM Plex Sans Arabic 400/500/600/700; Inter 400/500/600/700 for English and French; JetBrains Mono 400/500/700.
 - **LICENSE REVIEW:** Official upstream projects identify the typefaces under SIL OFL 1.1. The license notices must accompany redistributed font software.
-- **NOT YET VERIFIED:** font binaries are not bundled; exact release tags and SHA-256 values are not pinned; Arabic shaping with the selected binary, French specimen rendering, ligature policy and cross-platform rendering are not tested.
+- **NOT YET VERIFIED:** 11 WOFF2 binaries and three OFL notices are bundled; upstream commits and SHA-256 values are pinned/verified; canonical generated CSS declares all 11 local font faces. WOFF2 decoding, Arabic shaping with the selected binary, French specimen rendering, ligature policy and cross-platform rendering are not tested.
 - Existing H2/H3 scale conflict remains unresolved. Family approval does not approve the scale or production embedding.
 
 The typography decision closes the owner-selection item for font families/weights only. It does not close the typography implementation or production gate.
 
 ## Release decision
 
-Do not release or integrate production assets from this audit. The brand PDF page-2 missing-glyph boxes are a confirmed defect, but previous evidence classified it as **High**, not **Critical**; this audit preserves that severity. Overall remains `NEEDS MORE EVIDENCE` rather than asserting an unsupported critical classification. Passing static package checks does not satisfy visual, RTL, accessibility, print, or owner-acceptance gates.
+Do not approve the brand package for production release from this audit. Source-level font integration is complete, but runtime rendering and the remaining release gates are still open. The brand PDF page-2 missing-glyph boxes are a confirmed defect, but previous evidence classified it as **High**, not **Critical**; this audit preserves that severity. Overall remains `NEEDS MORE EVIDENCE` rather than asserting an unsupported critical classification. Passing static package checks does not satisfy visual, RTL, accessibility, print, or owner-acceptance gates.
 
 ## Minimum closure sequence
 
-1. Recover/confirm authoritative brand and contract decisions; obtain final logo, clear-space, font and semantic color decisions.
+1. Close remaining authoritative brand decisions: final logo geometry/lockup, clear-space, semantic colors and the required print/contact/export scope. Font families and weights are already owner-approved.
 2. Use a supported, authorized DesignCraft export workflow to repair and visually verify Arabic glyph shaping on the PDF and its source.
 3. Obtain attributable browser and Office screenshots at required viewports/pages, including Arabic bidi/shaping and focus/keyboard review.
 4. Resolve WP08 partial assets and agree whether SVG/PNG slide exports remain required; produce them only with a verified renderer.
@@ -38,3 +38,13 @@ Do not release or integrate production assets from this audit. The brand PDF pag
 ## Font asset package update — 2026-11-30
 
 The approved font package is now bundled at `DigitalNawa/03-Logo-Assets/10-Fonts/` with 11 WOFF2 files, three upstream OFL notices, immutable upstream commit references, and a local AR/EN/FR/technical specimen. This closes the missing-binary and missing-license-notice inventory items. It does **not** close SHA-256 verification, WOFF2 decoding, font integration, shaping, browser/device rendering, print embedding or final logo acceptance. Overall gate remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.
+
+
+## Canonical typography integration update — 2026-11-30
+
+- **PASS — CANONICAL SOURCE:** design-tokens.json records the approved families, weights and exact local font asset paths; design-tokens.schema.json enforces the family-specific weight maps.
+- **PASS — GENERATOR SOURCE:** generate-design-tokens.mjs validates owner approval and local font asset mappings, then emits @font-face declarations with font-display: swap.
+- **PASS — GENERATED CSS SOURCE:** design-tokens.css contains 11 local WOFF2 font-face declarations, language family selectors for Arabic/English/French, and a conservative no-synthetic-weight rule.
+- **PASS — BINARY SHA-256:** all 11 hashes were computed from the committed WOFF2 bytes and stored in FONT-ASSET-MANIFEST.json.
+- **NOT RUN:** repository generator execution, WOFF2 decoding, browser font loading, Arabic shaping/diacritic placement, French glyph rendering, visual specimen review, PDF embedding and cross-platform parity.
+- **Decision:** source-level integration is complete; production release remains **NEEDS MORE EVIDENCE — NOT RELEASE APPROVED**.

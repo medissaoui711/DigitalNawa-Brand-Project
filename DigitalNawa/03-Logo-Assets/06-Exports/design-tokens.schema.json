@@ -10,7 +10,8 @@
     "governance",
     "primitive",
     "semantic",
-    "component"
+    "component",
+    "fontAssets"
   ],
   "properties": {
     "$schema": {
@@ -145,6 +146,148 @@
         "type": "object",
         "additionalProperties": {
           "type": "string"
+        }
+      }
+    },
+    "fontAssets": {
+      "type": "object",
+      "required": [
+        "basePath",
+        "families"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "basePath": {
+          "const": "../10-Fonts"
+        },
+        "families": {
+          "type": "object",
+          "required": [
+            "arabic",
+            "english",
+            "technical"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "arabic": {
+              "type": "object",
+              "required": [
+                "family",
+                "weights"
+              ],
+              "properties": {
+                "family": {
+                  "const": "IBM Plex Sans Arabic"
+                },
+                "weights": {
+                  "type": "object",
+                  "required": [
+                    "400",
+                    "500",
+                    "600",
+                    "700"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "400": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "500": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "600": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "700": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    }
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "english": {
+              "type": "object",
+              "required": [
+                "family",
+                "weights"
+              ],
+              "properties": {
+                "family": {
+                  "const": "Inter"
+                },
+                "weights": {
+                  "type": "object",
+                  "required": [
+                    "400",
+                    "500",
+                    "600",
+                    "700"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "400": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "500": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "600": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "700": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    }
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "technical": {
+              "type": "object",
+              "required": [
+                "family",
+                "weights"
+              ],
+              "properties": {
+                "family": {
+                  "const": "JetBrains Mono"
+                },
+                "weights": {
+                  "type": "object",
+                  "required": [
+                    "400",
+                    "500",
+                    "700"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "400": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "500": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    },
+                    "700": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9-]+\\.woff2$"
+                    }
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          }
         }
       }
     }
