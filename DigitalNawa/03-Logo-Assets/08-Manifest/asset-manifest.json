@@ -270,7 +270,7 @@
       "type": "logo-bilingual-primary-candidate",
       "path": "02-Master/digitalnawat-horizontal-bi-en-master.candidate.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "ef99bb446d2a1f3e84a81a93b33a2bfdba836fe18636cbecb669bc5690e909b1",
+      "sha256": "7e3aa7a2123c0242fbe452b1570acee6ceb9f15683c618fa7c27fed6f56436e5",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     },
     {
@@ -278,7 +278,7 @@
       "type": "logo-bilingual-primary-candidate",
       "path": "03-Variants/light/digitalnawat-horizontal-bi-en-light.candidate.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "df0e93f254a00955226a6da67b3029f3fdcde819af53bdf3af59f2e8dfe009c1",
+      "sha256": "57f33ab612800e062819ccce034c84bab5560d183e3a5ed47ca48abd607abc4f",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     },
     {
@@ -286,7 +286,7 @@
       "type": "logo-bilingual-primary-candidate",
       "path": "03-Variants/dark/digitalnawat-horizontal-bi-en-dark-reverse.candidate.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "60175858066201212d27b90ac2efb79513504431f0d7c39b94960d96d2da3f5c",
+      "sha256": "5c3cf34b74221f89b650ae7ae454e87c4261c9c785c4e25830e8ebf4a986c9f4",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     },
     {
@@ -294,7 +294,7 @@
       "type": "logo-bilingual-primary-candidate",
       "path": "03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-dark.candidate.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "4921b1aaea6a13f8514e1852ef90f6bbe75856f329b677036166c3a74f38acb8",
+      "sha256": "50fc6e38409000d302136411bf017f082444917926e0a6261d3afbfc7807b073",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     },
     {
@@ -302,7 +302,7 @@
       "type": "logo-bilingual-primary-candidate",
       "path": "03-Variants/monochrome/digitalnawat-horizontal-bi-en-monochrome-light.candidate.svg",
       "parentRef": "02-Master/dn-symbol-master.svg",
-      "sha256": "5849b9aaff9daf1ef604911c75fdad153204913429fe1a9429fa80ba533699b2",
+      "sha256": "8cb1b0e3c5d9cdd04ec3f49e757de7c05b6053835bd3d3f9c08e49df4a598675",
       "approvalStatus": "PROVISIONAL — NOT APPROVED FOR PRODUCTION"
     }
   ],
