@@ -76,6 +76,9 @@ def validate_browser():
     results["browsers"].append(browser_result)
  finally: server.shutdown(); server.server_close()
  return results
+def _deref_pdf_object(value):
+ return value.get_object() if hasattr(value,"get_object") else value
+
 def validate_pdf_export():
  """Export the specimen through Chromium's print pipeline and verify embedded font resources."""
  if not SPECIMEN.is_file(): fail(f"Missing specimen: {SPECIMEN}")
@@ -100,9 +103,9 @@ def validate_pdf_export():
  if not reader.pages: fail("Chromium PDF export produced no pages")
  embedded_families=set(); font_records=[]
  for page_index,page in enumerate(reader.pages,1):
-  resources=page.get("/Resources")
+  resources=_deref_pdf_object(page.get("/Resources"))
   if resources is None: continue
-  fonts=resources.get("/Font")
+  fonts=_deref_pdf_object(resources.get("/Font"))
   if fonts is None: continue
   for ref in fonts.values():
    font=ref.get_object()
@@ -118,7 +121,7 @@ def validate_pdf_export():
    family=next((candidate for token,candidate in (("ibmplexsansarabic","IBM Plex Sans Arabic"),("jetbrainsmono","JetBrains Mono"),("inter","Inter")) if token in normalized),None)
    if family is None: continue
    descriptors=[obj.get("/FontDescriptor") for obj in font_objects if obj.get("/FontDescriptor") is not None]
-   embedded=any(any(key in descriptor.get_object() for key in ("/FontFile","/FontFile2","/FontFile3")) for descriptor in descriptors)
+   embedded=any(any(key in _deref_pdf_object(descriptor) for key in ("/FontFile","/FontFile2","/FontFile3")) for descriptor in descriptors)
    font_records.append({"page":page_index,"family":family,"baseFont":names[0],"embedded":embedded})
    if embedded: embedded_families.add(family)
  required={"IBM Plex Sans Arabic","Inter","JetBrains Mono"}
