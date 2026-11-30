@@ -1,4 +1,4 @@
-# DigitalNawa Brand Guidelines — Candidate
+# DigitalNawat Brand Guidelines — Candidate
 
 **Package status: PROVISIONAL — NOT APPROVED FOR PRODUCTION**
 
@@ -18,7 +18,7 @@ This candidate consolidates verified project evidence and provisional systems. I
 
 ## Executive summary
 
-DigitalNawa is described as a Founder-Led Digital Brand with a Branded House as its initial architecture. Its professional positioning is AI-Assisted Full-Stack Developer, Tech Educator, and Digital Product Creator. Core areas are Digital Products & Development, AI & Automation, and Digital Education. The concept is an interlocked D/N with rising pixels. The original visual reference is unavailable, and the SVG is documented as a geometric reconstruction; exact fidelity is NOT VERIFIED.
+DigitalNawat is described as a Founder-Led Digital Brand with a Branded House as its initial architecture. Its professional positioning is AI-Assisted Full-Stack Developer, Tech Educator, and Digital Product Creator. Core areas are Digital Products & Development, AI & Automation, and Digital Education. The concept is an interlocked D/N with rising pixels. The original visual reference is unavailable, and the SVG is documented as a geometric reconstruction; exact fidelity is NOT VERIFIED.
 
 The five core palette HEX values are approved as values in the supplied brief and recorded under DN-DEC-006. Usage roles noted below come from a draft local visual-system document and are not separately evidenced as approved assignments.
 
@@ -30,7 +30,7 @@ WP02 theme, focus, functional, and component values; WP03 typography; and WP04 l
 
 | Item | Statement | Evidence |
 |---|---|---|
-| Brand | DigitalNawa | APPROVED in supplied brief; no separate local name decision found. |
+| Brand | DigitalNawat | APPROVED in supplied brief; no separate local name decision found. |
 | Arabic name | <span lang="ar" dir="rtl">ديجيتال نواة</span> | APPROVED in supplied brief; exact supplied form. |
 | Taglines | Build. Innovate. Teach.; <span lang="ar" dir="rtl">نبني. نبتكر. نُعلّم.</span> | DN-DEC-002 recorded APPROVED. |
 | Brand positioning | Founder-Led Digital Brand | DN-DEC-001 recorded APPROVED; register document approval pending. |
@@ -38,7 +38,7 @@ WP02 theme, focus, functional, and component values; WP03 typography; and WP04 l
 | Core areas | Digital Products & Development; AI & Automation; Digital Education | Supplied brief; no separate local decision found. |
 | Architecture | Branded House initially; possible Endorsed Brands for sufficiently independent products | DN-DEC-011/012 recorded APPROVED. Possibility does not authorize a new product brand. |
 
-**Identity context:** DigitalNawa brings the founder’s development, teaching, and product work together under one identity. This is a descriptive summary, not a finalized mission or vision.
+**Identity context:** DigitalNawat brings the founder’s development, teaching, and product work together under one identity. This is a descriptive summary, not a finalized mission or vision.
 
 The interlocked D/N with rising pixels is the concept direction recorded under DN-DEC-004. That covers concept only, not the SVG geometry, lockups, or production readiness. DN-DEC-005 marks exact geometry NOT VERIFIED. No mission, product promise, testimonial, market claim, legal registration, or trademark status is invented here.
 
@@ -64,7 +64,7 @@ All principles here are **PROPOSED guidance**, pending owner acceptance.
 | Product | Describe known functionality and availability; do not invent promises or testimonials. |
 | Arabic/English | Preserve supplied names/taglines, use language-appropriate copy, and keep technical identifiers unchanged. |
 
-Use “DigitalNawa” in English and <span lang="ar" dir="rtl">ديجيتال نواة</span> in Arabic. Unrecorded bios, translations, and campaign phrases remain provisional.
+Use “DigitalNawat” in English and <span lang="ar" dir="rtl">ديجيتال نواة</span> in Arabic. Unrecorded bios, translations, and campaign phrases remain provisional.
 
 ---
 
@@ -94,8 +94,8 @@ WP04’s Arabic horizontal candidate places the symbol to the right, retains RTL
 #### Candidate preview
 
 <section class="preview-pair" aria-label="Provisional logo previews">
-  <figure class="light-surface"><figcaption>Light surface — English horizontal candidate</figcaption><img src="../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-open/full-color.svg" alt="Provisional English DigitalNawa lockup on Warm Ivory"></figure>
-  <figure class="dark-surface"><figcaption>Dark surface — reverse candidate</figcaption><img src="../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-open/dark-background-reverse.svg" alt="Provisional reverse DigitalNawa lockup on Dark Brown"></figure>
+  <figure class="light-surface"><figcaption>Light surface — English horizontal candidate</figcaption><img src="../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-open/full-color.svg" alt="Provisional English DigitalNawat lockup on Warm Ivory"></figure>
+  <figure class="dark-surface"><figcaption>Dark surface — reverse candidate</figcaption><img src="../DN-BRAND-001-WP04-EXEC-001/logo-lockups.candidate/horizontal-en-open/dark-background-reverse.svg" alt="Provisional reverse DigitalNawat lockup on Dark Brown"></figure>
 </section>
 
 ---
@@ -161,7 +161,7 @@ WP03 defines fallback stacks and display, h1–h3, body-lg/md/sm, label, caption
 
 Refer to [typography JSON](../DN-BRAND-001-WP03-EXEC-011/typography-tokens.candidate.json) and [candidate CSS](../DN-BRAND-001-WP03-EXEC-011/typography-tokens.candidate.css) for source values and fallback stacks.
 
-WP03 proposes zero Arabic letter-spacing and increased line-height for marks; both require rendering QA. Do not add positive Latin tracking to connected Arabic. Test joining, diacritics, punctuation, numerals, wrapping, clipping, and weights with the actual fonts. Set language and direction, isolate known Latin/URLs/code in RTL with LTR direction, and use <code>bdi</code> or <code>dir="auto"</code> for dynamic unknown-direction text. Example: <span lang="ar" dir="rtl">الإصدار <bdi dir="ltr">v2.1.0</bdi> مع <bdi dir="ltr">DigitalNawa</bdi>.</span>
+WP03 proposes zero Arabic letter-spacing and increased line-height for marks; both require rendering QA. Do not add positive Latin tracking to connected Arabic. Test joining, diacritics, punctuation, numerals, wrapping, clipping, and weights with the actual fonts. Set language and direction, isolate known Latin/URLs/code in RTL with LTR direction, and use <code>bdi</code> or <code>dir="auto"</code> for dynamic unknown-direction text. Example: <span lang="ar" dir="rtl">الإصدار <bdi dir="ltr">v2.1.0</bdi> مع <bdi dir="ltr">DigitalNawat</bdi>.</span>
 
 **PROPOSED responsive guidance:** Adjust headings fluidly only after checking narrow screens. Preserve body readability and Arabic line-height. Font fallback can change widths. No browser rendering or shaping is claimed as verified.
 
