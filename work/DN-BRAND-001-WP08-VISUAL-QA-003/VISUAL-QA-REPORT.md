@@ -146,3 +146,10 @@ Visual contact sheets were rendered and inspected during this review session; th
 - **LIMITATION:** PDF embedding PASS applies only to this Chromium-generated specimen. The original DesignCraft identity PDF has not been repaired or revalidated.
 - **REMAINING:** native-speaker/owner visual review; original PDF root-cause correction; Android/iOS; Office export; keyboard/focus/accessibility; final logo geometry and production approval.
 - **STATUS:** **PASS WITH RELEASE BLOCKERS**; production release remains **NOT APPROVED**.
+
+
+## Independent PDF raster and text-extraction inspection — 2026-11-30
+
+- **OBSERVED:** the CI-generated two-page specimen PDF was rasterized using Poppler `pdftoppm` at 150 DPI. Page 1 visual inspection showed connected, legible Arabic headline/body and weight samples; the vocalized Arabic sample displayed its diacritics. No obvious clipping was seen in the Arabic block.
+- **TEXT EXTRACTION ADVISORY:** pypdf recovered Arabic characters with zero U+FFFD replacement characters, but reported two U+0000 NUL characters inside the vocalized diacritic sequence. This is an extraction/ToUnicode-mapping caveat, not proof of a visual glyph defect. The PDF font-embedding result remains PASS; extraction fidelity is qualified.
+- **NOT VERIFIED:** copy/paste behavior in Adobe Acrobat/Preview, other PDF readers, DesignCraft-origin PDF output, and Office export.
